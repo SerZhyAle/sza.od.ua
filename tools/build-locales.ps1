@@ -1,4 +1,4 @@
-<#
+﻿<#
 build-locales.ps1 - render the hub's locale pages and AI-discovery files from one source.
 
 Source (edit these, never the outputs):
@@ -54,6 +54,23 @@ foreach ($l in 'ru', 'uk') {
   if ($extra.Count) { Fail "strings.json '$l' has keys English lacks: $($extra -join ', ')" }
 }
 
+# Every card picture is recorded with its SHA-256 and its kind (PRODUCT-IDENTITY rule 9): "hub.card" is the product's own
+# card rendition copied byte for byte, "legacy" a hub-made re-encode that waits for the product's hub.card rendition (rule 10).
+# A missing file or a hash that differs from the record refuses the build, so a picture never changes unrecorded.
+$legacyIcons = 0
+foreach ($p in $products) {
+  if (-not $p.icon) { Fail "card '$($p.id)' has no icon" }
+  if ($p.iconKind -notin 'hub.card', 'legacy') { Fail "card '$($p.id)' needs iconKind hub.card or legacy" }
+  $iconPath = Join-Path $root "assets/$($p.icon)"
+  if (-not (Test-Path -LiteralPath $iconPath)) { Fail "card '$($p.id)' icon not found: assets/$($p.icon)" }
+  $have = (Get-FileHash -LiteralPath $iconPath -Algorithm SHA256).Hash.ToLowerInvariant()
+  if ($have -ne ([string]$p.iconSha256).ToLowerInvariant()) { Fail "card '$($p.id)' icon assets/$($p.icon) has SHA-256 $have, products.json records $($p.iconSha256)" }
+  if ($p.iconKind -eq 'legacy') { $legacyIcons++ }
+}
+foreach ($f in 'assets/identity/out/identity-120-on-dark.png', 'assets/identity/out/identity-120-on-light.png') {
+  if (-not (Test-Path -LiteralPath (Join-Path $root $f))) { Fail "identity avatar rendition missing: $f (run tools/identity/build-identity.ps1)" }
+}
+
 function T([hashtable]$s, [string]$k) {
   if (-not $s.ContainsKey($k)) { Fail "no string '$k'" }
   return [string]$s[$k]
@@ -67,13 +84,12 @@ function Render-Card($p, [hashtable]$s, [string]$rootPrefix, [string]$lang) {
   $name = Name-Of $p $s
   # The landing in the page's language, where the product itself declares one by hreflang (S0007 F17).
   $landing = if ($p.localeUrls -and $p.localeUrls.ContainsKey($lang)) { [string]$p.localeUrls[$lang] } else { [string]$p.url }
-  $alt = if ($p.iconAlt) { [string]$p.iconAlt } else { (T $s 'icon-alt').Replace('{name}', $name) }
   $ext = "<span class=""gi gi-external"" aria-hidden=""true""></span><span class=""sr"">, $(Esc (T $s 'ext-window'))</span>"
   $about = "<span class=""sr""> - $(Esc $name)</span>"
   $o = [Text.StringBuilder]::new()
   [void]$o.AppendLine('        <article class="card project-card">')
   [void]$o.AppendLine('          <div class="proj-head">')
-  [void]$o.AppendLine("            <img src=""$($rootPrefix)assets/$($p.icon)"" alt=""$(Esc $alt)"" width=""46"" height=""46"" loading=""lazy"" decoding=""async"">")
+  [void]$o.AppendLine("            <img src=""$($rootPrefix)assets/$($p.icon)"" alt="""" width=""46"" height=""46"" loading=""lazy"" decoding=""async"">")
   [void]$o.AppendLine("            <div><h3 class=""proj-title""><a href=""$(Esc $landing)"" target=""_blank"" rel=""noopener"">$(Esc $name)$ext</a></h3><span class=""pill"">$(Esc (T $s $p.typeKey))</span></div>")
   [void]$o.AppendLine('          </div>')
   [void]$o.AppendLine("          <p class=""proj-desc"">$(Esc (T $s $p.descKey))</p>")
@@ -206,4 +222,5 @@ if ($Check) {
   if ($stale.Count) { Write-Host "build-locales: FAIL - stale or missing: $($stale -join ', '). Run tools/build-locales.ps1."; exit 1 }
   Write-Host "build-locales: PASS - $($outputs.Count) outputs are current."
 }
+if ($legacyIcons) { Write-Host "build-locales: note - $legacyIcons of $(@($products).Count) card pictures are legacy re-encodes, each waiting for its product's own hub.card (PRODUCT-IDENTITY rules 9 and 10)." }
 exit 0

@@ -41,6 +41,10 @@ The live page is built and hosted via GitHub Pages:
 
 ### Android Apps
 *   **[Fast Media Sorter & Organizer](https://serzhyale.github.io/FastMediaSorter_mob_v2/)** - Batch media and document sorter with support for local, SMB, SFTP, FTP, and cloud folders.
+*   **[Tourist](https://serzhyale.github.io/Tourist_Android/)** - A hiking kit for your phone and Wear OS watch: compass dashboard, SOS, a flashlight that stays on in the rain, and a stopwatch for the group.
+
+### Web Apps
+*   **[FastMediaSorter for Web](https://serzhyale.github.io/FastMediaSorter_WEB/)** - Browse and play media, sort files into folders, and connect devices through an exchange account in your browser.
 
 ### Windows Utilities & Applications
 *   **[Fast Media Sorter & Sharing for Windows](https://serzhyale.github.io/FastMediaSorter_Lite/)** - Photo and video sorter for Windows: one key per file to move, copy, rename, or delete. Optional SFTP folder sharing to an Android phone stays off until switched on; the separate Folder Share Server edition runs sharing as a Windows service, with the viewer optional.

@@ -27,6 +27,14 @@ Browse, play, and organise media or documents from a phone, NAS, cloud, TV box, 
 
 Sort a large photo or video folder with one key per file: view, then move, copy, rename, or delete. Optional SFTP folder sharing opens chosen folders on an Android phone and stays off until you switch it on. The separate Folder Share Server edition runs sharing as a Windows service, with the viewer optional.
 
+### FastMediaSorter for Web
+
+- Type: Web app
+- Platform: Web browser
+- Product page: https://serzhyale.github.io/FastMediaSorter_WEB/
+
+Browse and play your media, sort files into folders and connect your devices through an exchange account in your browser.
+
 ### CyrFlip
 
 - Type: Windows Tray Tool
@@ -88,11 +96,21 @@ Give an AI-assisted project a repeatable working method: research first, clear s
 
 Watch and listen to internet radio, live video, and RTSP streams from one place: search a curated catalog, filter by category, language, country, or media type, then play in the main or a focused window.
 
+### StreamsPlayer
+
+- Type: Android and Wear OS App
+- Platform: Android and Wear OS
+- Product page: https://serzhyale.github.io/StreamsPlayer_Android/
+- Google Play: https://play.google.com/store/apps/details?id=com.sza.streamsplayer
+
+Listen to internet radio and watch live video and RTSP streams on an Android phone and a Wear OS watch: search the channel catalog, keep your own channels and collections, and broadcast live from the phone's microphone or camera or from the watch's microphone.
+
 ### DeviceInfo
 
 - Type: Android and Wear OS App
 - Platform: Android
 - Product page: https://serzhyale.github.io/DeviceInfo_Android/
+- Google Play: https://play.google.com/store/apps/details?id=com.sza.deviceinfo
 
 See the full specification of your Android phone and Wear OS watch: system, hardware and SoC, display, memory and storage, battery with charge speed and estimated runtime, sensors, cameras, network, and diagnostics. A phone app and a watch app, with no server, no account, no telemetry, and no internet permission.
 
@@ -103,6 +121,22 @@ See the full specification of your Android phone and Wear OS watch: system, hard
 - Product page: https://serzhyale.github.io/Tourist_Android/
 
 A hiking kit for your phone and Wear OS watch: compass dashboard, SOS, a flashlight that stays on in the rain, and a stopwatch for the group.
+
+### Filler
+
+- Type: Android and Wear OS storage filler
+- Platform: Android and Wear OS
+- Product page: https://serzhyale.github.io/Filler_Android/
+
+Fills the free space of a storage device with temporary files, then deletes them again - your own files stay as they are.
+
+### KnC: Kryvavitsa and the Monster
+
+- Type: Turn-based survival puzzle
+- Platform: Android, Wear OS, Windows, Web
+- Product page: https://knc.sza.od.ua/
+
+Turn-based survival puzzle game preserved from the 1999 DOS original across Android, Wear OS, Windows desktop, and web browsers (/play/): offline-first, zero telemetry, zero ads, 13 UI languages.
 
 ### ELTR / ЭЛЕМЕНТАРНАЯ торговля
 

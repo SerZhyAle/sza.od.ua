@@ -23,7 +23,7 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="SZA logo beside the line &quot;Practical tools for files, data, and automation&quot; and the address sza.od.ua">
+  <meta property="og:image:alt" content="The SZA mark beside the name Serhii Zhyhunenko (SZA)">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="uk_UA">
   <meta property="og:locale:alternate" content="ru_RU">
@@ -31,7 +31,7 @@
   <meta name="twitter:title" content="SZA - practical tools for files, data, and automation">
   <meta name="twitter:description" content="Serhii Zhyhunenko (SZA): practical tools for files, data, and everyday automation. Explore current Windows, Android, 1C, and AI-assisted development projects.">
   <meta name="twitter:image" content="https://sza.od.ua/assets/sza-hub-preview.png">
-  <meta name="twitter:image:alt" content="SZA logo beside the line &quot;Practical tools for files, data, and automation&quot; and the address sza.od.ua">
+  <meta name="twitter:image:alt" content="The SZA mark beside the name Serhii Zhyhunenko (SZA)">
 
   <!-- Structured data: one @graph - WebSite, this WebPage, the Person, and the ItemList of the product pages.
        Each list item points at the product's own landing, which carries that product's SoftwareApplication. -->
@@ -87,7 +87,7 @@
         "@type": "ItemList",
         "@id": "https://sza.od.ua/#products",
         "name": "My main current products",
-        "numberOfItems": 11,
+        "numberOfItems": 15,
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -104,54 +104,78 @@
           {
             "@type": "ListItem",
             "position": 3,
+            "name": "FastMediaSorter for Web",
+            "url": "https://serzhyale.github.io/FastMediaSorter_WEB/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
             "name": "CyrFlip",
             "url": "https://serzhyale.github.io/CyrFlip/"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "doc-html-translate",
             "url": "https://serzhyale.github.io/doc-html-translate/"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "FileDO",
             "url": "https://serzhyale.github.io/FileDO/"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "OneClickRunner",
             "url": "https://serzhyale.github.io/OneClickRunner/"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "Universal Agent Kit",
             "url": "https://serzhyale.github.io/universal-agent-kit/"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "STREAMS Player",
             "url": "https://serzhyale.github.io/StreamsPlayer/"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
+            "name": "StreamsPlayer",
+            "url": "https://serzhyale.github.io/StreamsPlayer_Android/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
             "name": "DeviceInfo",
             "url": "https://serzhyale.github.io/DeviceInfo_Android/"
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 12,
             "name": "Tourist",
             "url": "https://serzhyale.github.io/Tourist_Android/"
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 13,
+            "name": "Filler",
+            "url": "https://serzhyale.github.io/Filler_Android/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "KnC: Kryvavitsa and the Monster",
+            "url": "https://knc.sza.od.ua/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
             "name": "ELTR / ЭЛЕМЕНТАРНАЯ торговля",
             "url": "https://eltr.od.ua/"
           }
@@ -215,8 +239,10 @@
     .hero .avatar{position:relative;width:60px;height:60px;margin:0;flex:none;border-radius:50%;background:var(--bg-2);border:1px solid var(--border);animation:logoIn .7s cubic-bezier(.34,1.2,.4,1) both, glow 3s 1s infinite alternate}
     .hero .avatar img{position:relative;width:100%;height:100%;border-radius:50%;object-fit:contain;padding:10%}
     @media(max-width:480px){.hero-id{gap:.75rem}.hero .avatar{width:48px;height:48px}.hero-id .av-text{flex:1 1 0}.hero-id .av-text h1{font-size:1.55rem}}
-    /* white logo = direct variant (dark theme); invert just the logo to black for the light theme */
-    html[data-theme="light"] .hero .avatar img{filter:invert(1)}
+    /* two renditions of the mark (PRODUCT-IDENTITY rule 3, site.identity): light on the dark theme, dark on the light one */
+    .hero .avatar img.on-light{display:none}
+    html[data-theme="light"] .hero .avatar img.on-dark{display:none}
+    html[data-theme="light"] .hero .avatar img.on-light{display:block}
     @keyframes glow{from{box-shadow:0 0 9px rgba(63,185,80,.22)}to{box-shadow:0 0 22px rgba(63,185,80,.5)}}
     @keyframes logoIn{from{opacity:0;transform:scale(.7) translateY(4px)}to{opacity:1;transform:scale(1) translateY(0)}}
     .button-group{margin-top:.2rem}
@@ -239,6 +265,10 @@
     .contact-boxes .cbx{text-align:left}
     .cbx-label{font-family:var(--font-heading);font-size:.62rem;font-weight:800;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);display:block;margin-bottom:.35rem}
     .privacy-note{font-size:.82rem;color:var(--muted);margin-bottom:1rem;line-height:1.45}
+    /* back to top: icon-only with its tooltip under a fine pointer; under a coarse pointer it shows its localized name
+       beside the glyph, the sighted touch route of BUTTONS 2.1 section 9 item D route 1 (no script, never re-resolved) */
+    .to-top .tt-cap{display:none}
+    @media(pointer:coarse){.to-top{padding:calc(4px*var(--ui-scale)) var(--ui-pad-x)}.to-top .tt-cap{display:inline}}
     /* phone (the kit's own 480 px breakpoint): the first product link sits inside the first screen. The platform line
        under the H1, the second intro sentence and the products subtitle restate text the page already carries (the
        card type labels, the first intro sentence), so they leave the phone page; the three hero commands stay
@@ -271,7 +301,7 @@
       <button type="button" data-lang="en" lang="en" aria-pressed="true" onclick="goLanguage('en')">EN</button>
       <button type="button" data-lang="ua" lang="uk" aria-pressed="false" onclick="goLanguage('ua')">UA</button>
     </div>
-    <button type="button" class="theme-btn" id="themeBtn" aria-label="Switch to light theme" data-to-light="Switch to light theme" data-to-dark="Switch to dark theme" onclick="toggleTheme()"><span class="gi gi-theme" aria-hidden="true"></span><span>Theme</span></button>
+    <button type="button" class="theme-btn" id="themeBtn" aria-label="Switch to light theme" title="Switch to light theme" data-to-light="Switch to light theme" data-to-dark="Switch to dark theme" onclick="toggleTheme()"><span class="gi gi-theme" aria-hidden="true"></span></button>
     <a class="btn" href="mailto:sza@ukr.net"><span class="gi gi-email" aria-hidden="true"></span><span>Contact</span></a>
   </header>
 
@@ -280,7 +310,7 @@
     <!-- HERO -->
     <header class="hero">
       <div class="hero-id">
-        <div class="avatar"><img src="assets/sz18_out_800x800_white_on_transp.webp" alt="SZA logo" width="60" height="60"></div>
+        <div class="avatar"><img class="on-dark" src="assets/identity/out/identity-120-on-dark.png" alt="" width="60" height="60"><img class="on-light" src="assets/identity/out/identity-120-on-light.png" alt="" width="60" height="60" loading="lazy"></div>
         <div class="av-text">
           <span class="eyebrow">Serhii Zhyhunenko · SZA</span>
           <h1>Tools for files, data, and everyday automation</h1>
@@ -302,7 +332,7 @@
       <div class="grid">
         <article class="card project-card">
           <div class="proj-head">
-            <img src="assets/fms_mob.webp" alt="Fast Media Sorter &amp; Organizer icon" width="46" height="46" loading="lazy" decoding="async">
+            <img src="assets/fastmediasorter-android.png" alt="" width="46" height="46" loading="lazy" decoding="async">
             <div><h3 class="proj-title"><a href="https://serzhyale.github.io/FastMediaSorter_mob_v2/" target="_blank" rel="noopener">Fast Media Sorter &amp; Organizer<span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a></h3><span class="pill">Android App</span></div>
           </div>
           <p class="proj-desc">Browse, play, and organise media or documents from a phone, NAS, cloud, TV box, car head unit, or VR headset - without copying the whole library first.</p>
@@ -316,7 +346,7 @@
         </article>
         <article class="card project-card">
           <div class="proj-head">
-            <img src="assets/fms_lite.webp" alt="Fast Media Sorter &amp; Sharing for Windows icon" width="46" height="46" loading="lazy" decoding="async">
+            <img src="assets/fastmediasorter-windows.png" alt="" width="46" height="46" loading="lazy" decoding="async">
             <div><h3 class="proj-title"><a href="https://serzhyale.github.io/FastMediaSorter_Lite/" target="_blank" rel="noopener">Fast Media Sorter &amp; Sharing for Windows<span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a></h3><span class="pill">Windows Desktop</span></div>
           </div>
           <p class="proj-desc">Sort a large photo or video folder with one key per file: view, then move, copy, rename, or delete. Optional SFTP folder sharing opens chosen folders on an Android phone and stays off until you switch it on. The separate Folder Share Server edition runs sharing as a Windows service, with the viewer optional.</p>
@@ -331,7 +361,19 @@
         </article>
         <article class="card project-card">
           <div class="proj-head">
-            <img src="assets/cyrflip.webp" alt="CyrFlip icon" width="46" height="46" loading="lazy" decoding="async">
+            <img src="assets/fastmediasorter-web.svg" alt="" width="46" height="46" loading="lazy" decoding="async">
+            <div><h3 class="proj-title"><a href="https://serzhyale.github.io/FastMediaSorter_WEB/" target="_blank" rel="noopener">FastMediaSorter for Web<span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a></h3><span class="pill">Web app</span></div>
+          </div>
+          <p class="proj-desc">Browse and play your media, sort files into folders and connect your devices through an exchange account in your browser.</p>
+          <div class="proj-foot">
+            <div class="btn-row">
+              <a href="https://serzhyale.github.io/FastMediaSorter_WEB/" class="btn" target="_blank" rel="noopener noreferrer"><span>Product page</span><span class="sr"> - FastMediaSorter for Web</span><span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="card project-card">
+          <div class="proj-head">
+            <img src="assets/cyrflip.png" alt="" width="46" height="46" loading="lazy" decoding="async">
             <div><h3 class="proj-title"><a href="https://serzhyale.github.io/CyrFlip/" target="_blank" rel="noopener">CyrFlip<span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a></h3><span class="pill">Windows Tray Tool</span></div>
           </div>
           <p class="proj-desc">See the active keyboard layout while typing and fix already mistyped QWERTY/Cyrillic text with one global shortcut.</p>
@@ -346,7 +388,7 @@
         </article>
         <article class="card project-card">
           <div class="proj-head">
-            <img src="assets/doc_translate.ico" alt="doc-html-translate icon" width="46" height="46" loading="lazy" decoding="async">
+            <img src="assets/doc-html-translate.png" alt="" width="46" height="46" loading="lazy" decoding="async">
             <div><h3 class="proj-title"><a href="https://serzhyale.github.io/doc-html-translate/" target="_blank" rel="noopener">doc-html-translate<span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a></h3><span class="pill">CLI &amp; GUI Tool</span></div>
           </div>
           <p class="proj-desc">Open books and documents in clean local HTML, then read or translate them in the browser; choose GUI, command line, or the browser extension.</p>
@@ -361,7 +403,7 @@
         </article>
         <article class="card project-card">
           <div class="proj-head">
-            <img src="assets/filedo.webp" alt="FileDO icon" width="46" height="46" loading="lazy" decoding="async">
+            <img src="assets/filedo.png" alt="" width="46" height="46" loading="lazy" decoding="async">
             <div><h3 class="proj-title"><a href="https://serzhyale.github.io/FileDO/" target="_blank" rel="noopener">FileDO<span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a></h3><span class="pill">CLI Storage Tool</span></div>
           </div>
           <p class="proj-desc">Check a drive before trusting it, measure storage performance, find duplicates, or carry out deliberate cleanup from the Windows terminal.</p>
@@ -376,7 +418,7 @@
         </article>
         <article class="card project-card">
           <div class="proj-head">
-            <img src="assets/oneclickrunner.webp" alt="OneClickRunner icon" width="46" height="46" loading="lazy" decoding="async">
+            <img src="assets/oneclickrunner.png" alt="" width="46" height="46" loading="lazy" decoding="async">
             <div><h3 class="proj-title"><a href="https://serzhyale.github.io/OneClickRunner/" target="_blank" rel="noopener">OneClickRunner<span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a></h3><span class="pill">Windows Tray Utility</span></div>
           </div>
           <p class="proj-desc">Put your repeatable programs and scripts in the taskbar Jump List or tray, then run the right scenario in one click. The same launcher is also built into CyrFlip.</p>
@@ -389,7 +431,7 @@
         </article>
         <article class="card project-card">
           <div class="proj-head">
-            <img src="assets/universal_agent_kit.svg" alt="Universal Agent Kit icon" width="46" height="46" loading="lazy" decoding="async">
+            <img src="assets/universal_agent_kit.png" alt="" width="46" height="46" loading="lazy" decoding="async">
             <div><h3 class="proj-title"><a href="https://serzhyale.github.io/universal-agent-kit/" target="_blank" rel="noopener">Universal Agent Kit<span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a></h3><span class="pill">AI Workflow Kit</span></div>
           </div>
           <p class="proj-desc">Give an AI-assisted project a repeatable working method: research first, clear specifications, verification, and reusable project memory.</p>
@@ -402,7 +444,7 @@
         </article>
         <article class="card project-card">
           <div class="proj-head">
-            <img src="assets/streamsplayer.webp" alt="STREAMS Player icon" width="46" height="46" loading="lazy" decoding="async">
+            <img src="assets/streams-player.png" alt="" width="46" height="46" loading="lazy" decoding="async">
             <div><h3 class="proj-title"><a href="https://serzhyale.github.io/StreamsPlayer/" target="_blank" rel="noopener">STREAMS Player<span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a></h3><span class="pill">Windows Desktop</span></div>
           </div>
           <p class="proj-desc">Watch and listen to internet radio, live video, and RTSP streams from one place: search a curated catalog, filter by category, language, country, or media type, then play in the main or a focused window.</p>
@@ -417,25 +459,63 @@
         </article>
         <article class="card project-card">
           <div class="proj-head">
-            <img src="assets/deviceinfo.png" alt="DeviceInfo icon" width="46" height="46" loading="lazy" decoding="async">
+            <img src="assets/streamsplayer-android.png" alt="" width="46" height="46" loading="lazy" decoding="async">
+            <div><h3 class="proj-title"><a href="https://serzhyale.github.io/StreamsPlayer_Android/" target="_blank" rel="noopener">StreamsPlayer<span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a></h3><span class="pill">Android and Wear OS App</span></div>
+          </div>
+          <p class="proj-desc">Listen to internet radio and watch live video and RTSP streams on an Android phone and a Wear OS watch: search the channel catalog, keep your own channels and collections, and broadcast live from the phone's microphone or camera or from the watch's microphone.</p>
+          <div class="proj-foot">
+            <div class="btn-row">
+              <a href="https://serzhyale.github.io/StreamsPlayer_Android/" class="btn" target="_blank" rel="noopener noreferrer"><span>Product page</span><span class="sr"> - StreamsPlayer</span><span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a>
+              <a href="https://play.google.com/store/apps/details?id=com.sza.streamsplayer" class="btn btn-ghost" target="_blank" rel="noopener noreferrer"><span>Google Play</span><span class="sr"> - StreamsPlayer</span><span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="card project-card">
+          <div class="proj-head">
+            <img src="assets/deviceinfo.png" alt="" width="46" height="46" loading="lazy" decoding="async">
             <div><h3 class="proj-title"><a href="https://serzhyale.github.io/DeviceInfo_Android/" target="_blank" rel="noopener">DeviceInfo<span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a></h3><span class="pill">Android and Wear OS App</span></div>
           </div>
           <p class="proj-desc">See the full specification of your Android phone and Wear OS watch: system, hardware and SoC, display, memory and storage, battery with charge speed and estimated runtime, sensors, cameras, network, and diagnostics. A phone app and a watch app, with no server, no account, no telemetry, and no internet permission.</p>
           <div class="proj-foot">
             <div class="btn-row">
               <a href="https://serzhyale.github.io/DeviceInfo_Android/" class="btn" target="_blank" rel="noopener noreferrer"><span>Product page</span><span class="sr"> - DeviceInfo</span><span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a>
+              <a href="https://play.google.com/store/apps/details?id=com.sza.deviceinfo" class="btn btn-ghost" target="_blank" rel="noopener noreferrer"><span>Google Play</span><span class="sr"> - DeviceInfo</span><span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a>
             </div>
           </div>
         </article>
         <article class="card project-card">
           <div class="proj-head">
-            <img src="assets/tourist.png" alt="Tourist icon" width="46" height="46" loading="lazy" decoding="async">
+            <img src="assets/tourist.png" alt="" width="46" height="46" loading="lazy" decoding="async">
             <div><h3 class="proj-title"><a href="https://serzhyale.github.io/Tourist_Android/" target="_blank" rel="noopener">Tourist<span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a></h3><span class="pill">Android and Wear OS hiking kit</span></div>
           </div>
           <p class="proj-desc">A hiking kit for your phone and Wear OS watch: compass dashboard, SOS, a flashlight that stays on in the rain, and a stopwatch for the group.</p>
           <div class="proj-foot">
             <div class="btn-row">
               <a href="https://serzhyale.github.io/Tourist_Android/" class="btn" target="_blank" rel="noopener noreferrer"><span>Product page</span><span class="sr"> - Tourist</span><span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="card project-card">
+          <div class="proj-head">
+            <img src="assets/filler.png" alt="" width="46" height="46" loading="lazy" decoding="async">
+            <div><h3 class="proj-title"><a href="https://serzhyale.github.io/Filler_Android/" target="_blank" rel="noopener">Filler<span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a></h3><span class="pill">Android and Wear OS storage filler</span></div>
+          </div>
+          <p class="proj-desc">Fills the free space of a storage device with temporary files, then deletes them again - your own files stay as they are.</p>
+          <div class="proj-foot">
+            <div class="btn-row">
+              <a href="https://serzhyale.github.io/Filler_Android/" class="btn" target="_blank" rel="noopener noreferrer"><span>Product page</span><span class="sr"> - Filler</span><span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="card project-card">
+          <div class="proj-head">
+            <img src="assets/knc.png" alt="" width="46" height="46" loading="lazy" decoding="async">
+            <div><h3 class="proj-title"><a href="https://knc.sza.od.ua/" target="_blank" rel="noopener">KnC: Kryvavitsa and the Monster<span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a></h3><span class="pill">Turn-based survival puzzle</span></div>
+          </div>
+          <p class="proj-desc">Turn-based survival puzzle game preserved from the 1999 DOS original across Android, Wear OS, Windows desktop, and web browsers (/play/): offline-first, zero telemetry, zero ads, 13 UI languages.</p>
+          <div class="proj-foot">
+            <div class="btn-row">
+              <a href="https://knc.sza.od.ua/" class="btn" target="_blank" rel="noopener noreferrer"><span>Product page</span><span class="sr"> - KnC: Kryvavitsa and the Monster</span><span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a>
             </div>
           </div>
         </article>
@@ -449,7 +529,7 @@
       <div class="grid eltr-grid">
         <article class="card project-card">
           <div class="proj-head">
-            <img src="assets/eltr.webp" alt="ELTR / Элементарная Торговля" width="46" height="46" loading="lazy" decoding="async">
+            <img src="assets/eltr.webp" alt="" width="46" height="46" loading="lazy" decoding="async">
             <div><h3 class="proj-title"><a href="https://eltr.od.ua/" target="_blank" rel="noopener">ELTR / ЭЛЕМЕНТАРНАЯ торговля<span class="gi gi-external" aria-hidden="true"></span><span class="sr">, Open in new window</span></a></h3><span class="pill">1C: Accounting &amp; Trade</span></div>
           </div>
           <p class="proj-desc">A solution for trade and inventory management: small stores, retail chains, service centers, workshops, work crews, and warehouses. Designed to simplify daily operations without unnecessary complexity.</p>
@@ -498,7 +578,7 @@
     </div>
   </footer>
 
-  <button type="button" class="to-top" id="toTop" aria-label="Scroll to top" title="Scroll to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><span class="gi gi-top" aria-hidden="true"></span></button>
+  <button type="button" class="to-top" id="toTop" aria-label="Scroll to top" title="Scroll to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><span class="gi gi-top" aria-hidden="true"></span><span class="tt-cap">Scroll to top</span></button>
   <span class="sr" role="status" aria-live="polite" id="copyStatus"></span>
 
   <script>
@@ -509,7 +589,9 @@
       var b=document.getElementById('themeBtn');
       if(!b)return;
       var theme=document.documentElement.getAttribute('data-theme')||'dark';
-      b.setAttribute('aria-label',b.getAttribute(theme==='light'?'data-to-dark':'data-to-light'));
+      var label=b.getAttribute(theme==='light'?'data-to-dark':'data-to-light');
+      b.setAttribute('aria-label',label);
+      b.setAttribute('title',label);
     }
 
     function toggleTheme(){

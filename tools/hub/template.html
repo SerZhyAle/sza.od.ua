@@ -93,8 +93,10 @@
     .hero .avatar{position:relative;width:60px;height:60px;margin:0;flex:none;border-radius:50%;background:var(--bg-2);border:1px solid var(--border);animation:logoIn .7s cubic-bezier(.34,1.2,.4,1) both, glow 3s 1s infinite alternate}
     .hero .avatar img{position:relative;width:100%;height:100%;border-radius:50%;object-fit:contain;padding:10%}
     @media(max-width:480px){.hero-id{gap:.75rem}.hero .avatar{width:48px;height:48px}.hero-id .av-text{flex:1 1 0}.hero-id .av-text h1{font-size:1.55rem}}
-    /* white logo = direct variant (dark theme); invert just the logo to black for the light theme */
-    html[data-theme="light"] .hero .avatar img{filter:invert(1)}
+    /* two renditions of the mark (PRODUCT-IDENTITY rule 3, site.identity): light on the dark theme, dark on the light one */
+    .hero .avatar img.on-light{display:none}
+    html[data-theme="light"] .hero .avatar img.on-dark{display:none}
+    html[data-theme="light"] .hero .avatar img.on-light{display:block}
     @keyframes glow{from{box-shadow:0 0 9px rgba(63,185,80,.22)}to{box-shadow:0 0 22px rgba(63,185,80,.5)}}
     @keyframes logoIn{from{opacity:0;transform:scale(.7) translateY(4px)}to{opacity:1;transform:scale(1) translateY(0)}}
     .button-group{margin-top:.2rem}
@@ -117,6 +119,10 @@
     .contact-boxes .cbx{text-align:left}
     .cbx-label{font-family:var(--font-heading);font-size:.62rem;font-weight:800;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);display:block;margin-bottom:.35rem}
     .privacy-note{font-size:.82rem;color:var(--muted);margin-bottom:1rem;line-height:1.45}
+    /* back to top: icon-only with its tooltip under a fine pointer; under a coarse pointer it shows its localized name
+       beside the glyph, the sighted touch route of BUTTONS 2.1 section 9 item D route 1 (no script, never re-resolved) */
+    .to-top .tt-cap{display:none}
+    @media(pointer:coarse){.to-top{padding:calc(4px*var(--ui-scale)) var(--ui-pad-x)}.to-top .tt-cap{display:inline}}
     /* phone (the kit's own 480 px breakpoint): the first product link sits inside the first screen. The platform line
        under the H1, the second intro sentence and the products subtitle restate text the page already carries (the
        card type labels, the first intro sentence), so they leave the phone page; the three hero commands stay
@@ -149,7 +155,7 @@
       <button type="button" data-lang="en" lang="en" aria-pressed="{{@pressed-en}}" onclick="goLanguage('en')">EN</button>
       <button type="button" data-lang="ua" lang="uk" aria-pressed="{{@pressed-ua}}" onclick="goLanguage('ua')">UA</button>
     </div>
-    <button type="button" class="theme-btn" id="themeBtn" aria-label="{{theme-to-light}}" data-to-light="{{theme-to-light}}" data-to-dark="{{theme-to-dark}}" onclick="toggleTheme()"><span class="gi gi-theme" aria-hidden="true"></span><span>{{theme-label}}</span></button>
+    <button type="button" class="theme-btn" id="themeBtn" aria-label="{{theme-to-light}}" title="{{theme-to-light}}" data-to-light="{{theme-to-light}}" data-to-dark="{{theme-to-dark}}" onclick="toggleTheme()"><span class="gi gi-theme" aria-hidden="true"></span></button>
     <a class="btn" href="mailto:sza@ukr.net"><span class="gi gi-email" aria-hidden="true"></span><span>{{hdr-cta}}</span></a>
   </header>
 
@@ -158,7 +164,7 @@
     <!-- HERO -->
     <header class="hero">
       <div class="hero-id">
-        <div class="avatar"><img src="{{@root}}assets/sz18_out_800x800_white_on_transp.webp" alt="{{logo-alt}}" width="60" height="60"></div>
+        <div class="avatar"><img class="on-dark" src="{{@root}}assets/identity/out/identity-120-on-dark.png" alt="" width="60" height="60"><img class="on-light" src="{{@root}}assets/identity/out/identity-120-on-light.png" alt="" width="60" height="60" loading="lazy"></div>
         <div class="av-text">
           <span class="eyebrow">{{hero-author}}</span>
           <h1>{{hero-title}}</h1>
@@ -226,7 +232,7 @@
     </div>
   </footer>
 
-  <button type="button" class="to-top" id="toTop" aria-label="{{scroll-top}}" title="{{scroll-top}}" onclick="window.scrollTo({top:0,behavior:'smooth'})"><span class="gi gi-top" aria-hidden="true"></span></button>
+  <button type="button" class="to-top" id="toTop" aria-label="{{scroll-top}}" title="{{scroll-top}}" onclick="window.scrollTo({top:0,behavior:'smooth'})"><span class="gi gi-top" aria-hidden="true"></span><span class="tt-cap">{{scroll-top}}</span></button>
   <span class="sr" role="status" aria-live="polite" id="copyStatus"></span>
 
   <script>
@@ -237,7 +243,9 @@
       var b=document.getElementById('themeBtn');
       if(!b)return;
       var theme=document.documentElement.getAttribute('data-theme')||'dark';
-      b.setAttribute('aria-label',b.getAttribute(theme==='light'?'data-to-dark':'data-to-light'));
+      var label=b.getAttribute(theme==='light'?'data-to-dark':'data-to-light');
+      b.setAttribute('aria-label',label);
+      b.setAttribute('title',label);
     }
 
     function toggleTheme(){

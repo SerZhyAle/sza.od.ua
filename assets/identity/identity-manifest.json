@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "product": "Serhii Zhyhunenko (SZA)",
+  "family": null,
+  "master": {
+    "raster": "assets/identity/master/mark.png",
+    "background": "#0A0F0A",
+    "sha256": "966cb313cd64b8a8b04993bc79aaece2350b3a64df010ac998e7c1cb06db6c2e"
+  },
+  "generator": "pwsh -NoProfile -File tools/identity/build-identity.ps1",
+  "renditions": [
+    {
+      "surface": "web.favicon-ico",
+      "path": "favicon.ico",
+      "format": "ico",
+      "width": 48,
+      "height": 48,
+      "sha256": "eab30d3e059ac3e51974d1c5ce7b7deda94ec2659963172c5dbe99fffa38fe3f"
+    },
+    {
+      "surface": "web.favicon-png",
+      "path": "favicon-16x16.png",
+      "format": "png",
+      "width": 16,
+      "height": 16,
+      "sha256": "640c9e7f0bf92c850c2e9d3a61197976a5c0af6ae7c06e80020fb3fb7628ca59"
+    },
+    {
+      "surface": "web.favicon-png",
+      "path": "favicon-32x32.png",
+      "format": "png",
+      "width": 32,
+      "height": 32,
+      "sha256": "2c75239b72ab6c16a5425e4e488b7447256376adeb05fb27495dbed4dad75495"
+    },
+    {
+      "surface": "other.favicon-96",
+      "path": "favicon-96x96.png",
+      "format": "png",
+      "width": 96,
+      "height": 96,
+      "sha256": "00119cc5980abd98b8ca9fde30762276ddc685c87b1408d7b029bd58f6f6d67f",
+      "source": "generated from assets/identity/master/mark.png by tools/identity/build-identity.ps1",
+      "licence": "the owner's own mark"
+    },
+    {
+      "surface": "web.apple-touch",
+      "path": "apple-touch-icon.png",
+      "format": "png",
+      "width": 180,
+      "height": 180,
+      "sha256": "3e1682a127b45b5d1a076a5cff84073a63a3920bf27b3af64866443ddfb8de30"
+    },
+    {
+      "surface": "web.manifest-192",
+      "path": "android-chrome-192x192.png",
+      "format": "png",
+      "width": 192,
+      "height": 192,
+      "sha256": "a7b592816a0d5119ecb1d93e37c8d7c24527f91531149e4700c1881185ac28e8"
+    },
+    {
+      "surface": "web.manifest-512",
+      "path": "android-chrome-512x512.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "sha256": "2bc6745d819a80e4c50caac63ca8a1ac4648854caad1bffdafd4b7106acda372"
+    },
+    {
+      "surface": "web.og-image",
+      "path": "assets/sza-hub-preview.png",
+      "format": "png",
+      "width": 1200,
+      "height": 630,
+      "sha256": "9626ca10eb93143d98e5dec847c781b299dd9363cce76893b316948215e3b81d"
+    },
+    {
+      "surface": "site.identity",
+      "path": "assets/identity/out/identity-120-on-dark.png",
+      "format": "png",
+      "width": 120,
+      "height": 120,
+      "sha256": "3f60ae875c8c280af12d77176c2072409243596b03b2c586b02b58c2e3f30368"
+    },
+    {
+      "surface": "site.identity",
+      "path": "assets/identity/out/identity-120-on-light.png",
+      "format": "png",
+      "width": 120,
+      "height": 120,
+      "sha256": "6e8d4cd609a23d49c3d9d7c81ffd61aee03449655ad06b3e7c6a17cac567b38e"
+    }
+  ]
+}

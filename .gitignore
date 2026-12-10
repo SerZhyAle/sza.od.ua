@@ -25,6 +25,57 @@ Desktop.ini
 
 # Planning and agent scratch - never published. deploy.bat runs `git add .`, so anything not listed here
 # reaches sza.od.ua about a minute after the push. The plan lives in PLAN/ (DOCUMENTATION_CONCEPT section 5).
+# REPO-LAYOUT 0.12 rule 8: keep internal agent rules, workflow trees, and portfolio/harness glue local.
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.agents/
+.codex/
+.gemini/
+memory/
+
 docs/
 PLAN/
+tasks/
+dev/
+DEV/
 temp/
+logs/
+DOWNLOADS/
+.secrets/
+test_media/
+spec-catalog*.jsonl
+RELEASE_QUEUE*.md
+RELEASE_READY.md
+
+.sza-canon.json
+.sza-profile.json
+DOCUMENT_REGISTRY.jsonl
+r0.ps1
+r0.cmd
+r1.ps1
+r1.cmd
+r2.ps1
+r2.cmd
+r3.ps1
+r3.cmd
+rs.ps1
+rs.cmd
+rm.ps1
+rm.cmd
+rw.ps1
+rw.cmd
+tools/harness.ps1
+
+# Obsolete drafts, legacy Google Sites mirror, one-off migration prompts, and local-only deploy/preflight scripts (HUBSIT-0046)
+CURRENT_STATE.md
+GOOGLE_SITES_TEXT.md
+SITE_DRAFT_RU.md
+google-sites-publish/
+kit/prompts/
+deploy.bat
+tools/check.ps1
+tools/docs-check.ps1
+tools/promotion-checkpoint.ps1
+tools/ui-check.ps1
