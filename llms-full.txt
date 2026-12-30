@@ -2,7 +2,7 @@
 
 > Serhii Zhyhunenko (SZA): practical tools for files, data, and everyday automation. Explore current Windows, Android, 1C, and AI-assisted development projects.
 
-A practical collection of independent projects for media, documents, storage, recurring actions, business accounting, and AI-assisted development. Each project page starts with what it does and how to begin using it. The hub at https://sza.od.ua/ is a static page in English, with Ukrainian at https://sza.od.ua/uk/ and Russian at https://sza.od.ua/ru/. Each product page is the authority for what it does and how to install it.
+A practical collection of independent projects for media, documents, storage, recurring actions, business accounting, and AI-assisted development. Each project page starts with what it does and how to begin using it. The hub at https://sza.od.ua/ is a static page in English, with 12 more languages each at https://sza.od.ua/<code>/ (ru, uk, de, it, es, fr, pt, ar, hi, bn, ur, zh). Each product page is the authority for what it does and how to install it.
 
 ## Products
 
@@ -10,7 +10,7 @@ A practical collection of independent projects for media, documents, storage, re
 
 - Type: Android App
 - Platform: Android
-- Product page: https://serzhyale.github.io/FastMediaSorter_mob_v2/
+- Product page: https://fastmediasorter.sza.od.ua/
 - Google Play: https://play.google.com/store/apps/details?id=com.sza.fastmediasorter
 - GitHub Releases: https://github.com/SerZhyAle/FastMediaSorter_mob_v2/releases/latest
 
@@ -32,6 +32,7 @@ Sort a large photo or video folder with one key per file: view, then move, copy,
 - Type: Web app
 - Platform: Web browser
 - Product page: https://serzhyale.github.io/FastMediaSorter_WEB/
+- GitHub Releases: https://github.com/SerZhyAle/FastMediaSorter_WEB/releases/latest
 
 Browse and play your media, sort files into folders and connect your devices through an exchange account in your browser.
 
@@ -59,14 +60,14 @@ Open books and documents in clean local HTML, then read or translate them in the
 
 ### FileDO
 
-- Type: CLI Storage Tool
+- Type: Windows two-panel file manager and CLI
 - Platform: Windows
 - Product page: https://serzhyale.github.io/FileDO/
 - Install with winget: `winget install --id SerZhyAle.FileDO -e`
 - Microsoft Store: https://apps.microsoft.com/detail/9PH1LPCMRG83
 - GitHub Releases: https://github.com/SerZhyAle/FileDO/releases/latest
 
-Check a drive before trusting it, measure storage performance, find duplicates, or carry out deliberate cleanup from the Windows terminal.
+Check a drive before trusting it, measure storage performance, find duplicates, or carry out deliberate cleanup from the Windows terminal. Its two-panel [FileDO Commander](https://serzhyale.github.io/FileDO/commander/) works alongside Fast Media Sorter as the Windows file manager for every device connected through the exchange server or Google Drive.
 
 ### OneClickRunner
 
@@ -102,15 +103,17 @@ Watch and listen to internet radio, live video, and RTSP streams from one place:
 - Platform: Android and Wear OS
 - Product page: https://serzhyale.github.io/StreamsPlayer_Android/
 - Google Play: https://play.google.com/store/apps/details?id=com.sza.streamsplayer
+- GitHub Releases: https://github.com/SerZhyAle/StreamsPlayer_Android/releases/latest
 
 Listen to internet radio and watch live video and RTSP streams on an Android phone and a Wear OS watch: search the channel catalog, keep your own channels and collections, and broadcast live from the phone's microphone or camera or from the watch's microphone.
 
 ### DeviceInfo
 
 - Type: Android and Wear OS App
-- Platform: Android
+- Platform: Android and Wear OS
 - Product page: https://serzhyale.github.io/DeviceInfo_Android/
 - Google Play: https://play.google.com/store/apps/details?id=com.sza.deviceinfo
+- GitHub Releases: https://github.com/SerZhyAle/DeviceInfo_Android/releases/latest
 
 See the full specification of your Android phone and Wear OS watch: system, hardware and SoC, display, memory and storage, battery with charge speed and estimated runtime, sensors, cameras, network, and diagnostics. A phone app and a watch app, with no server, no account, no telemetry, and no internet permission.
 
@@ -119,6 +122,8 @@ See the full specification of your Android phone and Wear OS watch: system, hard
 - Type: Android and Wear OS hiking kit
 - Platform: Android and Wear OS
 - Product page: https://serzhyale.github.io/Tourist_Android/
+- Google Play: https://play.google.com/store/apps/details?id=com.sza.tourist
+- GitHub Releases: https://github.com/SerZhyAle/Tourist_Android/releases/latest
 
 A hiking kit for your phone and Wear OS watch: compass dashboard, SOS, a flashlight that stays on in the rain, and a stopwatch for the group.
 
@@ -127,6 +132,8 @@ A hiking kit for your phone and Wear OS watch: compass dashboard, SOS, a flashli
 - Type: Android and Wear OS storage filler
 - Platform: Android and Wear OS
 - Product page: https://serzhyale.github.io/Filler_Android/
+- Google Play: https://play.google.com/store/apps/details?id=com.sza.filler
+- GitHub Releases: https://github.com/SerZhyAle/Filler_Android/releases/latest
 
 Fills the free space of a storage device with temporary files, then deletes them again - your own files stay as they are.
 
@@ -135,8 +142,29 @@ Fills the free space of a storage device with temporary files, then deletes them
 - Type: Turn-based survival puzzle
 - Platform: Android, Wear OS, Windows, Web
 - Product page: https://knc.sza.od.ua/
+- Play in browser: https://knc.sza.od.ua/play/
+- GitHub Releases: https://github.com/SerZhyAle/knc/releases/latest
 
-Turn-based survival puzzle game preserved from the 1999 DOS original across Android, Wear OS, Windows desktop, and web browsers (/play/): offline-first, zero telemetry, zero ads, 13 UI languages.
+Turn-based survival puzzle game preserved from the 1999 DOS original across Android, Wear OS, Windows desktop, and web browsers: offline-first, zero telemetry, zero ads, 13 UI languages.
+
+### SZA Windows Suite
+
+- Type: Windows catalog and installer
+- Platform: Windows
+- Product page: https://serzhyale.github.io/sza-windows-suite/
+- Microsoft Store: https://apps.microsoft.com/detail/9PJHVF2HT18J
+- GitHub Releases: https://github.com/SerZhyAle/sza-windows-suite/releases/latest
+
+Explore the SZA tools for Windows, see how they work together, and install only the ones you choose - interactively, from the command line, or from a verified offline bundle.
+
+### IP Manager
+
+- Type: Windows Desktop
+- Platform: Windows
+- Product page: https://serzhyale.github.io/internal_IP_manager/
+- GitHub Releases: https://github.com/SerZhyAle/internal_IP_manager/releases/latest
+
+Keep a local CSV inventory of LAN devices, check online status with async ping, scan IPv4 ranges, resolve hostnames and MAC addresses, and sync TP-Link DHCP reservations.
 
 ### ELTR / ЭЛЕМЕНТАРНАЯ торговля
 

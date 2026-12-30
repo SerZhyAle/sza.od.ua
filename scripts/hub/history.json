@@ -1,0 +1,95 @@
+{
+  "$comment": "HUBSIT-0135. Concise factual chronological milestones for the collapsible Project history & portfolio statistics block inside #contacts, rendered statically by scripts/build-locales.ps1 across all 13 hub locales. Dates use yyyy-MM and must be in ascending order; sandboxes and internal repositories are excluded.",
+  "items": [
+    {
+      "date": "1999-02",
+      "text": {
+        "en": "Original DOS version of KnC: Kryvavitsa and the Monster (13 February 1999), later preserved as a cross-platform puzzle game for Android, Wear OS, Windows, and web browsers.",
+        "ru": "Оригинальная версия KnC: Kryvavitsa and the Monster для DOS (13 февраля 1999 года), позже сохранённая как кроссплатформенная головоломка для Android, Wear OS, Windows и браузеров.",
+        "uk": "Оригінальна версія KnC: Kryvavitsa and the Monster для DOS (13 лютого 1999 року), згодом збережена як кросплатформна головоломка для Android, Wear OS, Windows і браузерів.",
+        "de": "Ursprüngliche DOS-Version von KnC: Kryvavitsa and the Monster (13. Februar 1999), später als plattformübergreifendes Puzzlespiel für Android, Wear OS, Windows und Webbrowser bewahrt.",
+        "it": "Versione originale per DOS di KnC: Kryvavitsa and the Monster (13 febbraio 1999), in seguito preservata come rompicapo multipiattaforma per Android, Wear OS, Windows e browser web.",
+        "es": "Versión original para DOS de KnC: Kryvavitsa and the Monster (13 de febrero de 1999), preservada después como juego de ingenio multiplataforma para Android, Wear OS, Windows y navegadores web.",
+        "fr": "Version DOS originale de KnC: Kryvavitsa and the Monster (13 février 1999), préservée ensuite comme jeu de réflexion multiplateforme pour Android, Wear OS, Windows et navigateurs web.",
+        "pt": "Versão original para DOS de KnC: Kryvavitsa and the Monster (13 de fevereiro de 1999), preservada depois como jogo de quebra-cabeça multiplataforma para Android, Wear OS, Windows e navegadores web.",
+        "ar": "الإصدار الأصلي لنظام DOS من لعبة KnC: Kryvavitsa and the Monster (13 فبراير 1999)، والتي حُفظت لاحقاً كلعبة ألغاز متعددة المنصات لنظام Android وWear OS وWindows ومتصفحات الويب.",
+        "hi": "KnC: Kryvavitsa and the Monster का मूल DOS संस्करण (13 फ़रवरी 1999), जिसे बाद में Android, Wear OS, Windows और वेब ब्राउज़र के लिए क्रॉस-प्लेटफ़ॉर्म पहेली गेम के रूप में संरक्षित किया गया।",
+        "bn": "KnC: Kryvavitsa and the Monster-এর মূল DOS সংস্করণ (১৩ ফেব্রুয়ারি ১৯৯৯), যা পরে Android, Wear OS, Windows ও ওয়েব ব্রাউজারের জন্য ক্রস-প্ল্যাটফর্ম ধাঁধার গেম হিসেবে সংরক্ষিত হয়েছে।",
+        "ur": "KnC: Kryvavitsa and the Monster کا اصل DOS ورژن (13 فروری 1999)، جسے بعد میں Android، Wear OS، Windows اور ویب براؤزرز کے لیے کراس پلیٹ فارم پہیلی گیم کے طور پر محفوظ کیا گیا۔",
+        "zh": "KnC: Kryvavitsa and the Monster 的 DOS 原版诞生（1999 年 2 月 13 日），后来被保存为支持 Android、Wear OS、Windows 和网页浏览器的跨平台解谜游戏。"
+      }
+    },
+    {
+      "date": "2026-06",
+      "text": {
+        "en": "Launch of the standalone sza.od.ua portfolio hub on GitHub Pages in English, Russian, and Ukrainian, uniting Fast Media Sorter (Android and Windows), CyrFlip, doc-html-translate, FileDO, OneClickRunner, Universal Agent Kit, and ELTR for 1C:Enterprise 8.",
+        "ru": "Запуск самостоятельного хаба-портфолио sza.od.ua на GitHub Pages на английском, русском и украинском языках, объединившего Fast Media Sorter (Android и Windows), CyrFlip, doc-html-translate, FileDO, OneClickRunner, Universal Agent Kit и ELTR для 1С:Предприятие 8.",
+        "uk": "Запуск самостійного хаба-портфоліо sza.od.ua на GitHub Pages англійською, російською та українською мовами, що об'єднав Fast Media Sorter (Android і Windows), CyrFlip, doc-html-translate, FileDO, OneClickRunner, Universal Agent Kit і ELTR для 1С:Підприємство 8.",
+        "de": "Start des eigenständigen Portfolio-Hubs sza.od.ua auf GitHub Pages auf Englisch, Russisch und Ukrainisch mit Fast Media Sorter (Android und Windows), CyrFlip, doc-html-translate, FileDO, OneClickRunner, Universal Agent Kit und ELTR für 1C:Enterprise 8.",
+        "it": "Lancio del hub portfolio autonomo sza.od.ua su GitHub Pages in inglese, russo e ucraino, riunendo Fast Media Sorter (Android e Windows), CyrFlip, doc-html-translate, FileDO, OneClickRunner, Universal Agent Kit ed ELTR per 1C:Enterprise 8.",
+        "es": "Lanzamiento del portal independiente sza.od.ua en GitHub Pages en inglés, ruso y ucraniano, reuniendo Fast Media Sorter (Android y Windows), CyrFlip, doc-html-translate, FileDO, OneClickRunner, Universal Agent Kit y ELTR para 1C:Enterprise 8.",
+        "fr": "Lancement du hub autonome sza.od.ua sur GitHub Pages en anglais, russe et ukrainien, réunissant Fast Media Sorter (Android et Windows), CyrFlip, doc-html-translate, FileDO, OneClickRunner, Universal Agent Kit et ELTR pour 1C:Enterprise 8.",
+        "pt": "Lançamento do portal independente sza.od.ua no GitHub Pages em inglês, russo e ucraniano, reunindo Fast Media Sorter (Android e Windows), CyrFlip, doc-html-translate, FileDO, OneClickRunner, Universal Agent Kit e ELTR para 1C:Enterprise 8.",
+        "ar": "إطلاق بوابة الأعمال المستقلة sza.od.ua على GitHub Pages باللغات الإنجليزية والروسية والأوكرانية، جامعةً Fast Media Sorter (لنظامي Android وWindows) وCyrFlip وdoc-html-translate وFileDO وOneClickRunner وUniversal Agent Kit وELTR لمنصة 1C:Enterprise 8.",
+        "hi": "अंग्रेज़ी, रूसी और यूक्रेनी में GitHub Pages पर स्वतंत्र sza.od.ua पोर्टफ़ोलियो हब का शुभारंभ, जिसमें Fast Media Sorter (Android और Windows), CyrFlip, doc-html-translate, FileDO, OneClickRunner, Universal Agent Kit और 1C:Enterprise 8 के लिए ELTR एक साथ आए।",
+        "bn": "ইংরেজি, রুশ ও ইউক্রেনীয় ভাষায় GitHub Pages-এ স্বতন্ত্র sza.od.ua পোর্টফোলিও হাব চালু হয়, যা Fast Media Sorter (Android ও Windows), CyrFlip, doc-html-translate, FileDO, OneClickRunner, Universal Agent Kit এবং 1C:Enterprise 8-এর জন্য ELTR-কে একত্রিত করে।",
+        "ur": "انگریزی، روسی اور یوکرینی زبانوں میں GitHub Pages پر خودمختار sza.od.ua پورٹ فولیو ہب کا آغاز، جس نے Fast Media Sorter (Android اور Windows)، CyrFlip، doc-html-translate، FileDO، OneClickRunner، Universal Agent Kit اور 1C:Enterprise 8 کے لیے ELTR کو یکجا کیا۔",
+        "zh": "独立的 sza.od.ua 作品集中心在 GitHub Pages 上线，提供英语、俄语和乌克兰语页面，汇集 Fast Media Sorter（Android 和 Windows）、CyrFlip、doc-html-translate、FileDO、OneClickRunner、Universal Agent Kit 以及面向 1C:Enterprise 8 的 ELTR。"
+      }
+    },
+    {
+      "date": "2026-07",
+      "text": {
+        "en": "STREAMS Player for Windows joins the catalog, with unified visual style, metadata, and direct release channels across product pages.",
+        "ru": "В каталог добавлен STREAMS Player для Windows, а страницы продуктов получили единый стиль оформления, метаданные и прямые каналы выпусков.",
+        "uk": "До каталогу додано STREAMS Player для Windows, а сторінки продуктів отримали єдиний стиль оформлення, метадані та прямі канали випусків.",
+        "de": "STREAMS Player für Windows wird in den Katalog aufgenommen, mit einheitlichem Erscheinungsbild, Metadaten und direkten Release-Kanälen auf allen Produktseiten.",
+        "it": "STREAMS Player per Windows entra nel catalogo, con stile visivo unificato, metadati e canali di rilascio diretti sulle pagine dei prodotti.",
+        "es": "STREAMS Player para Windows se suma al catálogo, con estilo visual unificado, metadatos y canales de publicación directos en las páginas de producto.",
+        "fr": "STREAMS Player pour Windows rejoint le catalogue, avec une présentation unifiée, des métadonnées et des canaux de diffusion directs sur les pages produits.",
+        "pt": "O STREAMS Player para Windows entra no catálogo, com visual unificado, metadados e canais diretos de lançamento nas páginas dos produtos.",
+        "ar": "انضم STREAMS Player لنظام Windows إلى الدليل، مع توحيد الأسلوب البصري والبيانات الوصفية وقنوات الإصدار المباشرة عبر صفحات المنتجات.",
+        "hi": "Windows के लिए STREAMS Player कैटलॉग में शामिल हुआ, और सभी उत्पाद पृष्ठों पर एकीकृत दृश्य शैली, मेटाडेटा तथा सीधे रिलीज़ चैनल जोड़े गए।",
+        "bn": "Windows-এর জন্য STREAMS Player ক্যাটালগে যুক্ত হয় এবং পণ্যের পৃষ্ঠাগুলোতে অভিন্ন দৃশ্যশৈলী, মেটাডেটা ও সরাসরি রিলিজ চ্যানেল চালু হয়।",
+        "ur": "Windows کے لیے STREAMS Player کیٹلاگ میں شامل ہوا اور پروڈکٹ صفحات پر یکساں بصری انداز، میٹا ڈیٹا اور براہِ راست ریلیز چینلز متعارف کرائے گئے۔",
+        "zh": "Windows 版 STREAMS Player 加入目录，各产品页面统一了视觉风格、元数据以及直接发布渠道。"
+      }
+    },
+    {
+      "date": "2026-11",
+      "text": {
+        "en": "Expansion into Android and Wear OS utilities and browser workflows with DeviceInfo, Tourist, and FastMediaSorter for Web, alongside dedicated static locale pages.",
+        "ru": "Расширение линейки утилит для Android и Wear OS и браузерных сценариев за счёт DeviceInfo, Tourist и FastMediaSorter for Web, а также запуск отдельных статических страниц локалей.",
+        "uk": "Розширення лінійки утиліт для Android і Wear OS та браузерних сценаріїв завдяки DeviceInfo, Tourist і FastMediaSorter for Web, а також запуск окремих статичних сторінок локалей.",
+        "de": "Erweiterung um Android- und Wear-OS-Werkzeuge sowie Browser-Workflows mit DeviceInfo, Tourist und FastMediaSorter for Web samt eigenen statischen Sprachseiten.",
+        "it": "Espansione verso utilità per Android e Wear OS e flussi nel browser con DeviceInfo, Tourist e FastMediaSorter for Web, insieme a pagine statiche dedicate per ciascuna lingua.",
+        "es": "Expansión hacia utilidades para Android y Wear OS y flujos en navegador con DeviceInfo, Tourist y FastMediaSorter for Web, junto con páginas estáticas dedicadas por idioma.",
+        "fr": "Extension vers les utilitaires Android et Wear OS et les usages navigateur avec DeviceInfo, Tourist et FastMediaSorter for Web, accompagnée de pages statiques dédiées par langue.",
+        "pt": "Expansão para utilitários de Android e Wear OS e fluxos no navegador com DeviceInfo, Tourist e FastMediaSorter for Web, além de páginas estáticas dedicadas por idioma.",
+        "ar": "التوسع نحو أدوات Android وWear OS وسير العمل في المتصفح مع DeviceInfo وTourist وFastMediaSorter for Web، إلى جانب صفحات محلية ثابتة مخصصة لكل لغة.",
+        "hi": "DeviceInfo, Tourist और FastMediaSorter for Web के साथ Android व Wear OS उपयोगिताओं और ब्राउज़र कार्यप्रवाह का विस्तार, साथ ही अलग स्थिर भाषा पृष्ठ।",
+        "bn": "DeviceInfo, Tourist এবং FastMediaSorter for Web-এর মাধ্যমে Android ও Wear OS ইউটিলিটি এবং ব্রাউজার কর্মপ্রবাহের সম্প্রসারণ, পাশাপাশি পৃথক স্ট্যাটিক ভাষার পৃষ্ঠা।",
+        "ur": "DeviceInfo، Tourist اور FastMediaSorter for Web کے ساتھ Android اور Wear OS یوٹیلیٹیز اور براؤزر ورک فلو میں توسیع، نیز الگ جامد زبان کے صفحات۔",
+        "zh": "新增 DeviceInfo、Tourist 和 FastMediaSorter for Web，扩展至 Android 与 Wear OS 实用工具及浏览器工作流，并上线独立的静态多语言页面。"
+      }
+    },
+    {
+      "date": "2026-12",
+      "text": {
+        "en": "StreamsPlayer (Android and Wear OS), Filler, KnC, SZA Windows Suite, and IP Manager join the catalog; the hub adds 13 interface languages with RTL support (Arabic and Urdu), platform filtering, quick previews, and an RSS release feed.",
+        "ru": "В каталог добавлены StreamsPlayer (Android и Wear OS), Filler, KnC, SZA Windows Suite и IP Manager; хаб получил 13 языков интерфейса с поддержкой RTL (арабский и урду), фильтрацию по платформам, быстрый обзор и RSS-ленту выпусков.",
+        "uk": "До каталогу додано StreamsPlayer (Android і Wear OS), Filler, KnC, SZA Windows Suite та IP Manager; хаб отримав 13 мов інтерфейсу з підтримкою RTL (арабська й урду), фільтрацію за платформами, швидкий огляд і RSS-стрічку випусків.",
+        "de": "StreamsPlayer (Android und Wear OS), Filler, KnC, SZA Windows Suite und IP Manager ergänzen den Katalog; der Hub erhält 13 Oberflächensprachen mit RTL-Unterstützung (Arabisch und Urdu), Plattformfilter, Schnellvorschau und einen RSS-Feed für Releases.",
+        "it": "StreamsPlayer (Android e Wear OS), Filler, KnC, SZA Windows Suite e IP Manager si aggiungono al catalogo; il hub introduce 13 lingue dell'interfaccia con supporto RTL (arabo e urdu), filtro per piattaforma, anteprima rapida e feed RSS dei rilasci.",
+        "es": "StreamsPlayer (Android y Wear OS), Filler, KnC, SZA Windows Suite e IP Manager se incorporan al catálogo; el portal añade 13 idiomas de interfaz con soporte RTL (árabe y urdu), filtrado por plataforma, vistas previas rápidas y un feed RSS de versiones.",
+        "fr": "StreamsPlayer (Android et Wear OS), Filler, KnC, SZA Windows Suite et IP Manager rejoignent le catalogue; le hub ajoute 13 langues d'interface avec prise en charge RTL (arabe et ourdou), le filtrage par plateforme, des aperçus rapides et un flux RSS des versions.",
+        "pt": "StreamsPlayer (Android e Wear OS), Filler, KnC, SZA Windows Suite e IP Manager chegam ao catálogo; o portal ganha 13 idiomas de interface com suporte RTL (árabe e urdu), filtro por plataforma, prévia rápida e feed RSS de lançamentos.",
+        "ar": "انضمام StreamsPlayer (لنظامي Android وWear OS) وFiller وKnC وSZA Windows Suite وIP Manager إلى الدليل؛ وتوسّع البوابة لتدعم 13 لغة واجهة مع اتجاه RTL (العربية والأردية)، والتصفية حسب المنصة، والمعاينة السريعة، وخلاصة RSS للإصدارات.",
+        "hi": "कैटलॉग में StreamsPlayer (Android और Wear OS), Filler, KnC, SZA Windows Suite और IP Manager जुड़े; हब में RTL समर्थन (अरबी और उर्दू) के साथ 13 इंटरफ़ेस भाषाएँ, प्लेटफ़ॉर्म फ़िल्टर, त्वरित पूर्वावलोकन और RSS रिलीज़ फ़ीड जोड़ी गईं।",
+        "bn": "ক্যাটালগে StreamsPlayer (Android ও Wear OS), Filler, KnC, SZA Windows Suite এবং IP Manager যুক্ত হয়েছে; হাবে RTL সহায়তা (আরবি ও উর্দু) সহ 13টি ইন্টারফেস ভাষা, প্ল্যাটফর্ম ফিল্টার, দ্রুত প্রিভিউ এবং RSS রিলিজ ফিড যোগ হয়েছে।",
+        "ur": "کیٹلاگ میں StreamsPlayer (Android اور Wear OS)، Filler، KnC، SZA Windows Suite اور IP Manager شامل ہوئے؛ ہب نے RTL سپورٹ (عربی اور اردو) کے ساتھ 13 انٹرفیس زبانیں، پلیٹ فارم فلٹرنگ، فوری پیش منظر اور RSS ریلیز فیڈ متعارف کروائیں۔",
+        "zh": "StreamsPlayer（Android 与 Wear OS）、Filler、KnC、SZA Windows Suite 和 IP Manager 加入目录；中心新增支持 RTL（阿拉伯语和乌尔都语）的 13 种界面语言、平台筛选、快速预览和 RSS 发布订阅。"
+      }
+    }
+  ]
+}

@@ -17,6 +17,8 @@ Desktop.ini
 *.keystore
 .env
 *token*
+# design tokens of the served UI kit, not a secret; pages.yml copies this file
+!kit/uikit/tokens.css
 *secret*
 
 # Local editor state - a per-machine tint, not a project setting, and `git add .` in deploy.bat
@@ -25,7 +27,7 @@ Desktop.ini
 
 # Planning and agent scratch - never published. deploy.bat runs `git add .`, so anything not listed here
 # reaches sza.od.ua about a minute after the push. The plan lives in PLAN/ (DOCUMENTATION_CONCEPT section 5).
-# REPO-LAYOUT 0.12 rule 8: keep internal agent rules, workflow trees, and portfolio/harness glue local.
+# REPO-LAYOUT 0.13 rule 8: keep internal agent rules, workflow trees, build results, and portfolio/harness glue local.
 CLAUDE.md
 AGENTS.md
 GEMINI.md
@@ -41,7 +43,12 @@ tasks/
 dev/
 DEV/
 temp/
+tmp/
+.scratchpad/
+release-verdicts/
 logs/
+dist/
+artifacts/
 DOWNLOADS/
 .secrets/
 test_media/
@@ -67,6 +74,7 @@ rm.cmd
 rw.ps1
 rw.cmd
 tools/harness.ps1
+scripts/harness.ps1
 
 # Obsolete drafts, legacy Google Sites mirror, one-off migration prompts, and local-only deploy/preflight scripts (HUBSIT-0046)
 CURRENT_STATE.md
@@ -79,3 +87,7 @@ tools/check.ps1
 tools/docs-check.ps1
 tools/promotion-checkpoint.ps1
 tools/ui-check.ps1
+scripts/check.ps1
+scripts/docs-check.ps1
+scripts/promotion-checkpoint.ps1
+scripts/ui-check.ps1

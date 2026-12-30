@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="{{@lang}}" dir="{{@dir}}" data-lang="{{@key}}" data-theme="dark">
+<head>
+  <!-- {{@generated}} -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a0f0a">
+  <title>{{title}}</title>
+  <meta name="description" content="{{meta-description}}">
+  <link rel="canonical" href="{{@url}}">
+{{@hreflang}}
+{{@feed-link}}
+
+  <!-- Open Graph / Twitter: static per locale page, the same strings as the title and description above. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Serhii Zhyhunenko (SZA)">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{meta-description}}">
+  <meta property="og:url" content="{{@url}}">
+  <meta property="og:image" content="https://sza.od.ua/assets/sza-hub-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{preview-alt}}">
+  <meta property="og:locale" content="{{og-locale}}">
+{{@og-alternates}}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{title}}">
+  <meta name="twitter:description" content="{{meta-description}}">
+  <meta name="twitter:image" content="https://sza.od.ua/assets/sza-hub-preview.png">
+  <meta name="twitter:image:alt" content="{{preview-alt}}">
+
+  <!-- Structured data: one @graph - WebSite, this WebPage, the Person, and the ItemList of the product pages.
+       Each list item points at the product's own landing, which carries that product's SoftwareApplication. -->
+  <script type="application/ld+json">
+{{@jsonld}}
+  </script>
+
+  <!-- Favicons -->
+  <link rel="icon" href="{{@root}}favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{@root}}favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{@root}}favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{@root}}apple-touch-icon.png">
+  <link rel="manifest" href="{{@root}}site.webmanifest">
+
+  <!-- Pre-paint: theme and input profile before first paint. The English root page also honours an explicit
+       language choice - a valid ?lang= / ?l= query or a stored sza-lang - by forwarding to /ru/ or /uk/
+       (PAGE-STYLE 3.7). It never forwards on navigator.language, so a crawler reads English here. -->
+  <script>
+  (function(){try{
+    var d=document.documentElement,t=null;try{t=localStorage.getItem('sza-theme');}catch(e){}
+    if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+    d.setAttribute('data-theme',t);
+    d.setAttribute('data-ui-profile',matchMedia('(pointer: coarse)').matches?'touch':'pointer');
+    var os='other';
+    try{
+      var ua=navigator.userAgent||'',pf=(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||'';
+      var wp=/windows phone/i.test(ua)||/windows phone/i.test(pf);
+      if(!wp&&(/^win/i.test(pf)||/windows/i.test(ua)))os='windows';
+      else if(!wp&&(/android/i.test(pf)||/android/i.test(ua)))os='android';
+    }catch(e){}
+    d.setAttribute('data-os',os);
+    if({{@forward}}){
+      var ok=['ru','en','uk','ua'],p=new URLSearchParams(location.search),q=(p.get('lang')||'').toLowerCase();
+      if(ok.indexOf(q)<0)q=(p.get('l')||'').toLowerCase();
+      if(ok.indexOf(q)<0)q='';
+      if(q==='uk')q='ua';
+      var l=q;if(!l)try{l=localStorage.getItem('sza-lang');}catch(e){}
+      if(l==='uk')l='ua';
+      if(q)try{localStorage.setItem('sza-lang',q);}catch(e){}
+      if(l==='ru'||l==='ua'){p.delete('lang');p.delete('l');var s=p.toString();
+        location.replace((l==='ru'?'ru/':'uk/')+(location.protocol==='file:'?'index.html':'')+(s?'?'+s:'')+location.hash);}
+    }
+  }catch(e){}})();
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- SZA shared kit (Pine + Gold) -->
+  <link rel="stylesheet" href="{{@root}}kit/sza-kit.css">
+  <!-- Sza.UiKit.Web 0.1.0 additive component layer (PAGE-STYLE 3.15, token source Sza.UiKit 0.3.0) -->
+  <link rel="stylesheet" href="{{@root}}kit/uikit/tokens.css">
+  <link rel="stylesheet" href="{{@root}}kit/uikit/glyphs.css">
+  <link rel="stylesheet" href="{{@root}}kit/uikit/sza-uikit.css">
+
+  <style>
+    /* ---- hub-specific (built on the kit) ---- */
+    /* put the extra width to use: 4-up project grid on large monitors */
+    @media(min-width:1360px){#github-projects .grid,.eltr-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+    /* a copy box may shrink inside its card instead of widening the grid column */
+    .proj-foot .copybox{min-width:0}
+    /* a winget command wraps at full box width with Copy on its own row, so the package id is never cut off */
+    .cbx[data-os="windows"] .copybox{flex-wrap:wrap}
+    .cbx[data-os="windows"] .copybox .cb-text{flex:1 1 100%;white-space:normal;overflow-wrap:anywhere}
+    .cbx[data-os="windows"] .copybox .copy{margin-inline-start:auto}
+    /* winget is Windows-only: hide winget copy boxes on non-Windows browsers before first paint */
+    html[data-os="other"] [data-os="windows"],html[data-os="android"] [data-os="windows"]{display:none}
+    .hero{text-align:start;padding:1.2rem 0}
+    .hero-id{display:flex;align-items:center;gap:1rem;margin-bottom:1rem;min-width:0}
+    .hero-id .av-text{min-width:0}
+    .hero-id .av-text h1{font-size:clamp(1.7rem,4vw,2.3rem);margin:0;line-height:1.1;overflow-wrap:anywhere;hyphens:auto}
+    .hero-id .av-text .kicker{display:block;margin:.2rem 0 0;overflow-wrap:anywhere;hyphens:auto}
+    .hero .lead{margin:0 0 .9rem;overflow-wrap:anywhere;hyphens:auto}
+    .hero .eyebrow{display:block;color:var(--muted);font-family:var(--font-heading);font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 .55rem;overflow-wrap:anywhere}
+    .hero .avatar{position:relative;width:60px;height:60px;margin:0;flex:none;border-radius:50%;background:var(--bg-2);border:1px solid var(--border);animation:logoIn .7s cubic-bezier(.34,1.2,.4,1) both, glow 3s 1s infinite alternate}
+    .hero .avatar img{position:relative;width:100%;height:100%;border-radius:50%;object-fit:contain;padding:10%}
+    @media(max-width:480px){.hero-id{gap:.75rem}.hero .avatar{width:48px;height:48px}.hero-id .av-text{flex:1 1 0}.hero-id .av-text h1{font-size:1.55rem}}
+    /* two renditions of the mark (PRODUCT-IDENTITY rule 3, site.identity): light on the dark theme, dark on the light one */
+    .hero .avatar img.on-light{display:none}
+    html[data-theme="light"] .hero .avatar img.on-dark{display:none}
+    html[data-theme="light"] .hero .avatar img.on-light{display:block}
+    @keyframes glow{from{box-shadow:0 0 9px rgba(63,185,80,.22)}to{box-shadow:0 0 22px rgba(63,185,80,.5)}}
+    @keyframes logoIn{from{opacity:0;transform:scale(.7) translateY(4px)}to{opacity:1;transform:scale(1) translateY(0)}}
+    .button-group{margin-top:.2rem}
+    .section-title{display:flex;align-items:center;gap:.7rem;font-family:var(--font-heading);font-size:1.6rem;font-weight:700;margin-bottom:.4rem;min-width:0}
+    .section-title>span{min-width:0;overflow-wrap:anywhere;hyphens:auto}
+    .section-title .h{color:var(--acc);flex:none}
+    .section-title::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--border),transparent)}
+    .section-desc{color:var(--muted);max-width:none;font-size:.95rem;margin-bottom:1.6rem;overflow-wrap:anywhere;hyphens:auto}
+    .grid>*{min-width:0}
+    .project-card{display:flex;flex-direction:column;min-width:0}
+    .proj-head{display:flex;gap:.9rem;align-items:center;margin-bottom:1rem;min-width:0}
+    .proj-head>div{min-width:0}
+    .proj-head img{flex:none;width:46px;height:46px;object-fit:contain;border-radius:10px;background:rgba(255,255,255,.03);border:1px solid var(--border);padding:4px}
+    .proj-title{font-family:var(--font-heading);font-weight:700;font-size:1.1rem;line-height:1.25;margin-bottom:.25rem;overflow-wrap:anywhere;hyphens:auto}
+    .proj-title a{color:var(--text)}
+    .proj-title a:hover,.proj-title a:focus-visible{color:var(--acc-strong);text-decoration:underline}
+    .proj-title .nw,.rel-name .nw,.proj-desc .nw{white-space:nowrap}
+    /* phone with a large font: the last word and its marker move to the next line together, and wrap inside only when
+       they are wider than the card (HUBSIT-0080) */
+    @media(max-width:480px){.proj-title .nw,.rel-name .nw,.proj-desc .nw{display:inline-block;max-width:100%;white-space:normal;text-decoration:inherit}}
+    .proj-title .gi-external,.rel-name .gi-external,.proj-desc .gi-external{width:.8em;height:.8em;margin-inline-start:.3em;vertical-align:baseline}
+    .proj-desc{color:var(--muted);font-size:.88rem;margin-bottom:.65rem;overflow-wrap:anywhere;hyphens:auto}
+    .proj-desc a{color:var(--acc-strong);text-decoration:underline;text-underline-offset:.16em}
+    .proj-desc a:hover,.proj-desc a:focus-visible{color:var(--acc)}
+    /* collapsible card long description (HUBSIT-0136): native details, light/dark/RTL/320px */
+    .proj-more{margin:0 0 1rem;min-width:0;max-width:100%}
+    .proj-more>summary{cursor:pointer;padding:.35rem 0;min-height:var(--ui-target,32px);align-content:center;font-family:var(--font-heading);font-size:.84rem;font-weight:600;color:var(--acc-strong);line-height:1.35;overflow-wrap:anywhere}
+    .proj-more>summary:hover,.proj-more>summary:focus-visible{color:var(--text)}
+    .proj-more>summary:focus-visible{outline:2px solid var(--acc-strong);outline-offset:2px;border-radius:4px}
+    .proj-more[open]>summary{margin-bottom:.2rem}
+    .proj-more-body{margin:.2rem 0 0;padding:.5rem 0 .15rem;border-top:1px solid var(--border);color:var(--muted);font-size:.86rem;line-height:1.5;overflow-wrap:anywhere;hyphens:auto}
+    .proj-foot{margin-top:auto;display:flex;flex-direction:column;gap:.8rem;min-width:0}
+    .proj-foot .cbx,.contact-boxes .cbx{min-width:0;max-width:100%}
+    .contact-card{text-align:start;padding:2.2rem;min-width:0;overflow-wrap:anywhere;hyphens:auto}
+    /* no hover lift on touch devices or on the non-clickable contact card (HUBSIT-0116) */
+    .card:hover{transform:none;border-color:var(--border);background:var(--card)}
+    @media(hover:hover){.card:not(.contact-card):hover{transform:translateY(-4px);border-color:var(--border-hover);background:var(--card-hover)}}
+    .contact-card ul{margin:.85rem 0;padding-inline-start:1.4rem}
+    .contact-card li+li{margin-top:.25rem}
+    .contact-card p+p{margin-top:.6rem}
+    .contact-boxes{display:flex;flex-wrap:wrap;gap:1rem;justify-content:flex-start;align-items:center;margin:1.4rem 0 0;min-width:0}
+    .contact-boxes .cbx{text-align:start}
+    .copybox{max-width:100%}
+    .copybox .copy{max-width:100%}
+    .pill,.chip{max-width:100%;overflow-wrap:anywhere}
+    .cbx-label{font-family:var(--font-heading);font-size:.62rem;font-weight:800;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);display:block;margin-bottom:.35rem;overflow-wrap:anywhere}
+    .privacy-note{font-size:.82rem;color:var(--muted);margin-bottom:1rem;line-height:1.45}
+    .privacy-note,.footer-bottom,.footer-bottom>span{min-width:0;overflow-wrap:anywhere}
+    .site-header{min-width:0}
+    /* anchor jumps stop below the sticky header; --hdr-h is its measured height (it wraps), the fallbacks serve no-script */
+    html{scroll-padding-top:calc(var(--hdr-h,52px) + 8px)}
+    @media(max-width:480px){html{scroll-padding-top:calc(var(--hdr-h,100px) + 8px)}}
+    .brand,.seg,.lang-more,.lang-more>summary{max-width:100%}
+    /* back to top: icon-only with its tooltip under a fine pointer; under a coarse pointer it shows its localized name
+       beside the glyph, the sighted touch route of BUTTONS 2.1 section 9 item D route 1 (no script, never re-resolved) */
+    /* the fixed button sits 18px above the viewport edge: the footer ends that far plus the button above the page end,
+       so at full scroll it covers no footer link, in either reading direction */
+    .site-footer{padding-bottom:calc(18px + var(--ui-target) + 8px)}
+    .to-top .tt-cap{display:none}
+    @media(pointer:coarse){.to-top{padding:calc(4px*var(--ui-scale)) var(--ui-pad-x)}.to-top .tt-cap{display:inline}}
+    /* keep short tooltips (Back to top, theme toggle) on one line instead of wrapping at the scrollbar edge (HUBSIT-0114) */
+    .uk-tip{white-space:nowrap;max-width:min(var(--uk-m-tip-max-width),calc(100vw - 8px))}
+    @media(max-width:300px){.uk-tip{white-space:normal}}
+    /* phone (the kit's own 480 px breakpoint): the first product link sits inside the first screen. The platform line
+       under the H1, the second intro sentence and the products subtitle restate text the page already carries (the
+       card type labels, the first intro sentence), so they leave the phone page; the three hero commands stay
+       (docs/UI_PROFILE.md V2, V6, V10). */
+    @media(max-width:480px){
+      .site-header{gap:calc(4px*var(--ui-scale))}
+      .site-header .brand{padding-inline-end:0}
+      .site-header .seg button{padding-inline:calc(6px*var(--ui-scale))}
+      .site-header .lang-more>summary{min-width:var(--ui-target);justify-content:center;padding-inline:.45rem}
+      .hero{padding:0 0 .25rem}
+      .hero-id{margin-bottom:.6rem}
+      .hero .eyebrow{margin-bottom:.35rem}
+      .hero-id .av-text h1{font-size:1.4rem}
+      .hero-id .av-text .kicker{display:none}
+      .hero .lead{margin-bottom:.6rem}
+      .hero .lead-more{display:none}
+      #github-projects{padding-top:.75rem}
+      #github-projects .section-title{font-size:1.35rem;margin-bottom:.75rem}
+      #github-projects .section-desc{display:none}
+      .project-card,.contact-card{padding:clamp(.75rem,4vw,1rem)}
+      .proj-more{margin-bottom:.75rem}
+      .proj-head{gap:clamp(.5rem,2.5vw,.9rem)}
+      .copybox{flex-wrap:wrap;padding:calc(4px*var(--ui-scale));padding-inline-start:clamp(.5rem,2.5vw,1rem)}
+      .copybox .cb-text{flex:1 1 5rem;min-width:0}
+    }
+    /* catalog filter (HUBSIT-0063): shown by script only; without script every card stays visible */
+    .catalog-filter{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .6rem;margin:0 0 1rem}
+    .catalog-filter[hidden],.cf-empty[hidden],.cf-reset[hidden]{display:none}
+    .cf-chips{display:flex;flex-wrap:wrap;gap:.4rem;min-width:0;max-width:100%}
+    .chip{min-width:var(--ui-target);min-height:var(--ui-target);font:inherit;font-size:.85rem;line-height:1.25;padding:.3rem .7rem;border-radius:999px;border:1px solid var(--border);background:transparent;color:var(--text);cursor:pointer}
+    .chip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+    .chip:focus-visible,.cf-search:focus-visible{outline:2px solid var(--acc-strong);outline-offset:2px}
+    .cf-search{flex:1 1 11rem;min-width:min(100%,var(--ui-target));min-height:var(--ui-target);font:inherit;font-size:.9rem;padding:.35rem .7rem;border-radius:8px;border:1px solid var(--border);background:var(--bg-2);color:var(--text)}
+    html[data-ui-profile="touch"] .cf-search{font-size:max(16px,1rem)}
+    @media(pointer:coarse){.cf-search{font-size:max(16px,1rem)}}
+    .project-card[hidden]{display:none}
+    .cf-empty{padding:1rem 0;color:var(--muted)}
+    .cf-empty p{margin:0 0 .6rem}
+    .cf-status{margin:0;font-size:.9rem;color:var(--muted)}
+    .cf-status:not(:empty){margin:0 0 .75rem}
+    @media(max-width:480px){.catalog-filter{gap:.35rem;margin-bottom:.6rem}.chip{font-size:.8rem;padding:.25rem .55rem}}
+    /* latest releases (HUBSIT-0066): a native details block, open without script; script only folds it on a narrow phone */
+    .rel-box{border:1px solid var(--border);border-radius:14px;background:var(--bg-2);padding:.2rem 1rem;min-width:0}
+    .rel-box>summary{cursor:pointer;padding:.6rem 0;font-weight:600;overflow-wrap:anywhere}
+    .rel-box>summary:focus-visible{outline:2px solid var(--acc-strong);outline-offset:2px}
+    .rel-list{list-style:none;margin:0;padding:0 0 .4rem}
+    .rel-item{display:grid;grid-template-columns:minmax(0,16rem) minmax(0,1fr);gap:.2rem 1rem;padding:.6rem 0;border-top:1px solid var(--border);min-width:0}
+    .rel-name{font-weight:600;min-width:0;overflow-wrap:anywhere}
+    .rel-name a{color:var(--text)}
+    .rel-name a:hover,.rel-name a:focus-visible{color:var(--acc-strong);text-decoration:underline}
+    .rel-meta{display:block;color:var(--muted);font-size:.82rem;font-weight:400}
+    .rel-sum{color:var(--muted);font-size:.9rem;margin:0;min-width:0;overflow-wrap:anywhere}
+    .rel-feed{margin:0;padding:.2rem 0 .7rem;font-size:.85rem;color:var(--muted);overflow-wrap:anywhere}
+    @media(max-width:560px){.rel-item{grid-template-columns:minmax(0,1fr)}}
+    @media(pointer:coarse),(max-width:480px){.rel-name a,.rel-feed a{display:inline-block;min-height:44px;padding-block:12px}}
+    /* quick preview (HUBSIT-0065, PAGE-CONTENT 1.6): button shown by script only; capture fetched on open only */
+    .pv-open[hidden]{display:none}
+    /* the eye marks the on-page preview apart from the links that leave the hub (HUBSIT-0104) */
+    .gi-view{--gi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E")}
+    .pv-dlg{width:min(48rem,calc(100vw - 1rem));max-height:calc(100dvh - 1rem);margin:auto;padding:0;border:1px solid var(--border);border-radius:14px;background:var(--bg-2);color:var(--text);overflow:auto;box-sizing:border-box}
+    .pv-dlg::backdrop{background:rgba(0,0,0,.6)}
+    .pv-in{padding:0 1.1rem .9rem;display:flex;flex-direction:column;gap:.6rem;min-width:0}
+    .pv-bar{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;margin:0 -1.1rem;padding:.5rem 1.1rem;background:var(--bg-2);border-bottom:1px solid var(--border)}
+    .pv-head{display:flex;gap:.75rem;align-items:center;min-width:0}
+    .pv-head>div{min-width:0}
+    .pv-title{margin:0 0 .25rem;font-size:1.2rem;overflow-wrap:anywhere}
+    .pv-shot{margin:0;text-align:center}
+    .pv-shot img{max-width:100%;max-height:max(10rem,min(34rem,calc(100dvh - 32rem)));height:auto;width:auto;border-radius:8px;border:1px solid var(--border)}
+    .pv-shot[hidden]{display:none}
+    .pv-sub{margin:0;font-size:1rem}
+    .pv-list{margin:0;padding-left:1.2rem}
+    .pv-facts{margin:0;color:var(--muted)}
+    .pv-foot{display:flex;flex-direction:column;gap:.6rem;min-width:0}
+    .pv-foot .btn-row{display:flex;flex-wrap:wrap;gap:.5rem}
+    .pv-dlg :focus-visible{outline:2px solid var(--acc-strong);outline-offset:2px}
+    @media(max-width:480px){.pv-in{padding:0 .8rem .8rem}.pv-bar{margin:0 -.8rem;padding:.45rem .8rem}}
+    /* language picker (HUBSIT-0067): a native details list of every locale, endonym and code, RU EN UA first; works without script */
+    .lang-more{position:relative}
+    .lang-more>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;min-height:var(--ui-target,32px);padding:0 .6rem;border:1px solid var(--ctl-border,var(--border));border-radius:var(--ui-radius,8px);background:var(--ctl-face,transparent);color:var(--text);font-family:var(--font-heading);font-weight:700;font-size:.85rem;white-space:nowrap}
+    .lang-more>summary::-webkit-details-marker{display:none}
+    .lang-more>summary::after{content:"";border:4px solid transparent;border-top-color:currentColor;margin-top:4px}
+    .lang-more[open]>summary::after{border-top-color:transparent;border-bottom-color:currentColor;margin-top:-4px}
+    .lang-more>summary.on{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+    .lang-more>summary:focus-visible{outline:2px solid var(--acc-strong);outline-offset:2px}
+    .lang-list{position:absolute;inset-inline-end:0;top:calc(100% + 6px);z-index:40;min-width:min(12.5rem,calc(100vw - 2rem));max-width:calc(100vw - 1rem);max-height:min(90vh,40rem);overflow:auto;margin:0;padding:.3rem;list-style:none;border:1px solid var(--border);border-radius:12px;background:var(--bg-2);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+    .lang-list a{display:flex;justify-content:space-between;gap:1rem;padding:.45rem .6rem;border-radius:8px;color:var(--text);text-decoration:none}
+    .lang-list a:hover,.lang-list a:focus-visible{background:var(--ctl-face-hover,var(--bg))}
+    .lang-list a:focus-visible{outline:2px solid var(--acc-strong);outline-offset:-2px}
+    .lang-list a[aria-current="page"]{color:var(--acc-strong);font-weight:700}
+    .lang-list .lc{color:var(--muted);font-family:var(--font-heading);font-weight:700;font-size:.8rem}
+    .lang-list li.sep{border-top:1px solid var(--border);margin-top:.25rem;padding-top:.25rem}
+    /* phone and high zoom: the list spans the sticky header, not the button (after the base rules so it wins) */
+    @media(max-width:480px){
+      .lang-more{position:static}
+      .lang-list{inset-inline-start:0;inset-inline-end:0;min-width:0;max-width:100%}
+    }
+    /* very short viewport (400% zoom, PAGE-STYLE 3.18): the header scrolls away; relative, not static, keeps it the
+       language list's containing block */
+    @media(max-height:320px){.site-header{position:relative}html{scroll-padding-top:0}}
+    /* project history & portfolio statistics (HUBSIT-0135): native details block, closed without script */
+    .hist-box{margin:1.15rem 0 1.25rem;border:1px solid var(--border);border-radius:12px;background:var(--bg-2);padding:.15rem 1rem;min-width:0;max-width:100%}
+    .hist-box>summary{cursor:pointer;padding:.6rem 0;min-height:var(--ui-target,32px);line-height:1.35;font-family:var(--font-heading);font-weight:700;font-size:.95rem;color:var(--text);overflow-wrap:anywhere}
+    .hist-box>summary:focus-visible{outline:2px solid var(--acc-strong);outline-offset:2px}
+    .hist-body{padding:.25rem 0 .85rem;border-top:1px solid var(--border);min-width:0}
+    .hist-sub{font-family:var(--font-heading);font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:.75rem 0 .5rem;overflow-wrap:anywhere}
+    .hist-sub:first-child{margin-top:.45rem}
+    .hist-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.5rem),1fr));gap:.55rem;margin:0;padding:0;min-width:0}
+    .hist-stat{display:flex;flex-direction:column-reverse;gap:.15rem;padding:.55rem .7rem;border:1px solid var(--border);border-radius:10px;background:var(--card);min-width:0}
+    .hist-stat dt{font-size:.78rem;color:var(--muted);line-height:1.3;overflow-wrap:anywhere;hyphens:auto}
+    .hist-stat dd{margin:0;align-self:flex-start;font-family:var(--font-heading);font-size:1.1rem;font-weight:700;color:var(--acc-strong);line-height:1.2;overflow-wrap:anywhere}
+    .contact-card .hist-list{list-style:none;margin:0;padding:0;min-width:0}
+    .contact-card .hist-item{display:grid;grid-template-columns:minmax(0,5.25rem) minmax(0,1fr);gap:.2rem .85rem;padding:.5rem 0;border-top:1px solid var(--border);margin:0;min-width:0}
+    .contact-card .hist-item:first-child{border-top:0;padding-top:.2rem}
+    .hist-date{justify-self:start;font-family:var(--font-heading);font-weight:700;font-size:.86rem;color:var(--acc-strong)}
+    @media(min-width:481px){.hist-date{white-space:nowrap}}
+    .hist-text{font-size:.9rem;color:var(--muted);line-height:1.45;min-width:0;overflow-wrap:anywhere;hyphens:auto}
+    @media(max-width:480px){.hist-box{padding:.1rem .7rem}.contact-card .hist-item{grid-template-columns:minmax(0,1fr)}}
+    /* right-to-left pages (ar, ur): phone, email and commands stay left-to-right */
+    [dir="rtl"] .cb-text,[dir="rtl"] .ltr,[dir="rtl"] .hist-date,[dir="rtl"] .hist-stat dd{direction:ltr;unicode-bidi:isolate}
+    /* restore PAGE-STYLE 3.12 forced-colors CanvasText on bare .gi after additive glyphs.css */
+    @media(forced-colors:active){.gi{background-color:CanvasText}}
+  </style>
+</head>
+<body>
+
+  <!-- BACKGROUND -->
+  <div class="bg-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div></div>
+
+  <!-- STICKY HEADER -->
+  <header class="site-header" tabindex="-1">
+    <span class="brand">SZA<span class="dot">.</span></span>
+    <div class="seg" role="group" aria-label="{{language-label}}">
+      <button type="button" data-lang="ru" lang="ru" aria-pressed="{{@pressed-ru}}" onclick="goLanguage('ru')">RU</button>
+      <button type="button" data-lang="en" lang="en" aria-pressed="{{@pressed-en}}" onclick="goLanguage('en')">EN</button>
+      <button type="button" data-lang="ua" lang="uk" aria-pressed="{{@pressed-ua}}" onclick="goLanguage('ua')">UA</button>
+    </div>
+{{@lang-picker}}
+    <button type="button" class="theme-btn" id="themeBtn" aria-label="{{theme-to-light}}" title="{{theme-to-light}}" data-uk-tip="{{theme-to-light}}" data-to-light="{{theme-to-light}}" data-to-dark="{{theme-to-dark}}" onclick="toggleTheme()"><span class="gi gi-theme" aria-hidden="true"></span></button>
+    <a class="btn" href="mailto:sza@ukr.net"><span class="gi gi-email" aria-hidden="true"></span><span>{{hdr-cta}}</span></a>
+  </header>
+
+  <div class="container">
+
+    <!-- HERO -->
+    <header class="hero">
+      <div class="hero-id">
+        <div class="avatar"><img class="on-dark" src="{{@root}}assets/identity/out/identity-120-on-dark.png" alt="" width="60" height="60"><img class="on-light" src="{{@root}}assets/identity/out/identity-120-on-light.png" alt="" width="60" height="60" loading="lazy"></div>
+        <div class="av-text">
+          <span class="eyebrow">{{hero-author}}</span>
+          <h1>{{hero-title}}</h1>
+          <span class="kicker">{{hero-subtitle}}</span>
+        </div>
+      </div>
+      <p class="lead">{{hero-desc}}<span class="lead-more"> {{hero-desc-more}}</span></p>
+      <div class="button-group btn-row">
+        <a href="#github-projects" class="btn btn-primary">{{hero-primary}}</a>
+        <a href="#1c-projects" class="btn">{{hero-1c}}</a>
+        <a href="#contacts" class="btn btn-ghost">{{hero-contact}}</a>
+      </div>
+    </header>
+
+    <!-- PRODUCTS (cards rendered from tools/hub/products.json) -->
+    <section class="section" id="github-projects">
+      <h2 class="section-title"><span class="h" aria-hidden="true">#</span> <span>{{projects-title}}</span></h2>
+      <p class="section-desc">{{projects-desc}}</p>
+      <div class="catalog-filter" id="catalogFilter" role="group" aria-label="{{filter-label}}" hidden>
+        <div class="cf-chips">
+          <button type="button" class="chip" data-filter="all" aria-pressed="true">{{filter-all}} (<span class="cf-n"></span>)</button>
+          <button type="button" class="chip" data-filter="windows" aria-pressed="false">{{filter-windows}} (<span class="cf-n"></span>)</button>
+          <button type="button" class="chip" data-filter="android" aria-pressed="false">{{filter-android}} (<span class="cf-n"></span>)</button>
+          <button type="button" class="chip" data-filter="web" aria-pressed="false">{{filter-web}} (<span class="cf-n"></span>)</button>
+          <button type="button" class="chip" data-filter="any" aria-pressed="false">{{filter-any}} (<span class="cf-n"></span>)</button>
+        </div>
+        <input type="search" class="cf-search" id="catalogSearch" aria-label="{{search-label}}" placeholder="{{search-placeholder}}" autocomplete="off">
+        <button type="button" class="btn btn-ghost cf-reset" id="catalogReset" hidden>{{filter-reset}}</button>
+      </div>
+      <p class="cf-status" id="catalogStatus" role="status" data-text="{{filter-status}}"></p>
+      <div class="cf-empty" id="catalogEmpty" hidden><p id="catalogEmptyText" data-search="{{filter-empty-search}}" data-both="{{filter-empty}}">{{filter-empty}}</p><button type="button" class="btn" id="catalogShowAll">{{filter-show-all}}</button></div>
+      <div class="grid" id="catalogGrid">
+{{@cards-main}}
+      </div>
+    </section>
+{{@releases}}
+    <!-- 1C / ELTR -->
+    <section class="section" id="1c-projects">
+      <h2 class="section-title"><span class="h" aria-hidden="true">#</span> <span>{{sec-1c-title}}</span></h2>
+      <p class="section-desc">{{sec-1c-desc}}</p>
+      <div class="grid eltr-grid">
+{{@cards-1c}}
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contacts">
+      <h2 class="section-title"><span class="h" aria-hidden="true">#</span> <span>{{contacts-title}}</span></h2>
+      <div class="card contact-card">
+        <p class="lead">{{about-intro}}</p>
+        <ul>
+          <li>{{about-p1}}</li>
+          <li>{{about-p2}}</li>
+          <li>{{about-p3}}</li>
+          <li>{{about-p4}}</li>
+        </ul>
+        <ul>
+          <li>{{about-m1}}</li>
+          <li>{{about-m2}}</li>
+          <li>{{about-m3}}</li>
+          <li>{{about-m4}}</li>
+        </ul>
+{{@project-history}}
+        <p class="lead">{{contacts-text}}</p>
+        <p>{{contacts-reply}}</p>
+        <div class="contact-boxes">
+          <div class="cbx">
+            <span class="cbx-label" id="lbl-phone">{{phone-label}}</span>
+            <div class="copybox"><span class="cb-text" dir="ltr">+356 9957 6364</span><button type="button" class="copy" aria-describedby="lbl-phone" data-copy="+356 9957 6364"><span class="gi gi-copy" aria-hidden="true"></span><span class="cl"><span class="cl-idle">{{copy}}</span><span class="cl-done">{{copied}}</span></span></button></div>
+          </div>
+          <div class="cbx">
+            <span class="cbx-label" id="lbl-email">{{email-label}}</span>
+            <div class="copybox"><span class="cb-text" dir="ltr">sza@ukr.net</span><button type="button" class="copy" aria-describedby="lbl-email" data-copy="sza@ukr.net"><span class="gi gi-copy" aria-hidden="true"></span><span class="cl"><span class="cl-idle">{{copy}}</span><span class="cl-done">{{copied}}</span></span></button></div>
+          </div>
+          <a href="mailto:sza@ukr.net" class="btn">
+            <span class="gi gi-email" aria-hidden="true"></span><span>{{contacts-btn}}</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="privacy-note">{{privacy-note}}</p>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Serhii Zhyhunenko. <span>{{footer-copyright}}</span></span>
+        <span><a href="https://sza.od.ua">sza.od.ua</a> · <a href="https://github.com/SerZhyAle" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/serhii-zhyhunenko-a4600388/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="mailto:sza@ukr.net" dir="ltr">sza@ukr.net</a>{{@footer-feed}}</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" id="toTop" aria-label="{{scroll-top}}" title="{{scroll-top}}" data-uk-tip="{{scroll-top}}" onclick="scrollToTop()"><span class="gi gi-top" aria-hidden="true"></span><span class="tt-cap">{{scroll-top}}</span></button>
+  <span class="sr" role="status" aria-live="polite" id="copyStatus"></span>
+  <dialog class="pv-dlg" id="pvDialog" aria-labelledby="pvTitle"><div class="pv-in"><div class="pv-bar"><button type="button" class="btn btn-ghost" id="pvClose">{{pv-close}}</button></div><div id="pvBody"></div></div></dialog>
+
+  <script src="{{@root}}kit/uikit/sza-uikit.js" defer></script>
+  <script>
+    var HUB_ROOT='{{@root}}';
+
+    (function(){
+      var h=document.querySelector('.site-header');
+      function measure(){document.documentElement.style.setProperty('--hdr-h',Math.ceil(h.getBoundingClientRect().height)+'px');}
+      measure();
+      if(window.ResizeObserver)new ResizeObserver(measure).observe(h,{box:'border-box'});
+      else window.addEventListener('resize',measure);
+    })();
+
+    function setMeta(t){var m=document.querySelector('meta[name=theme-color]');if(m)m.content=(t==='light')?'#eef3ea':'#0a0f0a';}
+    function setThemeButtonLabel(){
+      var b=document.getElementById('themeBtn');
+      if(!b)return;
+      var theme=document.documentElement.getAttribute('data-theme')||'dark';
+      var label=b.getAttribute(theme==='light'?'data-to-dark':'data-to-light');
+      b.setAttribute('aria-label',label);
+      b.setAttribute('title',label);
+      b.setAttribute('data-uk-tip',label);
+    }
+
+    function toggleTheme(){
+      var next=document.documentElement.getAttribute('data-theme')==='light'?'dark':'light';
+      if(window.SzaUiKit&&window.SzaUiKit.setTheme)window.SzaUiKit.setTheme(next);
+      else document.documentElement.setAttribute('data-theme',next);
+      try{localStorage.setItem('sza-theme',next);}catch(e){}
+      setMeta(next);
+      setThemeButtonLabel();
+      refreshThemeTip();
+    }
+
+    /* The kit reads data-uk-tip only on mouseover / focusin, so an already open tooltip is told to read it again. */
+    function refreshThemeTip(){
+      var b=document.getElementById('themeBtn'),tip=document.querySelector('.uk-tip');
+      if(b&&tip&&tip.style.visibility==='visible')b.dispatchEvent(new MouseEvent('mouseover',{bubbles:true}));
+    }
+
+    /* Keep tooltips on one line inside the client viewport (excluding scrollbar), and place Back to top's tooltip
+       beside the button so it clears the footer links above (HUBSIT-0114). */
+    function refineTip(e){
+      var tip=document.querySelector('.uk-tip');
+      if(!tip||tip.style.visibility!=='visible')return;
+      var target=null;
+      for(var n=e.target;n&&n!==document.body;n=n.parentNode){
+        if(n.getAttribute&&n.getAttribute('data-uk-tip')){target=n;break;}
+      }
+      if(!target)return;
+      tip.style.left='0px';
+      var r=target.getBoundingClientRect(),cw=document.documentElement.clientWidth;
+      var w=tip.offsetWidth,h=tip.offsetHeight;
+      if(target.id==='toTop'&&r.left-6-w>=4){
+        tip.style.left=(r.left-6-w)+'px';
+        tip.style.top=Math.max(4,Math.min(window.innerHeight-h-4,Math.round(r.top+(r.height-h)/2)))+'px';
+      }else{
+        var top=r.top-h-4;
+        if(top<4)top=r.bottom+4;
+        tip.style.top=top+'px';
+        tip.style.left=Math.max(4,Math.min(r.left,cw-w-4))+'px';
+      }
+    }
+
+    /* Move focus to the top header landmark before Back to top hides on scroll (HUBSIT-0114). */
+    function scrollToTop(){
+      window.scrollTo({top:0,behavior:'smooth'});
+      var hdr=document.querySelector('.site-header');
+      if(hdr)hdr.focus({preventScroll:true});
+    }
+
+    /* A choice is stored (sza-lang keeps ru / en / ua) and then opens that locale's own page. */
+    function goLanguage(k){
+      if(k==='uk')k='ua';
+      if(k!=='ru'&&k!=='en'&&k!=='ua')return;
+      try{localStorage.setItem('sza-lang',k);}catch(e){}
+      if(document.documentElement.getAttribute('data-lang')===k)return;
+      var to=HUB_ROOT+(k==='ru'?'ru/':k==='ua'?'uk/':'');
+      if(location.protocol==='file:')to+='index.html';else if(!to)to='./';
+      location.href=to+location.hash;
+    }
+
+    /* The picker (HUBSIT-0067): RU, EN and UA write sza-lang before the link navigates; a further locale never does
+       (PAGE-STYLE 4.2). Every entry is a plain link, so the list works without script; script only adds index.html on
+       a local file, keeps the hash, and closes the list on Escape or an outside click. */
+    (function(){
+      var box=document.getElementById('langMore');if(!box)return;
+      box.querySelectorAll('a[href]').forEach(function(a){
+        if(location.protocol==='file:'){var h=a.getAttribute('href');a.setAttribute('href',(h==='./'?'':h)+'index.html');}
+        a.addEventListener('click',function(){
+          var k=a.getAttribute('data-primary');
+          if(k)try{localStorage.setItem('sza-lang',k);}catch(e){}
+          if(location.hash)a.setAttribute('href',a.getAttribute('href').split('#')[0]+location.hash);
+        });
+      });
+      document.addEventListener('click',function(e){if(box.open&&!box.contains(e.target))box.open=false;});
+      document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.open){box.open=false;box.querySelector('summary').focus();}});
+    })();
+
+    function wireCopy(scope){
+      (scope||document).querySelectorAll('.copy').forEach(function(b){
+        b.addEventListener('click',function(){
+          var txt=b.getAttribute('data-copy')||'';
+          var done=function(){ b.classList.add('done');
+            var s=document.getElementById('copyStatus'),w=b.querySelector('.cl-done');
+            if(s){ s.textContent=''; setTimeout(function(){ s.textContent=w?w.textContent:''; },30); }
+            setTimeout(function(){ b.classList.remove('done'); },1600); };
+          if(window.SzaUiKit&&window.SzaUiKit.copyText){ window.SzaUiKit.copyText(txt).then(done,done); }
+          else if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(done).catch(done); }
+          else{ var t=document.createElement('textarea'); t.value=txt; document.body.appendChild(t); t.select();
+            try{document.execCommand('copy');}catch(e){} document.body.removeChild(t); done(); }
+        });
+      });
+    }
+
+    /* Quick preview: one native modal dialog filled from the card's inert template; the capture's src is set only on open. */
+    function wirePreview(){
+      var dlg=document.getElementById('pvDialog'),body=document.getElementById('pvBody'),opener=null;
+      if(!dlg||typeof dlg.showModal!=='function'||!('content' in document.createElement('template')))return;
+      function shut(){if(dlg.open)dlg.close();}
+      dlg.addEventListener('close',function(){body.textContent='';if(opener){opener.focus();opener=null;}});
+      dlg.addEventListener('click',function(e){if(e.target===dlg)shut();});
+      document.getElementById('pvClose').addEventListener('click',shut);
+      document.querySelectorAll('.pv-open').forEach(function(b){
+        var tpl=document.getElementById('pv-'+b.getAttribute('data-pv'));
+        if(!tpl)return;
+        b.hidden=false;
+        b.addEventListener('click',function(){
+          body.textContent='';
+          body.appendChild(tpl.content.cloneNode(true));
+          var t=body.querySelector('.pv-title');if(t)t.id='pvTitle';
+          var img=body.querySelector('.pv-shot img');
+          if(img){img.addEventListener('error',function(){img.parentNode.hidden=true;});img.src=img.getAttribute('data-src');}
+          wireCopy(body);
+          opener=b;dlg.showModal();
+          document.getElementById('pvClose').focus();
+        });
+      });
+    }
+
+    /* Stable OS-aware ordering of #catalogGrid cards (HUBSIT-0133): compatible first, web/any middle,
+       opposite-OS-only last; canonical HTML order untouched on other/no-JS; zero storage, cookies, or requests. */
+    function orderCatalogCards(){
+      var os=document.documentElement.getAttribute('data-os');
+      if(os!=='windows'&&os!=='android')return;
+      var grid=document.getElementById('catalogGrid');
+      if(!grid)return;
+      var cards=[].slice.call(grid.querySelectorAll('.project-card'));
+      if(cards.length<2)return;
+      function has(c,f){return (' '+(c.getAttribute('data-platforms')||'')+' ').indexOf(' '+f+' ')>=0;}
+      var other=os==='windows'?'android':'windows';
+      function rank(c){
+        if(has(c,os))return 0;
+        if(has(c,other)&&!has(c,'web')&&!has(c,'any'))return 2;
+        return 1;
+      }
+      var ordered=cards.map(function(c,i){return {el:c,r:rank(c),i:i};});
+      ordered.sort(function(a,b){return (a.r-b.r)||(a.i-b.i);});
+      var changed=ordered.some(function(x,i){return x.el!==cards[i];});
+      if(!changed)return;
+      var frag=document.createDocumentFragment();
+      ordered.forEach(function(x){frag.appendChild(x.el);});
+      grid.appendChild(frag);
+    }
+
+    /* Platform chips + instant search over the main grid; local only, no storage, no requests. */
+    function wireCatalogFilter(){
+      var bar=document.getElementById('catalogFilter'),grid=document.getElementById('catalogGrid');
+      if(!bar||!grid)return;
+      var cards=[].slice.call(grid.querySelectorAll('.project-card')),chips=[].slice.call(bar.querySelectorAll('.chip'));
+      var q=document.getElementById('catalogSearch'),rst=document.getElementById('catalogReset'),empty=document.getElementById('catalogEmpty');
+      var status=document.getElementById('catalogStatus'),emptyText=document.getElementById('catalogEmptyText');
+      /* Index card text including collapsed <details class="proj-more"> body while excluding the repeated summary label. */
+      var texts=cards.map(function(c){
+        var cl=c.cloneNode(true),sum=cl.querySelector('.proj-more>summary');
+        if(sum)sum.remove();
+        return cl.textContent.replace(/\s+/g,' ').toLowerCase();
+      });
+      var valid=['all','windows','android','web','any'],cur='all';
+      function has(c,f){return (' '+c.getAttribute('data-platforms')+' ').indexOf(' '+f+' ')>=0;}
+      chips.forEach(function(b){
+        var f=b.getAttribute('data-filter');
+        b.querySelector('.cf-n').textContent=f==='all'?cards.length:cards.filter(function(c){return has(c,f);}).length;
+      });
+      function apply(write){
+        var t=q.value.trim().toLowerCase(),shown=0;
+        cards.forEach(function(c,i){
+          var ok=(cur==='all'||has(c,cur))&&(!t||texts[i].indexOf(t)>=0);
+          c.hidden=!ok;if(ok)shown++;
+        });
+        chips.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-filter')===cur?'true':'false');});
+        rst.hidden=(cur==='all'&&!t);
+        status.textContent=(cur==='all'&&!t)?'':status.getAttribute('data-text').replace('{shown}',shown).replace('{total}',cards.length);
+        emptyText.textContent=emptyText.getAttribute(cur==='all'?'data-search':'data-both');
+        empty.hidden=shown>0;
+        if(write&&window.history&&history.replaceState&&location.protocol!=='file:'){
+          try{var u=new URL(location.href);if(cur==='all')u.searchParams.delete('platform');else u.searchParams.set('platform',cur);history.replaceState(null,'',u.pathname+u.search+u.hash);}catch(e){}
+        }
+      }
+      function reset(){
+        cur='all';q.value='';apply(true);
+        var all=bar.querySelector('.chip[data-filter="all"]');
+        if(all)all.focus();
+      }
+      chips.forEach(function(b){b.addEventListener('click',function(){cur=b.getAttribute('data-filter');apply(true);});});
+      q.addEventListener('input',function(){apply(false);});
+      rst.addEventListener('click',reset);
+      document.getElementById('catalogShowAll').addEventListener('click',reset);
+      try{var p=new URLSearchParams(location.search).get('platform');if(p&&valid.indexOf(p)>=0)cur=p;}catch(e){}
+      bar.hidden=false;apply(false);
+    }
+
+    document.addEventListener('DOMContentLoaded',function(){
+      if(window.SzaUiKit&&window.SzaUiKit.strings&&!window.SzaUiKit.strings.uk){
+        window.SzaUiKit.strings.uk={
+          '\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c':'\u041a\u043e\u043f\u0456\u044e\u0432\u0430\u0442\u0438',
+          '\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e':'\u0421\u043a\u043e\u043f\u0456\u0439\u043e\u0432\u0430\u043d\u043e',
+          '\u0412\u044b\u0434\u0435\u043b\u0435\u043d\u043e - \u0441\u043a\u043e\u043f\u0438\u0440\u0443\u0439\u0442\u0435 \u0432\u0440\u0443\u0447\u043d\u0443\u044e (Ctrl+C)':'\u0412\u0438\u0434\u0456\u043b\u0435\u043d\u043e - \u0441\u043a\u043e\u043f\u0456\u044e\u0439\u0442\u0435 \u0432\u0440\u0443\u0447\u043d\u0443 (Ctrl+C)',
+          '\u0415\u0449\u0451':'\u0429\u0435',
+          '\u0417\u0430\u043a\u0440\u044b\u0442\u044c':'\u0417\u0430\u043a\u0440\u0438\u0442\u0438',
+          '\u0421\u043f\u0440\u0430\u0432\u043a\u0430':'\u0414\u043e\u0432\u0456\u0434\u043a\u0430',
+          '\u0420\u0430\u0437\u0432\u0435\u0440\u043d\u0443\u0442\u044c':'\u0420\u043e\u0437\u0433\u043e\u0440\u043d\u0443\u0442\u0438',
+          '\u0421\u0432\u0435\u0440\u043d\u0443\u0442\u044c':'\u0417\u0433\u043e\u0440\u043d\u0443\u0442\u0438',
+          '\u041e\u0442\u043c\u0435\u043d\u0430':'\u0421\u043a\u0430\u0441\u0443\u0432\u0430\u0442\u0438',
+          '\u041e\u041a':'\u041e\u041a',
+          '\u041f\u0440\u0438\u043c\u0435\u043d\u0438\u0442\u044c':'\u0417\u0430\u0441\u0442\u043e\u0441\u0443\u0432\u0430\u0442\u0438'
+        };
+      }
+      setMeta(document.documentElement.getAttribute('data-theme')||'dark');
+      setThemeButtonLabel();
+      orderCatalogCards();
+      wireCopy();
+      wirePreview();
+      wireCatalogFilter();
+      var rb=document.getElementById('relBox');
+      if(rb&&window.matchMedia&&window.matchMedia('(max-width:480px)').matches)rb.removeAttribute('open');
+      document.addEventListener('focusin',refineTip);
+      document.addEventListener('mouseover',refineTip);
+      var tt=document.getElementById('toTop');
+      window.addEventListener('scroll',function(){
+        var show=window.scrollY>600;
+        tt.classList.toggle('show',show);
+        if(!show){
+          var tip=document.querySelector('.uk-tip');
+          if(tip&&tip.style.visibility==='visible'&&tip.textContent===tt.getAttribute('data-uk-tip'))tip.style.visibility='hidden';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

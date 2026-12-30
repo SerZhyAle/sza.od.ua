@@ -1,0 +1,194 @@
+{
+  "$comment": "One record per hub card, in page order. Rendered by scripts/build-locales.ps1 into the cards, the JSON-LD ItemList and llms.txt / llms-full.txt. A channel enters only once it answers and the product's own landing or README names it (SITE-FAMILY-MAP 1.11 rule 2). Text lives in strings.json under the keys named here. localeUrls carries a card's landing for each non-English hub page (ru, uk and, since HUBSIT-0067, de, it, es, fr, pt, ar, hi, bn, ur, zh), only where the product's own landing declares that URL by hreflang.",
+  "products": [
+    {
+      "id": "fms-android", "section": "main", "name": "Fast Media Sorter & Organizer",
+      "url": "https://fastmediasorter.sza.od.ua/",
+      "localeUrls": { "ru": "https://fastmediasorter.sza.od.ua/index-ru.html", "uk": "https://fastmediasorter.sza.od.ua/index-uk.html", "de": "https://fastmediasorter.sza.od.ua/index-de.html", "it": "https://fastmediasorter.sza.od.ua/index-it.html", "es": "https://fastmediasorter.sza.od.ua/index-es.html", "fr": "https://fastmediasorter.sza.od.ua/index-fr.html", "pt": "https://fastmediasorter.sza.od.ua/index-pt.html", "ar": "https://fastmediasorter.sza.od.ua/index-ar.html", "hi": "https://fastmediasorter.sza.od.ua/index-hi.html", "bn": "https://fastmediasorter.sza.od.ua/index-bn.html", "ur": "https://fastmediasorter.sza.od.ua/index-ur.html", "zh": "https://fastmediasorter.sza.od.ua/index-zh-hans.html" },
+      "icon": "fastmediasorter-android.png", "iconKind": "hub.card", "iconSha256": "78993e217bf2d446a2e029d3acb0343a0653a8dc077ec151f310b2a3ed21e949", "typeKey": "gh-card-1-type", "descKey": "gh-card-1-desc",
+      "os": "Android", "category": "MultimediaApplication",
+      "channels": [
+        { "kind": "link", "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.sza.fastmediasorter" },
+        { "kind": "link", "label": "GitHub Releases", "url": "https://github.com/SerZhyAle/FastMediaSorter_mob_v2/releases/latest" }
+      ]
+    },
+    {
+      "id": "fms-windows", "section": "main", "name": "Fast Media Sorter & Sharing for Windows",
+      "url": "https://serzhyale.github.io/FastMediaSorter_Lite/",
+      "localeUrls": { "ru": "https://serzhyale.github.io/FastMediaSorter_Lite/lang/ru/", "uk": "https://serzhyale.github.io/FastMediaSorter_Lite/lang/uk/", "de": "https://serzhyale.github.io/FastMediaSorter_Lite/lang/de/", "it": "https://serzhyale.github.io/FastMediaSorter_Lite/lang/it/", "es": "https://serzhyale.github.io/FastMediaSorter_Lite/lang/es/", "fr": "https://serzhyale.github.io/FastMediaSorter_Lite/lang/fr/", "pt": "https://serzhyale.github.io/FastMediaSorter_Lite/lang/pt/", "ar": "https://serzhyale.github.io/FastMediaSorter_Lite/lang/ar/", "hi": "https://serzhyale.github.io/FastMediaSorter_Lite/lang/hi/", "bn": "https://serzhyale.github.io/FastMediaSorter_Lite/lang/bn/", "ur": "https://serzhyale.github.io/FastMediaSorter_Lite/lang/ur/", "zh": "https://serzhyale.github.io/FastMediaSorter_Lite/lang/zh/" },
+      "icon": "fastmediasorter-windows.png", "iconKind": "hub.card", "iconSha256": "68d364fae16a086f9476051284903da0bf62a7502fcabd6a7ad32287594003df", "typeKey": "gh-card-2-type", "descKey": "gh-card-2-desc",
+      "os": "Windows", "category": "MultimediaApplication",
+      "channels": [
+        { "kind": "winget", "id": "SerZhyAle.FastMediaSorter" },
+        { "kind": "link", "label": "Microsoft Store", "url": "https://apps.microsoft.com/detail/9N59Z73WZ53C" },
+        { "kind": "link", "label": "GitHub Releases", "url": "https://github.com/SerZhyAle/FastMediaSorter_Lite/releases/latest" }
+      ]
+    },
+    {
+      "id": "fms-web", "section": "main", "name": "FastMediaSorter for Web",
+      "url": "https://serzhyale.github.io/FastMediaSorter_WEB/",
+      "localeUrls": { "ru": "https://serzhyale.github.io/FastMediaSorter_WEB/ru/", "uk": "https://serzhyale.github.io/FastMediaSorter_WEB/uk/" },
+      "icon": "fastmediasorter-web.svg", "iconKind": "hub.card", "iconSha256": "240389465dcbed532a0e38018f7ffc947d167a8dfda0ad30eb37eb1aa97d2b8a", "typeKey": "fms-web-type", "descKey": "fms-web-desc",
+      "os": "Web browser", "category": "MultimediaApplication",
+      "channels": [
+        { "kind": "link", "label": "GitHub Releases", "url": "https://github.com/SerZhyAle/FastMediaSorter_WEB/releases/latest" }
+      ]
+    },
+    {
+      "id": "cyrflip", "section": "main", "name": "CyrFlip",
+      "url": "https://serzhyale.github.io/CyrFlip/",
+      "localeUrls": { "ru": "https://serzhyale.github.io/CyrFlip/ru/", "uk": "https://serzhyale.github.io/CyrFlip/uk/", "de": "https://serzhyale.github.io/CyrFlip/de/", "it": "https://serzhyale.github.io/CyrFlip/it/", "es": "https://serzhyale.github.io/CyrFlip/es/", "fr": "https://serzhyale.github.io/CyrFlip/fr/", "pt": "https://serzhyale.github.io/CyrFlip/pt/", "ar": "https://serzhyale.github.io/CyrFlip/ar/", "hi": "https://serzhyale.github.io/CyrFlip/hi/", "bn": "https://serzhyale.github.io/CyrFlip/bn/", "ur": "https://serzhyale.github.io/CyrFlip/ur/", "zh": "https://serzhyale.github.io/CyrFlip/zh/" },
+      "icon": "cyrflip.png", "iconKind": "hub.card", "iconSha256": "4c1d19a2d6c0d37f0b21b8ad8221a07c29bfec6cc3da8ec341a7f193789bcb63", "typeKey": "gh-card-3-type", "descKey": "gh-card-3-desc",
+      "os": "Windows", "category": "UtilitiesApplication",
+      "channels": [
+        { "kind": "winget", "id": "SerZhyAle.CyrFlip" },
+        { "kind": "link", "label": "Microsoft Store", "url": "https://apps.microsoft.com/detail/9NB4W41NGQJ4" },
+        { "kind": "link", "label": "GitHub Releases", "url": "https://github.com/SerZhyAle/CyrFlip/releases/latest" }
+      ]
+    },
+    {
+      "id": "doc-html-translate", "section": "main", "name": "doc-html-translate",
+      "url": "https://serzhyale.github.io/doc-html-translate/",
+      "localeUrls": { "ru": "https://serzhyale.github.io/doc-html-translate/ru/", "uk": "https://serzhyale.github.io/doc-html-translate/uk/", "de": "https://serzhyale.github.io/doc-html-translate/de/", "it": "https://serzhyale.github.io/doc-html-translate/it/", "es": "https://serzhyale.github.io/doc-html-translate/es/", "fr": "https://serzhyale.github.io/doc-html-translate/fr/", "pt": "https://serzhyale.github.io/doc-html-translate/pt/", "ar": "https://serzhyale.github.io/doc-html-translate/ar/", "hi": "https://serzhyale.github.io/doc-html-translate/hi/", "bn": "https://serzhyale.github.io/doc-html-translate/bn/", "ur": "https://serzhyale.github.io/doc-html-translate/ur/", "zh": "https://serzhyale.github.io/doc-html-translate/zh/" },
+      "icon": "doc-html-translate.png", "iconKind": "hub.card", "iconSha256": "4210de553f13d4e33de8579dfc949396e7fe806e7f02b5d0031149deaa905dd3", "typeKey": "gh-card-4-type", "descKey": "gh-card-4-desc",
+      "os": "Windows", "category": "UtilitiesApplication",
+      "channels": [
+        { "kind": "winget", "id": "SerZhyAle.DocHtmlTranslate" },
+        { "kind": "link", "label": "Microsoft Store", "url": "https://apps.microsoft.com/detail/9PMHSWQPR6V1" },
+        { "kind": "link", "label": "GitHub Releases", "url": "https://github.com/SerZhyAle/doc-html-translate/releases/latest" }
+      ]
+    },
+    {
+      "id": "filedo", "section": "main", "name": "FileDO",
+      "url": "https://serzhyale.github.io/FileDO/",
+      "localeUrls": { "ru": "https://serzhyale.github.io/FileDO/ru/", "uk": "https://serzhyale.github.io/FileDO/uk/", "de": "https://serzhyale.github.io/FileDO/de/", "fr": "https://serzhyale.github.io/FileDO/fr/" },
+      "descLinks": [
+        {
+          "text": "FileDO Commander",
+          "url": "https://serzhyale.github.io/FileDO/commander/",
+          "localeUrls": { "de": "https://serzhyale.github.io/FileDO/de/commander/", "fr": "https://serzhyale.github.io/FileDO/fr/commander/" }
+        }
+      ],
+      "icon": "filedo.png", "iconKind": "hub.card", "iconSha256": "38a49aef295e90a4416c4b5253cc40512a177d6dcab4efa5e63ba91fecbcaf01", "typeKey": "gh-card-5-type", "descKey": "gh-card-5-desc",
+      "os": "Windows", "category": "UtilitiesApplication",
+      "channels": [
+        { "kind": "winget", "id": "SerZhyAle.FileDO" },
+        { "kind": "link", "label": "Microsoft Store", "url": "https://apps.microsoft.com/detail/9PH1LPCMRG83" },
+        { "kind": "link", "label": "GitHub Releases", "url": "https://github.com/SerZhyAle/FileDO/releases/latest" }
+      ]
+    },
+    {
+      "id": "oneclickrunner", "section": "main", "name": "OneClickRunner",
+      "url": "https://serzhyale.github.io/OneClickRunner/",
+      "icon": "oneclickrunner.png", "iconKind": "hub.card", "iconSha256": "7b7a9802a43ac50898b9e1b755594c14e396788edd8f247e4bad4a881eb192f4", "typeKey": "gh-card-6-type", "descKey": "gh-card-6-desc",
+      "os": "Windows", "category": "UtilitiesApplication",
+      "channels": [
+        { "kind": "link", "label": "GitHub Releases", "url": "https://github.com/SerZhyAle/OneClickRunner/releases/latest" }
+      ]
+    },
+    {
+      "id": "universal-agent-kit", "section": "main", "name": "Universal Agent Kit",
+      "url": "https://serzhyale.github.io/universal-agent-kit/",
+      "icon": "universal_agent_kit.png", "iconKind": "hub.card", "iconSha256": "f9bb43f76a06a2bb33a223010521499b20b552ceaed82bb39f07b1c5e127f42e", "typeKey": "gh-card-7-type", "descKey": "gh-card-7-desc",
+      "os": null, "category": null,
+      "channels": [
+        { "kind": "link", "labelKey": "download-kit", "url": "https://serzhyale.github.io/universal-agent-kit/universal-agent-kit.zip", "external": false }
+      ]
+    },
+    {
+      "id": "streams-player", "section": "main", "name": "STREAMS Player",
+      "url": "https://serzhyale.github.io/StreamsPlayer/",
+      "localeUrls": { "ru": "https://serzhyale.github.io/StreamsPlayer/ru/", "uk": "https://serzhyale.github.io/StreamsPlayer/uk/", "de": "https://serzhyale.github.io/StreamsPlayer/de/", "it": "https://serzhyale.github.io/StreamsPlayer/it/", "es": "https://serzhyale.github.io/StreamsPlayer/es/", "fr": "https://serzhyale.github.io/StreamsPlayer/fr/", "pt": "https://serzhyale.github.io/StreamsPlayer/pt/", "ar": "https://serzhyale.github.io/StreamsPlayer/ar/", "hi": "https://serzhyale.github.io/StreamsPlayer/hi/", "bn": "https://serzhyale.github.io/StreamsPlayer/bn/", "ur": "https://serzhyale.github.io/StreamsPlayer/ur/", "zh": "https://serzhyale.github.io/StreamsPlayer/zh/" },
+      "icon": "streams-player.png", "iconKind": "hub.card", "iconSha256": "b74cdb533f1bb5df7d92df1e38a0e59f2c15a371bd6430d027294ef4d164716a", "typeKey": "gh-card-8-type", "descKey": "gh-card-8-desc",
+      "os": "Windows", "category": "MultimediaApplication",
+      "channels": [
+        { "kind": "winget", "id": "SerZhyAle.StreamsPlayer" },
+        { "kind": "link", "label": "Microsoft Store", "url": "https://apps.microsoft.com/detail/9NBTD5SXB8TB" },
+        { "kind": "link", "label": "GitHub Releases", "url": "https://github.com/SerZhyAle/StreamsPlayer/releases/latest" }
+      ]
+    },
+    {
+      "id": "streamsplayer-android", "section": "main", "name": "StreamsPlayer",
+      "url": "https://serzhyale.github.io/StreamsPlayer_Android/",
+      "localeUrls": { "ru": "https://serzhyale.github.io/StreamsPlayer_Android/ru/", "uk": "https://serzhyale.github.io/StreamsPlayer_Android/uk/" },
+      "icon": "streamsplayer-android.png", "iconKind": "hub.card", "iconSha256": "f4b2ca285bb30d12b9a5543b457517b693741043bf2964f80140be67b7e9cd96", "typeKey": "gh-card-12-type", "descKey": "gh-card-12-desc",
+      "os": "Android and Wear OS", "category": "MultimediaApplication",
+      "channels": [
+        { "kind": "link", "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.sza.streamsplayer" },
+        { "kind": "link", "label": "GitHub Releases", "url": "https://github.com/SerZhyAle/StreamsPlayer_Android/releases/latest" }
+      ]
+    },
+    {
+      "id": "deviceinfo", "section": "main", "name": "DeviceInfo",
+      "url": "https://serzhyale.github.io/DeviceInfo_Android/",
+      "localeUrls": { "ru": "https://serzhyale.github.io/DeviceInfo_Android/ru/", "uk": "https://serzhyale.github.io/DeviceInfo_Android/uk/" },
+      "icon": "deviceinfo.png", "iconKind": "hub.card", "iconSha256": "abac627029c00cf9cf7f31fae38d680e142132afded560a0124fa063b409ea11", "typeKey": "gh-card-9-type", "descKey": "gh-card-9-desc",
+      "os": "Android and Wear OS", "category": "UtilitiesApplication",
+      "channels": [
+        { "kind": "link", "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.sza.deviceinfo" },
+        { "kind": "link", "label": "GitHub Releases", "url": "https://github.com/SerZhyAle/DeviceInfo_Android/releases/latest" }
+      ]
+    },
+    {
+      "id": "tourist", "section": "main", "name": "Tourist",
+      "url": "https://serzhyale.github.io/Tourist_Android/",
+      "localeUrls": { "ru": "https://serzhyale.github.io/Tourist_Android/ru/", "uk": "https://serzhyale.github.io/Tourist_Android/uk/", "de": "https://serzhyale.github.io/Tourist_Android/de/", "it": "https://serzhyale.github.io/Tourist_Android/it/", "es": "https://serzhyale.github.io/Tourist_Android/es/", "fr": "https://serzhyale.github.io/Tourist_Android/fr/", "pt": "https://serzhyale.github.io/Tourist_Android/pt/", "ar": "https://serzhyale.github.io/Tourist_Android/ar/", "hi": "https://serzhyale.github.io/Tourist_Android/hi/", "bn": "https://serzhyale.github.io/Tourist_Android/bn/", "ur": "https://serzhyale.github.io/Tourist_Android/ur/", "zh": "https://serzhyale.github.io/Tourist_Android/zh-Hans/" },
+      "icon": "tourist.png", "iconKind": "hub.card", "iconSha256": "cf47585061e96fce4946f83bf4e948c194eaf2e85722afd429dae7e6fc6943dd", "typeKey": "gh-card-10-type", "descKey": "gh-card-10-desc",
+      "os": "Android and Wear OS", "category": "TravelApplication",
+      "channels": [
+        { "kind": "link", "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.sza.tourist" },
+        { "kind": "link", "label": "GitHub Releases", "url": "https://github.com/SerZhyAle/Tourist_Android/releases/latest" }
+      ]
+    },
+    {
+      "id": "filler", "section": "main", "name": "Filler",
+      "url": "https://serzhyale.github.io/Filler_Android/",
+      "localeUrls": { "ru": "https://serzhyale.github.io/Filler_Android/index-ru.html", "uk": "https://serzhyale.github.io/Filler_Android/index-uk.html", "de": "https://serzhyale.github.io/Filler_Android/index-de.html", "it": "https://serzhyale.github.io/Filler_Android/index-it.html", "es": "https://serzhyale.github.io/Filler_Android/index-es.html", "fr": "https://serzhyale.github.io/Filler_Android/index-fr.html", "pt": "https://serzhyale.github.io/Filler_Android/index-pt.html", "ar": "https://serzhyale.github.io/Filler_Android/index-ar.html", "hi": "https://serzhyale.github.io/Filler_Android/index-hi.html", "bn": "https://serzhyale.github.io/Filler_Android/index-bn.html", "ur": "https://serzhyale.github.io/Filler_Android/index-ur.html", "zh": "https://serzhyale.github.io/Filler_Android/index-zh.html" },
+      "icon": "filler.png", "iconKind": "hub.card", "iconSha256": "bff2197495cf967ca4a36ad362ee359bdda09ebc095c6071c89a424575affe8b", "typeKey": "gh-card-11-type", "descKey": "gh-card-11-desc",
+      "os": "Android and Wear OS", "category": "UtilitiesApplication",
+      "channels": [
+        { "kind": "link", "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.sza.filler" },
+        { "kind": "link", "label": "GitHub Releases", "url": "https://github.com/SerZhyAle/Filler_Android/releases/latest" }
+      ]
+    },
+    {
+      "id": "knc", "section": "main", "name": "KnC: Kryvavitsa and the Monster",
+      "url": "https://knc.sza.od.ua/",
+      "localeUrls": { "ru": "https://knc.sza.od.ua/ru/", "uk": "https://knc.sza.od.ua/uk/" },
+      "icon": "knc.png", "iconKind": "hub.card", "iconSha256": "e0a1d5ae695239d8bc7937469f93ae7b59c5ca54a83703be5a7597716a41b641", "typeKey": "knc-type", "descKey": "knc-desc",
+      "os": "Android, Wear OS, Windows, Web", "category": "GameApplication",
+      "channels": [
+        { "kind": "link", "labelKey": "play-in-browser", "url": "https://knc.sza.od.ua/play/" },
+        { "kind": "link", "label": "GitHub Releases", "url": "https://github.com/SerZhyAle/knc/releases/latest" }
+      ]
+    },
+    {
+      "id": "sza-windows-suite", "section": "main", "name": "SZA Windows Suite",
+      "url": "https://serzhyale.github.io/sza-windows-suite/",
+      "icon": "sza-windows-suite.png", "iconKind": "hub.card", "iconSha256": "1248e0c6640bf8e2c100dbc46a3df354a62803d9a4ccc03219734a6ccf9c7e64", "typeKey": "sza-windows-suite-type", "descKey": "sza-windows-suite-desc",
+      "os": "Windows", "category": "UtilitiesApplication",
+      "channels": [
+        { "kind": "link", "label": "Microsoft Store", "url": "https://apps.microsoft.com/detail/9PJHVF2HT18J" },
+        { "kind": "link", "label": "GitHub Releases", "url": "https://github.com/SerZhyAle/sza-windows-suite/releases/latest" }
+      ]
+    },
+    {
+      "id": "ip-manager", "section": "main", "name": "IP Manager",
+      "url": "https://serzhyale.github.io/internal_IP_manager/",
+      "icon": "ip-manager.png", "iconKind": "legacy", "iconSha256": "83cefe5d41bc8ab440c7dc9d41aa8dab602a865b043b311d9d818d88d3ba58e4", "typeKey": "ip-manager-type", "descKey": "ip-manager-desc",
+      "os": "Windows", "category": "UtilitiesApplication",
+      "channels": [
+        { "kind": "link", "label": "GitHub Releases", "url": "https://github.com/SerZhyAle/internal_IP_manager/releases/latest" }
+      ]
+    },
+    {
+      "id": "eltr", "section": "1c", "name": "ELTR / ЭЛЕМЕНТАРНАЯ торговля", "nameKey": "eltr-title",
+      "url": "https://eltr.od.ua/",
+      "icon": "eltr.webp", "iconKind": "legacy", "iconSha256": "49cbdb594e4ca1322903051fb4a7040d39c257e59bf4792dfae641f8f6eb85c8", "typeKey": "eltr-badge-1", "descKey": "eltr-desc",
+      "os": "1C:Enterprise 8", "category": "BusinessApplication",
+      "channels": [
+        { "kind": "link", "labelKey": "download", "url": "https://eltr.od.ua/site/elementarytrade/skacat" }
+      ]
+    }
+  ]
+}

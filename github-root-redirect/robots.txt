@@ -13,6 +13,7 @@ Sitemap: https://serzhyale.github.io/FastMediaSorter_mob_v2/sitemap.xml
 Sitemap: https://serzhyale.github.io/FastMediaSorter_WEB/sitemap.xml
 Sitemap: https://serzhyale.github.io/FileDO/sitemap.xml
 Sitemap: https://serzhyale.github.io/Filler_Android/sitemap.xml
+Sitemap: https://serzhyale.github.io/internal_IP_manager/sitemap.xml
 Sitemap: https://serzhyale.github.io/knc_26/sitemap.xml
 Sitemap: https://serzhyale.github.io/OneClickRunner/sitemap.xml
 Sitemap: https://serzhyale.github.io/StreamsPlayer/sitemap.xml

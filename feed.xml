@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>SZA - latest releases</title>
+    <link>https://sza.od.ua/</link>
+    <description>Recent product releases, with version and date.</description>
+    <language>en</language>
+    <atom:link href="https://sza.od.ua/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 05:26:08 +0000</lastBuildDate>
+    <item>
+      <title>FileDO 2612300520</title>
+      <link>https://github.com/SerZhyAle/FileDO/releases/tag/v2612300520</link>
+      <guid isPermaLink="true">https://github.com/SerZhyAle/FileDO/releases/tag/v2612300520</guid>
+      <pubDate>Wed, 30 Dec 2026 05:26:08 +0000</pubDate>
+      <description>Linked Windows PCs in FileDO Commander, SSH and Android CLI access, native 7z/rar/cbr archive support, new commands and expanded MCP server, plus the optional FileDO Service.</description>
+    </item>
+    <item>
+      <title>doc-html-translate 26.1229.1507</title>
+      <link>https://github.com/SerZhyAle/doc-html-translate/releases/tag/v26.1229.1507</link>
+      <guid isPermaLink="true">https://github.com/SerZhyAle/doc-html-translate/releases/tag/v26.1229.1507</guid>
+      <pubDate>Tue, 29 Dec 2026 14:40:55 +0000</pubDate>
+      <description>Faster PDF conversion with lower memory use, optional Microsoft Defender exclusion controls in Settings and CLI, and more reliable redaction in problem reports.</description>
+    </item>
+    <item>
+      <title>CyrFlip 26.12.28.1549</title>
+      <link>https://github.com/SerZhyAle/CyrFlip/releases/tag/v26.12.28.1549</link>
+      <guid isPermaLink="true">https://github.com/SerZhyAle/CyrFlip/releases/tag/v26.12.28.1549</guid>
+      <pubDate>Mon, 28 Dec 2026 15:24:12 +0000</pubDate>
+      <description>Scheduled file operations (copy, move, delete, archive, backup) with a carried FileDO helper, line-list conversion, new chord keys, settings headers, and stability fixes.</description>
+    </item>
+    <item>
+      <title>Fast Media Sorter &amp; Sharing for Windows 26.12.20.1850</title>
+      <link>https://github.com/SerZhyAle/FastMediaSorter_Lite/releases/tag/v26.12.20.1850</link>
+      <guid isPermaLink="true">https://github.com/SerZhyAle/FastMediaSorter_Lite/releases/tag/v26.12.20.1850</guid>
+      <pubDate>Mon, 21 Dec 2026 00:41:44 +0000</pubDate>
+      <description>Scheduled file operations moved to a shared SZA profile folder (preserving existing schedules) and balanced perspective backgrounds on both sides of a photo.</description>
+    </item>
+    <item>
+      <title>FastMediaSorter for Web 26.1220.0307</title>
+      <link>https://github.com/SerZhyAle/FastMediaSorter_WEB/releases/tag/v26.1220.0307</link>
+      <guid isPermaLink="true">https://github.com/SerZhyAle/FastMediaSorter_WEB/releases/tag/v26.1220.0307</guid>
+      <pubDate>Sun, 20 Dec 2026 02:08:48 +0000</pubDate>
+      <description>13 interface languages with full RTL layout, one-click local launchers with an illustrated install guide, external control and QR/.fmsexch exchange intake, and viewer refinements.</description>
+    </item>
+    <item>
+      <title>DeviceInfo 2.61.2171.858</title>
+      <link>https://github.com/SerZhyAle/DeviceInfo_Android/releases/tag/v2.61.2171.858</link>
+      <guid isPermaLink="true">https://github.com/SerZhyAle/DeviceInfo_Android/releases/tag/v2.61.2171.858</guid>
+      <pubDate>Thu, 17 Dec 2026 22:50:07 +0000</pubDate>
+      <description>Wear OS status tile, saved and comparable device report snapshots, pull-to-refresh and live updates, watch report history, offline display/touch check, and Android TV support.</description>
+    </item>
+    <item>
+      <title>STREAMS Player 26.1217.1751</title>
+      <link>https://github.com/SerZhyAle/StreamsPlayer/releases/tag/v26.1217.1751</link>
+      <guid isPermaLink="true">https://github.com/SerZhyAle/StreamsPlayer/releases/tag/v26.1217.1751</guid>
+      <pubDate>Thu, 17 Dec 2026 19:53:28 +0000</pubDate>
+      <description>TV guide window, radio controls in the tray menu, video picture controls with stats and sleep timer, library backup and restore, per-channel playlist attributes, and a device command table.</description>
+    </item>
+    <item>
+      <title>CyrFlip 26.12.16.2256</title>
+      <link>https://github.com/SerZhyAle/CyrFlip/releases/tag/v26.12.16.2256</link>
+      <guid isPermaLink="true">https://github.com/SerZhyAle/CyrFlip/releases/tag/v26.12.16.2256</guid>
+      <pubDate>Wed, 16 Dec 2026 22:16:18 +0000</pubDate>
+      <description>Maintenance release: stability fixes and the Microsoft Store package icons.</description>
+    </item>
+    <item>
+      <title>Fast Media Sorter &amp; Organizer 2.61.2161.649</title>
+      <link>https://github.com/SerZhyAle/FastMediaSorter_mob_v2/releases/tag/v2.61.2161.649</link>
+      <guid isPermaLink="true">https://github.com/SerZhyAle/FastMediaSorter_mob_v2/releases/tag/v2.61.2161.649</guid>
+      <pubDate>Wed, 16 Dec 2026 17:58:42 +0000</pubDate>
+      <description>One search across phone, network and cloud folders, auto-sort rules with Undo, side-by-side photo comparison and clip trimming.</description>
+    </item>
+    <item>
+      <title>FileDO 2612161400</title>
+      <link>https://github.com/SerZhyAle/FileDO/releases/tag/v2612161400</link>
+      <guid isPermaLink="true">https://github.com/SerZhyAle/FileDO/releases/tag/v2612161400</guid>
+      <pubDate>Wed, 16 Dec 2026 13:56:12 +0000</pubDate>
+      <description>New build with the setup program and the MSI for deployment tools, checksums included.</description>
+    </item>
+    <item>
+      <title>STREAMS Player 26.1213.0121</title>
+      <link>https://github.com/SerZhyAle/StreamsPlayer/releases/tag/v26.1213.0121</link>
+      <guid isPermaLink="true">https://github.com/SerZhyAle/StreamsPlayer/releases/tag/v26.1213.0121</guid>
+      <pubDate>Sun, 13 Dec 2026 01:41:00 +0000</pubDate>
+      <description>Rebuilt settings with search, a first-start choice of channel source and topics, and finer control over what other devices may do on this PC.</description>
+    </item>
+    <item>
+      <title>KnC: Kryvavitsa and the Monster 26.1213.0104</title>
+      <link>https://github.com/SerZhyAle/KnC/releases/tag/desktop-v26.1213.0104</link>
+      <guid isPermaLink="true">https://github.com/SerZhyAle/KnC/releases/tag/desktop-v26.1213.0104</guid>
+      <pubDate>Sun, 13 Dec 2026 00:26:54 +0000</pubDate>
+      <description>First public Windows edition of KnC: a puzzle game for one, in its own window, with no installation and no Java needed.</description>
+    </item>
+    <item>
+      <title>doc-html-translate 26.1212.0218</title>
+      <link>https://github.com/SerZhyAle/doc-html-translate/releases/tag/v26.1212.0218</link>
+      <guid isPermaLink="true">https://github.com/SerZhyAle/doc-html-translate/releases/tag/v26.1212.0218</guid>
+      <pubDate>Sat, 12 Dec 2026 01:36:53 +0000</pubDate>
+      <description>Choose each Windows Explorer entry on its own: Convert to HTML for documents, comics and pictures, and Open with.</description>
+    </item>
+  </channel>
+</rss>

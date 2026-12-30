@@ -1,0 +1,1770 @@
+{
+  "fms-android": {
+    "image": "previews/fms-android.webp",
+    "imageSource": "P:/ANDROID/FastMediaSorter_mob_v2/fastlane/metadata/android/en-US/images/phoneScreenshots/08.png",
+    "w": 480,
+    "h": 964,
+    "alt": {
+      "en": "Fast Media Sorter & Organizer on Android: resource list with recent media, music, videos, camera photos and images",
+      "ru": "Fast Media Sorter & Organizer на Android: список ресурсов - недавние медиа, музыка, видео, фото с камеры и изображения",
+      "uk": "Fast Media Sorter & Organizer на Android: список ресурсів - недавні медіа, музика, відео, фото з камери та зображення",
+      "de": "Fast Media Sorter & Organizer auf Android: Ressourcenliste mit zuletzt genutzten Medien, Musik, Videos, Kamerafotos und Bildern",
+      "it": "Fast Media Sorter & Organizer su Android: elenco delle risorse con media recenti, musica, video, foto della fotocamera e immagini",
+      "es": "Fast Media Sorter & Organizer en Android: lista de recursos con medios recientes, música, vídeos, fotos de la cámara e imágenes",
+      "fr": "Fast Media Sorter & Organizer sur Android : liste des ressources avec médias récents, musique, vidéos, photos de l'appareil et images",
+      "pt": "Fast Media Sorter & Organizer no Android: lista de recursos com mídias recentes, músicas, vídeos, fotos da câmera e imagens",
+      "ar": "Fast Media Sorter & Organizer على Android: قائمة الموارد مع الوسائط الأخيرة والموسيقى والفيديو وصور الكاميرا والصور",
+      "hi": "Android पर Fast Media Sorter & Organizer: हाल के मीडिया, संगीत, वीडियो, कैमरा फ़ोटो और चित्रों वाली संसाधन सूची",
+      "bn": "Android-এ Fast Media Sorter & Organizer: সাম্প্রতিক মিডিয়া, গান, ভিডিও, ক্যামেরার ফটো ও ছবিসহ রিসোর্স তালিকা",
+      "ur": "Android پر Fast Media Sorter & Organizer: حالیہ میڈیا، موسیقی، ویڈیوز، کیمرہ فوٹوز اور تصاویر والی وسائل کی فہرست",
+      "zh": "Android 上的 Fast Media Sorter & Organizer：资源列表，包含最近媒体、音乐、视频、相机照片和图片"
+    },
+    "scenarios": {
+      "en": [
+        "Sort photos and videos into folders in a few taps",
+        "Make it your home screen with gadgets and a taskbar",
+        "Play media and live streams on the phone and watch"
+      ],
+      "ru": [
+        "Разложить фото и видео по папкам в пару касаний",
+        "Сделать его домашним экраном с гаджетами и панелью задач",
+        "Смотреть медиа и прямые эфиры на телефоне и часах"
+      ],
+      "uk": [
+        "Розкласти фото й відео по теках за пару дотиків",
+        "Зробити його домашнім екраном із гаджетами та панеллю задач",
+        "Дивитися медіа й прямі ефіри на телефоні та годиннику"
+      ],
+      "de": [
+        "Fotos und Videos mit wenigen Fingertipps in Ordner sortieren",
+        "Als Startbildschirm mit Gadgets und Taskleiste einrichten",
+        "Medien und Live-Streams auf Smartphone und Uhr abspielen"
+      ],
+      "it": [
+        "Ordina foto e video in cartelle con pochi tocchi",
+        "Usalo come schermata Home con gadget e barra delle applicazioni",
+        "Riproduci contenuti multimediali e flussi in diretta su smartphone e smartwatch"
+      ],
+      "es": [
+        "Ordena fotos y vídeos en carpetas con unos pocos toques",
+        "Conviértelo en tu pantalla de inicio con widgets y una barra de tareas",
+        "Reproduce contenido multimedia y emisiones en directo en el teléfono y el reloj"
+      ],
+      "fr": [
+        "Trier photos et vidéos dans des dossiers en quelques touches",
+        "En faire votre écran d'accueil avec des gadgets et une barre des tâches",
+        "Lire des médias et des flux en direct sur le téléphone et la montre"
+      ],
+      "pt": [
+        "Organize fotos e vídeos em pastas com alguns toques",
+        "Use como tela inicial, com gadgets e barra de tarefas",
+        "Reproduza mídia e transmissões ao vivo no celular e no relógio"
+      ],
+      "ar": [
+        "رتّب الصور والفيديوهات في مجلدات ببضع لمسات",
+        "اجعله شاشتك الرئيسية مع أدوات مصغّرة وشريط مهام",
+        "شغّل الوسائط والبث المباشر على الهاتف والساعة"
+      ],
+      "hi": [
+        "कुछ ही टैप में फ़ोटो और वीडियो को फ़ोल्डरों में छाँटें",
+        "इसे गैजेट और टास्कबार के साथ अपनी होम स्क्रीन बनाएँ",
+        "फ़ोन और घड़ी पर मीडिया और लाइव स्ट्रीम चलाएँ"
+      ],
+      "bn": [
+        "কয়েকটি ট্যাপে ছবি ও ভিডিও ফোল্ডারে সাজান",
+        "গ্যাজেট ও টাস্কবারসহ এটিকে আপনার হোম স্ক্রিন বানান",
+        "ফোন ও ঘড়িতে মিডিয়া ও লাইভ স্ট্রিম চালান"
+      ],
+      "ur": [
+        "چند ٹیپس میں فوٹوز اور ویڈیوز کو فولڈرز میں ترتیب دیں",
+        "گیجٹس اور ٹاسک بار کے ساتھ اسے اپنی ہوم اسکرین بنائیں",
+        "فون اور گھڑی پر میڈیا اور لائیو اسٹریمز چلائیں"
+      ],
+      "zh": [
+        "轻点几下，就能把照片和视频整理到文件夹",
+        "把它设为主屏幕，配上小组件和任务栏",
+        "在手机和手表上播放媒体和直播流"
+      ]
+    },
+    "facts": {
+      "en": "Android. Open source, Apache 2.0.",
+      "ru": "Android. Открытый код, Apache 2.0.",
+      "uk": "Android. Відкритий код, Apache 2.0.",
+      "de": "Android. Open Source, Apache 2.0.",
+      "it": "Android. Open source, Apache 2.0.",
+      "es": "Android. Código abierto, Apache 2.0.",
+      "fr": "Android. Open source, Apache 2.0.",
+      "pt": "Android. Código aberto, Apache 2.0.",
+      "ar": "Android. مفتوح المصدر، Apache 2.0.",
+      "hi": "Android। ओपन सोर्स, Apache 2.0।",
+      "bn": "Android। ওপেন সোর্স, Apache 2.0।",
+      "ur": "Android۔ اوپن سورس، Apache 2.0۔",
+      "zh": "Android。开源，Apache 2.0。"
+    },
+    "factsSource": "P:/ANDROID/FastMediaSorter_mob_v2/README.md: badges 'Platform-Android' and 'License-Apache_2.0'"
+  },
+  "fms-windows": {
+    "image": "previews/fms-windows.png",
+    "imageSource": "P:/WINDOWS/FastMediaSorter_Lite/assets/guides/viewer-main.png",
+    "w": 652,
+    "h": 372,
+    "alt": {
+      "en": "Fast Media Sorter for Windows: the viewer with a photo open for sorting",
+      "ru": "Fast Media Sorter для Windows: просмотрщик с открытым фото для сортировки",
+      "uk": "Fast Media Sorter для Windows: переглядач із відкритим фото для сортування",
+      "de": "Fast Media Sorter für Windows: der Viewer mit einem zum Sortieren geöffneten Foto",
+      "it": "Fast Media Sorter per Windows: il visualizzatore con una foto aperta da ordinare",
+      "es": "Fast Media Sorter para Windows: el visor con una foto abierta para ordenarla",
+      "fr": "Fast Media Sorter pour Windows : le visionneur avec une photo ouverte pour le tri",
+      "pt": "Fast Media Sorter for Windows: o visualizador com uma foto aberta para organização",
+      "ar": "Fast Media Sorter لنظام Windows: العارض مع صورة مفتوحة للفرز",
+      "hi": "Windows के लिए Fast Media Sorter: व्यूअर, जिसमें छाँटने के लिए एक फ़ोटो खुली है",
+      "bn": "Windows-এর জন্য Fast Media Sorter: সাজানোর জন্য একটি ছবি খোলা ভিউয়ার",
+      "ur": "Fast Media Sorter for Windows: ویور، جس میں ترتیب دینے کے لیے ایک فوٹو کھلی ہے",
+      "zh": "Fast Media Sorter for Windows：打开了一张待整理照片的查看器"
+    },
+    "scenarios": {
+      "en": [
+        "Sort photos and videos with one key per file",
+        "Manage files on SFTP and SMB servers",
+        "Share folders over SFTP and schedule file operations"
+      ],
+      "ru": [
+        "Сортировать фото и видео одной клавишей на файл",
+        "Управлять файлами на серверах SFTP и SMB",
+        "Открыть папки по SFTP и запланировать операции с файлами"
+      ],
+      "uk": [
+        "Сортувати фото й відео однією клавішею на файл",
+        "Керувати файлами на серверах SFTP і SMB",
+        "Відкрити теки через SFTP і запланувати операції з файлами"
+      ],
+      "de": [
+        "Fotos und Videos mit einer Taste pro Datei sortieren",
+        "Dateien auf SFTP- und SMB-Servern verwalten",
+        "Ordner über SFTP freigeben und Dateioperationen planen"
+      ],
+      "it": [
+        "Ordina foto e video con un tasto per file",
+        "Gestisci i file su server SFTP e SMB",
+        "Condividi cartelle via SFTP e pianifica le operazioni sui file"
+      ],
+      "es": [
+        "Ordena fotos y vídeos con una tecla por archivo",
+        "Gestiona archivos en servidores SFTP y SMB",
+        "Comparte carpetas por SFTP y programa operaciones con archivos"
+      ],
+      "fr": [
+        "Trier photos et vidéos avec une seule touche par fichier",
+        "Gérer les fichiers sur des serveurs SFTP et SMB",
+        "Partager des dossiers via SFTP et planifier des opérations sur les fichiers"
+      ],
+      "pt": [
+        "Organize fotos e vídeos com uma tecla por arquivo",
+        "Gerencie arquivos em servidores SFTP e SMB",
+        "Compartilhe pastas por SFTP e agende operações com arquivos"
+      ],
+      "ar": [
+        "رتّب الصور والفيديوهات بمفتاح واحد لكل ملف",
+        "أدر الملفات على خوادم SFTP وSMB",
+        "شارك المجلدات عبر SFTP وجدول عمليات الملفات"
+      ],
+      "hi": [
+        "हर फ़ाइल के लिए एक कुंजी से फ़ोटो और वीडियो छाँटें",
+        "SFTP और SMB सर्वरों पर फ़ाइलें प्रबंधित करें",
+        "SFTP पर फ़ोल्डर शेयर करें और फ़ाइल कार्रवाइयाँ शेड्यूल करें"
+      ],
+      "bn": [
+        "প্রতি ফাইলে একটি কী চেপে ছবি ও ভিডিও সাজান",
+        "SFTP ও SMB সার্ভারে ফাইল পরিচালনা করুন",
+        "SFTP-তে ফোল্ডার শেয়ার করুন এবং ফাইল অপারেশন নির্ধারিত সময়ে চালান"
+      ],
+      "ur": [
+        "ہر فائل کے لیے ایک کی سے فوٹوز اور ویڈیوز ترتیب دیں",
+        "SFTP اور SMB سرورز پر فائلیں منظم کریں",
+        "SFTP پر فولڈرز شیئر کریں اور فائل آپریشنز کا شیڈول بنائیں"
+      ],
+      "zh": [
+        "每个文件一个按键，整理照片和视频",
+        "管理 SFTP 和 SMB 服务器上的文件",
+        "通过 SFTP 共享文件夹，并为文件操作设定计划"
+      ]
+    },
+    "facts": {
+      "en": "Windows 10 1607+ / 11, 32-bit build for Windows 7/8.1. Free and open source, offline playback.",
+      "ru": "Windows 10 1607+ / 11, 32-битная сборка для Windows 7/8.1. Бесплатно, открытый код, воспроизведение офлайн.",
+      "uk": "Windows 10 1607+ / 11, 32-бітна збірка для Windows 7/8.1. Безкоштовно, відкритий код, відтворення офлайн.",
+      "de": "Windows 10 1607+ / 11, 32-Bit-Build für Windows 7/8.1. Kostenlos und Open Source, Offline-Wiedergabe.",
+      "it": "Windows 10 1607+ / 11, versione a 32 bit per Windows 7/8.1. Gratuito e open source, riproduzione offline.",
+      "es": "Windows 10 1607+ / 11, versión de 32 bits para Windows 7/8.1. Gratis y de código abierto, reproducción sin conexión.",
+      "fr": "Windows 10 1607+ / 11, version 32 bits pour Windows 7/8.1. Gratuit et open source, lecture hors ligne.",
+      "pt": "Windows 10 1607+ / 11, versão de 32 bits para Windows 7/8.1. Gratuito e de código aberto, reprodução offline.",
+      "ar": "Windows 10 1607+ / 11، وإصدار 32 بت لنظام Windows 7/8.1. مجاني ومفتوح المصدر، مع تشغيل دون اتصال.",
+      "hi": "Windows 10 1607+ / 11, Windows 7/8.1 के लिए 32-bit बिल्ड। मुफ़्त और ओपन सोर्स, ऑफ़लाइन प्लेबैक।",
+      "bn": "Windows 10 1607+ / 11, Windows 7/8.1-এর জন্য 32-bit বিল্ড। বিনামূল্যে ও ওপেন সোর্স, অফলাইন প্লেব্যাক।",
+      "ur": "Windows 10 1607+ / 11، Windows 7/8.1 کے لیے 32-bit بلڈ۔ مفت اور اوپن سورس، آف لائن پلے بیک۔",
+      "zh": "Windows 10 1607+ / 11，另有适用于 Windows 7/8.1 的 32 位版本。免费开源，支持离线播放。"
+    },
+    "factsSource": "P:/WINDOWS/FastMediaSorter_Lite/site/index.html: 'Free & open-source' / 'Offline-ready bundles - VLC runtimes and OCR packs included. Windows 10 1607+ / 11; a 32-bit build for Windows 7/8.1 is in the same download.'"
+  },
+  "fms-web": {
+    "image": "previews/fms-web.png",
+    "imageSource": "P:/WEB/FastMediaSorter_WEB/site/assets/demo-poster.png",
+    "w": 960,
+    "h": 540,
+    "alt": {
+      "en": "FastMediaSorter for Web: a local media folder open in the browser",
+      "ru": "FastMediaSorter для Web: локальная папка с медиа, открытая в браузере",
+      "uk": "FastMediaSorter для Web: локальна тека з медіа, відкрита в браузері",
+      "de": "FastMediaSorter für Web: ein lokaler Medienordner im Browser geöffnet",
+      "it": "FastMediaSorter per Web: una cartella multimediale locale aperta nel browser",
+      "es": "FastMediaSorter para Web: una carpeta multimedia local abierta en el navegador",
+      "fr": "FastMediaSorter pour le Web : un dossier de médias local ouvert dans le navigateur",
+      "pt": "FastMediaSorter for Web: uma pasta local de mídia aberta no navegador",
+      "ar": "FastMediaSorter for Web: مجلد وسائط محلي مفتوح في المتصفح",
+      "hi": "FastMediaSorter for Web: ब्राउज़र में खुला एक लोकल मीडिया फ़ोल्डर",
+      "bn": "Web-এর জন্য FastMediaSorter: ব্রাউজারে খোলা একটি লোকাল মিডিয়া ফোল্ডার",
+      "ur": "FastMediaSorter for Web: براؤزر میں کھلا ہوا مقامی میڈیا فولڈر",
+      "zh": "FastMediaSorter for Web：在浏览器中打开的本地媒体文件夹"
+    },
+    "scenarios": {
+      "en": [
+        "Browse and play a local media folder in the browser",
+        "Sort media into folders without installing anything",
+        "Join your exchange account and share the clipboard"
+      ],
+      "ru": [
+        "Смотреть и проигрывать локальную папку с медиа в браузере",
+        "Раскладывать медиа по папкам без установки",
+        "Подключиться к аккаунту обмена и делиться буфером обмена"
+      ],
+      "uk": [
+        "Переглядати й програвати локальну теку з медіа в браузері",
+        "Розкладати медіа по теках без встановлення",
+        "Під'єднатися до облікового запису обміну й ділитися буфером"
+      ],
+      "de": [
+        "Einen lokalen Medienordner im Browser durchsuchen und abspielen",
+        "Medien ohne Installation in Ordner sortieren",
+        "Ihrem Austauschkonto beitreten und die Zwischenablage teilen"
+      ],
+      "it": [
+        "Sfoglia e riproduci una cartella multimediale locale nel browser",
+        "Ordina i contenuti in cartelle senza installare nulla",
+        "Unisciti al tuo account di scambio e condividi gli appunti"
+      ],
+      "es": [
+        "Explora y reproduce una carpeta multimedia local en el navegador",
+        "Ordena contenido multimedia en carpetas sin instalar nada",
+        "Únete a tu cuenta de intercambio y comparte el portapapeles"
+      ],
+      "fr": [
+        "Parcourir et lire un dossier de médias local dans le navigateur",
+        "Trier les médias dans des dossiers sans rien installer",
+        "Rejoindre votre compte d'échange et partager le presse-papiers"
+      ],
+      "pt": [
+        "Navegue e reproduza uma pasta local de mídia no navegador",
+        "Organize mídia em pastas sem instalar nada",
+        "Entre na sua conta de intercâmbio e compartilhe a área de transferência"
+      ],
+      "ar": [
+        "تصفّح مجلد وسائط محلياً وشغّله في المتصفح",
+        "رتّب الوسائط في مجلدات دون تثبيت أي شيء",
+        "انضم إلى حساب التبادل وشارك الحافظة"
+      ],
+      "hi": [
+        "ब्राउज़र में लोकल मीडिया फ़ोल्डर ब्राउज़ करें और चलाएँ",
+        "कुछ इंस्टॉल किए बिना मीडिया को फ़ोल्डरों में छाँटें",
+        "अपने एक्सचेंज अकाउंट से जुड़ें और क्लिपबोर्ड शेयर करें"
+      ],
+      "bn": [
+        "ব্রাউজারে লোকাল মিডিয়া ফোল্ডার ব্রাউজ ও চালান",
+        "কিছু ইনস্টল না করেই মিডিয়া ফোল্ডারে সাজান",
+        "আপনার এক্সচেঞ্জ অ্যাকাউন্টে যোগ দিন ও ক্লিপবোর্ড শেয়ার করুন"
+      ],
+      "ur": [
+        "مقامی میڈیا فولڈر کو براؤزر میں براؤز کریں اور چلائیں",
+        "کچھ انسٹال کیے بغیر میڈیا کو فولڈرز میں ترتیب دیں",
+        "اپنے ایکسچینج اکاؤنٹ میں شامل ہوں اور کلپ بورڈ شیئر کریں"
+      ],
+      "zh": [
+        "在浏览器中浏览并播放本地媒体文件夹",
+        "无需安装任何东西，即可把媒体整理到文件夹",
+        "加入你的交换账户并共享剪贴板"
+      ]
+    },
+    "facts": {
+      "en": "In the browser on macOS, Linux, ChromeOS, iOS and iPadOS. Your device's secret private key never leaves the browser.",
+      "ru": "В браузере на macOS, Linux, ChromeOS, iOS и iPadOS. Секретный ключ вашего устройства не покидает браузер.",
+      "uk": "У браузері на macOS, Linux, ChromeOS, iOS та iPadOS. Секретний ключ вашого пристрою не залишає браузер.",
+      "de": "Im Browser unter macOS, Linux, ChromeOS, iOS und iPadOS. Der geheime private Schlüssel Ihres Geräts verlässt den Browser nie.",
+      "it": "Nel browser su macOS, Linux, ChromeOS, iOS e iPadOS. La chiave privata segreta del tuo dispositivo non lascia mai il browser.",
+      "es": "En el navegador en macOS, Linux, ChromeOS, iOS y iPadOS. La clave privada secreta de tu dispositivo nunca sale del navegador.",
+      "fr": "Dans le navigateur sur macOS, Linux, ChromeOS, iOS et iPadOS. La clé privée secrète de votre appareil ne quitte jamais le navigateur.",
+      "pt": "No navegador, em macOS, Linux, ChromeOS, iOS e iPadOS. A chave privada secreta do seu dispositivo nunca sai do navegador.",
+      "ar": "في المتصفح على macOS وLinux وChromeOS وiOS وiPadOS. لا يغادر المفتاح الخاص السري لجهازك المتصفح أبداً.",
+      "hi": "macOS, Linux, ChromeOS, iOS और iPadOS पर ब्राउज़र में। आपके डिवाइस की गुप्त निजी कुंजी ब्राउज़र से बाहर कभी नहीं जाती।",
+      "bn": "macOS, Linux, ChromeOS, iOS ও iPadOS-এ ব্রাউজারে। আপনার ডিভাইসের গোপন প্রাইভেট কী কখনও ব্রাউজার ছাড়ে না।",
+      "ur": "macOS، Linux، ChromeOS، iOS اور iPadOS پر براؤزر میں۔ آپ کے آلے کی خفیہ نجی کی براؤزر سے کبھی باہر نہیں جاتی۔",
+      "zh": "在 macOS、Linux、ChromeOS、iOS 和 iPadOS 的浏览器中使用。你设备的机密私钥永远不会离开浏览器。"
+    },
+    "factsSource": "P:/WEB/FastMediaSorter_WEB/site/index.html: meta description '..in the browser on macOS, Linux, ChromeOS, iOS and iPadOS.' / 'Your device private key never leaves the browser'"
+  },
+  "cyrflip": {
+    "image": "previews/cyrflip.png",
+    "imageSource": "P:/WINDOWS/CyrFlip/PLAN/DONE/CYRFLP-0295_scen-first-run-tour-and-layout-indicators/evidence/general-en.png",
+    "w": 960,
+    "h": 600,
+    "alt": {
+      "en": "CyrFlip settings window, General page",
+      "ru": "Окно настроек CyrFlip, страница «Общие»",
+      "uk": "Вікно налаштувань CyrFlip, сторінка «Загальні»",
+      "de": "CyrFlip-Einstellungsfenster, Seite „Allgemein“",
+      "it": "Finestra delle impostazioni di CyrFlip, pagina Generale",
+      "es": "Ventana de configuración de CyrFlip, página General",
+      "fr": "Fenêtre des paramètres de CyrFlip, page Général",
+      "pt": "Janela de configurações do CyrFlip, página Geral",
+      "ar": "نافذة إعدادات CyrFlip، صفحة «عام»",
+      "hi": "CyrFlip सेटिंग विंडो, सामान्य पेज",
+      "bn": "CyrFlip সেটিংস উইন্ডো, সাধারণ পাতা",
+      "ur": "CyrFlip کی سیٹنگز ونڈو، عمومی صفحہ",
+      "zh": "CyrFlip 设置窗口，常规页"
+    },
+    "scenarios": {
+      "en": [
+        "See the active layout right next to the caret",
+        "Fix text typed in the wrong layout with one key",
+        "Translate selected text offline with Ollama, a free AI tool that runs on your PC"
+      ],
+      "ru": [
+        "Видеть текущую раскладку прямо у курсора",
+        "Исправить текст в неверной раскладке одной клавишей",
+        "Перевести выделенный текст без интернета с Ollama - бесплатным ИИ на вашем ПК"
+      ],
+      "uk": [
+        "Бачити поточну розкладку просто біля курсора",
+        "Виправити текст у хибній розкладці однією клавішею",
+        "Перекласти виділений текст без інтернету з Ollama - безкоштовним ШІ на вашому ПК"
+      ],
+      "de": [
+        "Die aktive Tastaturbelegung direkt neben dem Textcursor sehen",
+        "Mit einer Taste Text korrigieren, der in der falschen Belegung getippt wurde",
+        "Markierten Text offline mit Ollama übersetzen, einer kostenlosen KI auf Ihrem PC"
+      ],
+      "it": [
+        "Vedi il layout attivo accanto al cursore",
+        "Correggi con un solo tasto il testo scritto con il layout sbagliato",
+        "Traduci offline il testo selezionato con Ollama, un'IA gratuita che gira sul tuo PC"
+      ],
+      "es": [
+        "Ve la distribución activa justo junto al cursor de texto",
+        "Corrige con una tecla el texto escrito con la distribución equivocada",
+        "Traduce sin conexión el texto seleccionado con Ollama, una IA gratuita que funciona en tu PC"
+      ],
+      "fr": [
+        "Voir la disposition active juste à côté du curseur de saisie",
+        "Corriger d'une touche un texte tapé dans la mauvaise disposition",
+        "Traduire hors ligne le texte sélectionné avec Ollama, une IA gratuite qui tourne sur votre PC"
+      ],
+      "pt": [
+        "Veja o layout de teclado ativo bem ao lado do cursor",
+        "Corrija com uma tecla o texto digitado no layout errado",
+        "Traduza offline o texto selecionado com o Ollama, uma IA gratuita que roda no seu PC"
+      ],
+      "ar": [
+        "اعرف التخطيط النشط بجوار المؤشر مباشرة",
+        "صحّح النص المكتوب بتخطيط خاطئ بمفتاح واحد",
+        "ترجم النص المحدد دون اتصال باستخدام Ollama، أداة ذكاء اصطناعي مجانية تعمل على حاسوبك"
+      ],
+      "hi": [
+        "कर्सर के ठीक बगल में सक्रिय लेआउट देखें",
+        "गलत लेआउट में टाइप हुआ टेक्स्ट एक कुंजी से ठीक करें",
+        "चुने हुए टेक्स्ट का ऑफ़लाइन अनुवाद Ollama से करें, जो आपके PC पर चलने वाला मुफ़्त AI टूल है"
+      ],
+      "bn": [
+        "কার্সরের ঠিক পাশেই সক্রিয় লেআউট দেখুন",
+        "ভুল লেআউটে টাইপ করা লেখা একটি কী-তে ঠিক করুন",
+        "নির্বাচিত লেখা অফলাইনে অনুবাদ করুন Ollama দিয়ে, যা আপনার PC-তে চলা বিনামূল্যের AI টুল"
+      ],
+      "ur": [
+        "ٹیکسٹ کرسر کے بالکل ساتھ فعال لے آؤٹ دیکھیں",
+        "غلط لے آؤٹ میں ٹائپ ہوا متن ایک کی سے درست کریں",
+        "منتخب متن کا آف لائن ترجمہ Ollama سے کریں، جو آپ کے PC پر چلنے والا مفت AI ٹول ہے"
+      ],
+      "zh": [
+        "在光标旁边直接看到当前键盘布局",
+        "一键修正用错布局输入的文字",
+        "用 Ollama（在你电脑上离线运行的免费 AI 工具）翻译选中的文字"
+      ]
+    },
+    "facts": {
+      "en": "Windows 10/11 x64. No account, no telemetry, nothing sent to the developer.",
+      "ru": "Windows 10/11 x64. Без аккаунта, без телеметрии, разработчику ничего не отправляется.",
+      "uk": "Windows 10/11 x64. Без облікового запису, без телеметрії, розробнику нічого не надсилається.",
+      "de": "Windows 10/11 x64. Kein Konto, keine Telemetrie, nichts wird an den Entwickler gesendet.",
+      "it": "Windows 10/11 x64. Nessun account, nessuna telemetria, nulla viene inviato allo sviluppatore.",
+      "es": "Windows 10/11 x64. Sin cuenta, sin telemetría, no se envía nada al desarrollador.",
+      "fr": "Windows 10/11 x64. Sans compte, sans télémétrie, rien n'est envoyé au développeur.",
+      "pt": "Windows 10/11 x64. Sem conta, sem telemetria, nada é enviado ao desenvolvedor.",
+      "ar": "Windows 10/11 x64. بلا حساب وبلا جمع لبيانات الاستخدام، ولا يُرسل شيء إلى المطوّر.",
+      "hi": "Windows 10/11 x64। कोई अकाउंट नहीं, कोई टेलीमेट्री नहीं, डेवलपर को कुछ नहीं भेजा जाता।",
+      "bn": "Windows 10/11 x64। কোনো অ্যাকাউন্ট নেই, কোনো টেলিমেট্রি নেই, ডেভেলপারকে কিছুই পাঠানো হয় না।",
+      "ur": "Windows 10/11 x64۔ کوئی اکاؤنٹ نہیں، کوئی ٹیلی میٹری نہیں، ڈیولپر کو کچھ نہیں بھیجا جاتا۔",
+      "zh": "Windows 10/11 x64。无需账户，无遥测，不向开发者发送任何内容。"
+    },
+    "factsSource": "P:/WINDOWS/CyrFlip/site/index.html: 'No account, no telemetry, nothing sent to the developer.' / 'Windows 10/11 x64 is required.'"
+  },
+  "doc-html-translate": {
+    "image": "previews/doc-html-translate.png",
+    "imageSource": "P:/WINDOWS/EPUB_2_HTML/site/help/en/converter-ready-light.png",
+    "w": 848,
+    "h": 662,
+    "alt": {
+      "en": "doc-html-translate converter window ready to convert a document",
+      "ru": "Окно конвертера doc-html-translate, готовое к преобразованию документа",
+      "uk": "Вікно конвертера doc-html-translate, готове до перетворення документа",
+      "de": "Konverterfenster von doc-html-translate, bereit zur Umwandlung eines Dokuments",
+      "it": "Finestra del convertitore doc-html-translate pronta a convertire un documento",
+      "es": "Ventana del conversor de doc-html-translate lista para convertir un documento",
+      "fr": "Fenêtre du convertisseur doc-html-translate, prête à convertir un document",
+      "pt": "Janela do conversor doc-html-translate pronta para converter um documento",
+      "ar": "نافذة محوّل doc-html-translate جاهزة لتحويل مستند",
+      "hi": "doc-html-translate कनवर्टर विंडो, दस्तावेज़ बदलने के लिए तैयार",
+      "bn": "doc-html-translate কনভার্টার উইন্ডো, নথি রূপান্তরের জন্য প্রস্তুত",
+      "ur": "doc-html-translate کنورٹر ونڈو، دستاویز تبدیل کرنے کے لیے تیار",
+      "zh": "doc-html-translate 转换窗口，已准备好转换文档"
+    },
+    "scenarios": {
+      "en": [
+        "Convert books and documents to local HTML",
+        "Translate the page with your browser's own engine",
+        "Turn comics and images into readable HTML"
+      ],
+      "ru": [
+        "Преобразовать книги и документы в локальный HTML",
+        "Перевести страницу встроенным движком браузера",
+        "Превратить комиксы и картинки в читаемый HTML"
+      ],
+      "uk": [
+        "Перетворити книжки й документи на локальний HTML",
+        "Перекласти сторінку вбудованим рушієм браузера",
+        "Перетворити комікси й зображення на читабельний HTML"
+      ],
+      "de": [
+        "Bücher und Dokumente in lokales HTML umwandeln",
+        "Die Seite mit der Übersetzungsfunktion Ihres Browsers übersetzen",
+        "Comics und Bilder in lesbares HTML verwandeln"
+      ],
+      "it": [
+        "Converti libri e documenti in HTML locale",
+        "Traduci la pagina con il motore del tuo browser",
+        "Trasforma fumetti e immagini in HTML leggibile"
+      ],
+      "es": [
+        "Convierte libros y documentos a HTML local",
+        "Traduce la página con el motor propio de tu navegador",
+        "Convierte cómics e imágenes en HTML legible"
+      ],
+      "fr": [
+        "Convertir des livres et des documents en HTML local",
+        "Traduire la page avec le moteur propre à votre navigateur",
+        "Transformer des bandes dessinées et des images en HTML lisible"
+      ],
+      "pt": [
+        "Converta livros e documentos em HTML local",
+        "Traduza a página com o próprio mecanismo do navegador",
+        "Transforme quadrinhos e imagens em HTML legível"
+      ],
+      "ar": [
+        "حوّل الكتب والمستندات إلى HTML محلي",
+        "ترجم الصفحة بمحرك الترجمة المضمّن في متصفحك",
+        "حوّل القصص المصورة والصور إلى HTML مقروء"
+      ],
+      "hi": [
+        "किताबें और दस्तावेज़ लोकल HTML में बदलें",
+        "पेज का अनुवाद अपने ब्राउज़र के इंजन से करें",
+        "कॉमिक्स और चित्रों को पढ़ने लायक HTML में बदलें"
+      ],
+      "bn": [
+        "বই ও নথিকে লোকাল HTML-এ রূপান্তর করুন",
+        "ব্রাউজারের নিজস্ব ইঞ্জিন দিয়ে পাতাটি অনুবাদ করুন",
+        "কমিক ও ছবিকে পড়ার উপযোগী HTML-এ বদলান"
+      ],
+      "ur": [
+        "کتابوں اور دستاویزات کو مقامی HTML میں تبدیل کریں",
+        "صفحے کا ترجمہ اپنے براؤزر کے اپنے انجن سے کریں",
+        "کامکس اور تصاویر کو پڑھنے کے قابل HTML بنائیں"
+      ],
+      "zh": [
+        "把书籍和文档转换为本地 HTML",
+        "用浏览器自带的引擎翻译页面",
+        "把漫画和图片变成可阅读的 HTML"
+      ]
+    },
+    "facts": {
+      "en": "Windows app and Chromium extension. Free, private, no keys required.",
+      "ru": "Приложение для Windows и расширение Chromium. Бесплатно, приватно, без ключей.",
+      "uk": "Застосунок для Windows і розширення Chromium. Безкоштовно, приватно, без ключів.",
+      "de": "Windows-App und Chromium-Erweiterung. Kostenlos, privat, keine Schlüssel erforderlich.",
+      "it": "App per Windows ed estensione per Chromium. Gratuito, privato, nessuna chiave richiesta.",
+      "es": "Aplicación para Windows y extensión para Chromium. Gratis, privada, sin necesidad de claves.",
+      "fr": "Application Windows et extension Chromium. Gratuit, privé, aucune clé requise.",
+      "pt": "Aplicativo para Windows e extensão para Chromium. Gratuito, privado, sem necessidade de chaves.",
+      "ar": "تطبيق Windows وامتداد Chromium. مجاني وخاص، ولا يحتاج إلى مفاتيح.",
+      "hi": "Windows ऐप और Chromium एक्सटेंशन। मुफ़्त, निजी, किसी कुंजी की ज़रूरत नहीं।",
+      "bn": "Windows অ্যাপ ও Chromium এক্সটেনশন। বিনামূল্যে, ব্যক্তিগত, কোনো কী লাগে না।",
+      "ur": "Windows ایپ اور Chromium ایکسٹینشن۔ مفت، نجی، کسی کلید کی ضرورت نہیں۔",
+      "zh": "Windows 应用和 Chromium 扩展。免费，保护隐私，无需密钥。"
+    },
+    "factsSource": "P:/WINDOWS/EPUB_2_HTML/site/index.html: 'Windows app and Chromium extension.' / 'free, private, no keys required.'"
+  },
+  "filedo": {
+    "image": "previews/filedo.jpg",
+    "imageSource": "P:/WINDOWS/FileDo/docs/assets/guides/gui-capacity-en.png",
+    "w": 1280,
+    "h": 800,
+    "alt": {
+      "en": "FileDO window checking a drive",
+      "ru": "Окно FileDO при проверке диска",
+      "uk": "Вікно FileDO під час перевірки диска",
+      "de": "FileDO-Fenster bei der Laufwerksprüfung",
+      "it": "Finestra di FileDO durante il controllo di un'unità",
+      "es": "Ventana de FileDO comprobando una unidad",
+      "fr": "Fenêtre de FileDO vérifiant un disque",
+      "pt": "Janela do FileDO verificando um disco",
+      "ar": "نافذة FileDO تفحص قرصاً",
+      "hi": "FileDO विंडो एक ड्राइव की जाँच करते हुए",
+      "bn": "একটি ড্রাইভ যাচাই করছে FileDO উইন্ডো",
+      "ur": "FileDO ونڈو ڈرائیو کی جانچ کرتے ہوئے",
+      "zh": "FileDO 窗口，正在检查一块驱动器"
+    },
+    "scenarios": {
+      "en": [
+        "Check a drive's real capacity and speed",
+        "Find duplicates, compare folders, or wipe free space",
+        "Manage files on exchange-server and Google Drive devices in FileDO Commander"
+      ],
+      "ru": [
+        "Проверить реальный объём и скорость диска",
+        "Найти дубликаты, сравнить папки или затереть свободное место",
+        "Управлять файлами на устройствах через сервер обмена и Google Drive в FileDO Commander"
+      ],
+      "uk": [
+        "Перевірити справжній обсяг і швидкість диска",
+        "Знайти дублікати, порівняти теки або затерти вільне місце",
+        "Керувати файлами на пристроях через сервер обміну та Google Drive у FileDO Commander"
+      ],
+      "de": [
+        "Die tatsächliche Kapazität und Geschwindigkeit eines Laufwerks prüfen",
+        "Duplikate finden, Ordner vergleichen oder freien Speicherplatz sicher löschen",
+        "Dateien auf Geräten über den Austauschserver und Google Drive in FileDO Commander verwalten"
+      ],
+      "it": [
+        "Controlla la capacità e la velocità reali di un'unità",
+        "Trova duplicati, confronta cartelle o cancella lo spazio libero",
+        "Gestisci i file sui dispositivi collegati via server di scambio e Google Drive in FileDO Commander"
+      ],
+      "es": [
+        "Comprueba la capacidad y la velocidad reales de una unidad",
+        "Encuentra duplicados, compara carpetas o borra el espacio libre",
+        "Gestiona archivos en dispositivos conectados por servidor de intercambio y Google Drive en FileDO Commander"
+      ],
+      "fr": [
+        "Vérifier la capacité réelle et la vitesse d'un disque",
+        "Trouver les doublons, comparer des dossiers ou effacer l'espace libre",
+        "Gérer les fichiers des appareils connectés via le serveur d'échange et Google Drive dans FileDO Commander"
+      ],
+      "pt": [
+        "Verifique a capacidade e a velocidade reais de um disco",
+        "Encontre duplicatas, compare pastas ou apague o espaço livre",
+        "Gerencie arquivos em dispositivos conectados pelo servidor de intercâmbio e Google Drive no FileDO Commander"
+      ],
+      "ar": [
+        "افحص السعة الفعلية للقرص وسرعته",
+        "ابحث عن المكررات أو قارن المجلدات أو امسح المساحة الحرة",
+        "أدر الملفات على الأجهزة المتصلة عبر خادم التبادل وGoogle Drive في FileDO Commander"
+      ],
+      "hi": [
+        "ड्राइव की असली क्षमता और गति जाँचें",
+        "डुप्लिकेट खोजें, फ़ोल्डरों की तुलना करें या खाली जगह मिटाएँ",
+        "FileDO Commander में एक्सचेंज सर्वर और Google Drive से जुड़े डिवाइसों की फ़ाइलें प्रबंधित करें"
+      ],
+      "bn": [
+        "ড্রাইভের আসল ধারণক্ষমতা ও গতি যাচাই করুন",
+        "ডুপ্লিকেট খুঁজুন, ফোল্ডার তুলনা করুন বা ফাঁকা জায়গা মুছুন",
+        "FileDO Commander-এ এক্সচেঞ্জ সার্ভার ও Google Drive-এ সংযুক্ত ডিভাইসের ফাইল পরিচালনা করুন"
+      ],
+      "ur": [
+        "ڈرائیو کی اصل گنجائش اور رفتار جانچیں",
+        "ڈپلیکیٹ تلاش کریں، فولڈرز کا موازنہ کریں یا خالی جگہ مٹائیں",
+        "FileDO Commander میں ایکسچینج سرور اور Google Drive سے جڑے آلات کی فائلیں منظم کریں"
+      ],
+      "zh": [
+        "检查驱动器的真实容量和速度",
+        "查找重复文件、比较文件夹或擦除可用空间",
+        "在 FileDO Commander 中管理通过交换服务器和 Google Drive 连接的设备上的文件"
+      ]
+    },
+    "facts": {
+      "en": "Windows 10 and 11, x64. One file, no command line required.",
+      "ru": "Windows 10 и 11, x64. Один файл, командная строка не обязательна.",
+      "uk": "Windows 10 і 11, x64. Один файл, командний рядок не обов'язковий.",
+      "de": "Windows 10 und 11, x64. Eine Datei, keine Kommandozeile erforderlich.",
+      "it": "Windows 10 e 11, x64. Un solo file, riga di comando non necessaria.",
+      "es": "Windows 10 y 11, x64. Un solo archivo, sin necesidad de línea de comandos.",
+      "fr": "Windows 10 et 11, x64. Un seul fichier, ligne de commande non requise.",
+      "pt": "Windows 10 e 11, x64. Um único arquivo, sem precisar de linha de comando.",
+      "ar": "Windows 10 و11، x64. ملف واحد، ولا يلزم سطر الأوامر.",
+      "hi": "Windows 10 और 11, x64। एक फ़ाइल, कमांड लाइन ज़रूरी नहीं।",
+      "bn": "Windows 10 ও 11, x64। একটি ফাইল, কমান্ড লাইন বাধ্যতামূলক নয়।",
+      "ur": "Windows 10 اور 11، x64۔ ایک فائل، کمانڈ لائن ضروری نہیں۔",
+      "zh": "Windows 10 和 11，x64。单个文件，无需使用命令行也能操作。"
+    },
+    "factsSource": "P:/WINDOWS/FileDo/docs/index.html: 'Windows 10 and 11, x64 · one file, no command line'"
+  },
+  "oneclickrunner": {
+    "image": "previews/oneclickrunner.png",
+    "imageSource": "OneClickRunner-26.0725.0359-win-x64.zip from the GitHub release v26.0725.0359, SHA-256 verified (window capture on STAGING)",
+    "w": 686,
+    "h": 493,
+    "alt": {
+      "en": "OneClickRunner Settings: the scenario list with the sample Calculator entry",
+      "ru": "Настройки OneClickRunner: список сценариев с примером «Калькулятор»",
+      "uk": "Налаштування OneClickRunner: список сценаріїв зі зразком «Калькулятор»",
+      "de": "OneClickRunner-Einstellungen: die Szenarioliste mit dem Beispielrechner-Eintrag",
+      "it": "Impostazioni di OneClickRunner: l'elenco degli scenari con la voce di esempio Calcolatrice",
+      "es": "Ajustes de OneClickRunner: la lista de escenarios con el ejemplo de Calculadora",
+      "fr": "Paramètres de OneClickRunner : la liste des scénarios avec l'exemple Calculatrice",
+      "pt": "Configurações do OneClickRunner: a lista de cenários com o exemplo Calculadora",
+      "ar": "إعدادات OneClickRunner: قائمة السيناريوهات مع مثال الآلة الحاسبة",
+      "hi": "OneClickRunner सेटिंग्स: नमूना कैलकुलेटर प्रविष्टि वाली परिदृश्य सूची",
+      "bn": "OneClickRunner সেটিংস: নমুনা ক্যালকুলেটর এন্ট্রিসহ পরিস্থিতির তালিকা",
+      "ur": "OneClickRunner سیٹنگز: نمونہ کیلکولیٹر اندراج والی منظرناموں کی فہرست",
+      "zh": "OneClickRunner 设置：带示例计算器条目的方案列表"
+    },
+    "scenarios": {
+      "en": [
+        "Set up an app or script once with its arguments",
+        "Start it in one click from the taskbar Jump List",
+        "Run it from the tray menu without an installer"
+      ],
+      "ru": [
+        "Один раз настроить программу или скрипт с аргументами",
+        "Запускать в один клик из списка переходов панели задач",
+        "Запускать из меню в трее без установщика"
+      ],
+      "uk": [
+        "Один раз налаштувати програму чи скрипт з аргументами",
+        "Запускати в один клік зі списку переходів панелі задач",
+        "Запускати з меню в треї без інсталятора"
+      ],
+      "de": [
+        "Eine App oder ein Skript einmal mit seinen Argumenten einrichten",
+        "Per Klick über die Sprungliste der Taskleiste starten",
+        "Ohne Installer über das Tray-Menü ausführen"
+      ],
+      "it": [
+        "Configura una sola volta un'app o uno script con i relativi argomenti",
+        "Avvialo con un clic dalla Jump List della barra delle applicazioni",
+        "Eseguilo dal menu nell'area di notifica, senza programma di installazione"
+      ],
+      "es": [
+        "Configura una vez una aplicación o un script con sus argumentos",
+        "Ejecútalo con un clic desde la lista de accesos directos de la barra de tareas",
+        "Lánzalo desde el menú de la bandeja sin instalador"
+      ],
+      "fr": [
+        "Configurer une seule fois une application ou un script avec ses arguments",
+        "Le lancer en un clic depuis la Jump List de la barre des tâches",
+        "L'exécuter depuis le menu de la zone de notification, sans installateur"
+      ],
+      "pt": [
+        "Configure um app ou script uma vez, com seus argumentos",
+        "Inicie com um clique pela Jump List da barra de tarefas",
+        "Execute pelo menu da bandeja, sem instalador"
+      ],
+      "ar": [
+        "اضبط تطبيقاً أو سكربتاً مرة واحدة مع وسائطه",
+        "شغّله بنقرة واحدة من قائمة الانتقال في شريط المهام",
+        "شغّله من قائمة علبة النظام دون مثبّت"
+      ],
+      "hi": [
+        "किसी ऐप या स्क्रिप्ट को उसके आर्ग्युमेंट के साथ एक बार सेट करें",
+        "टास्कबार की Jump List से उसे एक क्लिक में शुरू करें",
+        "इंस्टॉलर के बिना ट्रे मेनू से चलाएँ"
+      ],
+      "bn": [
+        "একবার অ্যাপ বা স্ক্রিপ্ট আর্গুমেন্টসহ সেট করুন",
+        "টাস্কবারের Jump List থেকে এক ক্লিকে চালু করুন",
+        "ইনস্টলার ছাড়াই ট্রে মেনু থেকে চালান"
+      ],
+      "ur": [
+        "کسی ایپ یا اسکرپٹ کو اس کے آرگیومنٹس کے ساتھ ایک بار سیٹ اپ کریں",
+        "اسے ٹاسک بار کی Jump List سے ایک کلک میں شروع کریں",
+        "انسٹالر کے بغیر ٹرے مینو سے چلائیں"
+      ],
+      "zh": [
+        "一次性设置好应用或脚本及其参数",
+        "从任务栏跳转列表一键启动",
+        "无需安装程序，从托盘菜单运行"
+      ]
+    },
+    "facts": {
+      "en": "Windows 10 or 11 and .NET 10. No network calls of its own, no installer, free and open source (MIT).",
+      "ru": "Windows 10 или 11 и .NET 10. Сам не обращается к сети, без установщика, бесплатно, открытый код (MIT).",
+      "uk": "Windows 10 або 11 і .NET 10. Сам не звертається до мережі, без інсталятора, безкоштовно, відкритий код (MIT).",
+      "de": "Windows 10 oder 11 und .NET 10. Keine eigenen Netzwerkzugriffe, kein Installer, kostenlos und Open Source (MIT).",
+      "it": "Windows 10 o 11 e .NET 10. Nessuna chiamata di rete propria, nessun programma di installazione, gratuito e open source (MIT).",
+      "es": "Windows 10 u 11 y .NET 10. Sin llamadas de red propias, sin instalador, gratis y de código abierto (MIT).",
+      "fr": "Windows 10 ou 11 et .NET 10. Aucun appel réseau de sa part, pas d'installateur, gratuit et open source (MIT).",
+      "pt": "Windows 10 ou 11 e .NET 10. Sem chamadas de rede próprias, sem instalador, gratuito e de código aberto (MIT).",
+      "ar": "Windows 10 أو 11 مع ‎.NET 10. بلا اتصالات شبكة من تلقاء نفسه، وبلا مثبّت، ومجاني ومفتوح المصدر (MIT).",
+      "hi": "Windows 10 या 11 और .NET 10। अपनी कोई नेटवर्क कॉल नहीं, कोई इंस्टॉलर नहीं, मुफ़्त और ओपन सोर्स (MIT)।",
+      "bn": "Windows 10 বা 11 এবং .NET 10। নিজে থেকে কোনো নেটওয়ার্ক কল করে না, ইনস্টলার নেই, বিনামূল্যে ও ওপেন সোর্স (MIT)।",
+      "ur": "Windows 10 یا 11 اور .NET 10۔ اپنی کوئی نیٹ ورک کالز نہیں، انسٹالر نہیں، مفت اور اوپن سورس (MIT)۔",
+      "zh": "Windows 10 或 11 和 .NET 10。自身不发起任何网络调用，无需安装程序，免费开源（MIT）。"
+    },
+    "factsSource": "P:/WINDOWS/OneClickRunner/docs/index.html: 'OneClickRunner makes no network calls of its own and needs no installer: unzip and run. Free and open source (MIT).' / 'Windows 10 or 11 and .NET 10 are required.'"
+  },
+  "universal-agent-kit": {
+    "image": "previews/universal-agent-kit.png",
+    "imageSource": "P:/WEB/universal-agent-kit/temp/archive/20261217_033046/loose/ui-check/shots/landing_pointer_standard_en_dark_1280.png",
+    "w": 1280,
+    "h": 800,
+    "alt": {
+      "en": "Landing page of Universal Agent Kit",
+      "ru": "Лендинг Universal Agent Kit",
+      "uk": "Лендинг Universal Agent Kit",
+      "de": "Startseite von Universal Agent Kit",
+      "it": "Pagina iniziale di Universal Agent Kit",
+      "es": "Página de inicio de Universal Agent Kit",
+      "fr": "Page d'accueil de Universal Agent Kit",
+      "pt": "Página inicial do Universal Agent Kit",
+      "ar": "الصفحة الرئيسية لـ Universal Agent Kit",
+      "hi": "Universal Agent Kit का मुख्य पृष्ठ",
+      "bn": "Universal Agent Kit-এর হোম পেজ",
+      "ur": "Universal Agent Kit کا ہوم صفحہ",
+      "zh": "Universal Agent Kit 首页"
+    },
+    "scenarios": {
+      "en": [
+        "Give AI agents shared rules, skills and roles",
+        "Run work through a spec lifecycle",
+        "Keep agent memory across sessions"
+      ],
+      "ru": [
+        "Дать ИИ-агентам общие правила, навыки и роли",
+        "Вести работу по жизненному циклу спецификаций",
+        "Сохранять память агента между сессиями"
+      ],
+      "uk": [
+        "Дати ШІ-агентам спільні правила, навички й ролі",
+        "Вести роботу за життєвим циклом специфікацій",
+        "Зберігати пам'ять агента між сесіями"
+      ],
+      "de": [
+        "KI-Agenten gemeinsame Regeln, Skills und Rollen geben",
+        "Die Arbeit über einen Spezifikations-Lebenszyklus steuern",
+        "Das Agentengedächtnis über Sitzungen hinweg erhalten"
+      ],
+      "it": [
+        "Dai agli agenti AI regole, competenze e ruoli condivisi",
+        "Gestisci il lavoro con un ciclo di vita delle specifiche",
+        "Conserva la memoria degli agenti tra una sessione e l'altra"
+      ],
+      "es": [
+        "Da a los agentes de AI reglas, habilidades y roles compartidos",
+        "Gestiona el trabajo mediante un ciclo de vida de especificaciones",
+        "Conserva la memoria del agente entre sesiones"
+      ],
+      "fr": [
+        "Donner aux agents IA des règles, des compétences et des rôles communs",
+        "Mener le travail selon un cycle de vie par spécifications",
+        "Conserver la mémoire des agents d'une session à l'autre"
+      ],
+      "pt": [
+        "Dê aos agentes de IA regras, habilidades e papéis em comum",
+        "Conduza o trabalho por um ciclo de especificação",
+        "Mantenha a memória dos agentes entre sessões"
+      ],
+      "ar": [
+        "امنح وكلاء الذكاء الاصطناعي قواعد ومهارات وأدواراً مشتركة",
+        "نفّذ العمل عبر دورة حياة المواصفات",
+        "احتفظ بذاكرة الوكيل بين الجلسات"
+      ],
+      "hi": [
+        "AI एजेंटों को साझा नियम, स्किल और भूमिकाएँ दें",
+        "काम को स्पेसिफ़िकेशन लाइफ़साइकिल से चलाएँ",
+        "सत्रों के बीच एजेंट की मेमोरी बनाए रखें"
+      ],
+      "bn": [
+        "AI এজেন্টদের একই নিয়ম, দক্ষতা ও ভূমিকা দিন",
+        "স্পেসিফিকেশনের জীবনচক্র ধরে কাজ চালান",
+        "সেশনের পরেও এজেন্টের স্মৃতি রাখুন"
+      ],
+      "ur": [
+        "AI ایجنٹس کو مشترکہ اصول، مہارتیں اور کردار دیں",
+        "کام کو تصریح کے لائف سائیکل کے مطابق چلائیں",
+        "سیشنز کے درمیان ایجنٹ کی میموری برقرار رکھیں"
+      ],
+      "zh": [
+        "为 AI 代理提供共享的规则、技能和角色",
+        "通过规格生命周期推进工作",
+        "跨会话保留代理记忆"
+      ]
+    },
+    "facts": {
+      "en": "Any computer project. Free, MIT.",
+      "ru": "Любой компьютерный проект. Бесплатно, MIT.",
+      "uk": "Будь-який комп'ютерний проєкт. Безкоштовно, MIT.",
+      "de": "Jedes Computerprojekt. Kostenlos, MIT.",
+      "it": "Qualsiasi progetto informatico. Gratuito, MIT.",
+      "es": "Cualquier proyecto de software. Gratis, MIT.",
+      "fr": "Tout projet informatique. Gratuit, MIT.",
+      "pt": "Qualquer projeto de computador. Gratuito, MIT.",
+      "ar": "أي مشروع حاسوبي. مجاني، MIT.",
+      "hi": "कोई भी कंप्यूटर प्रोजेक्ट। मुफ़्त, MIT।",
+      "bn": "যেকোনো কম্পিউটার প্রকল্প। বিনামূল্যে, MIT।",
+      "ur": "کوئی بھی کمپیوٹر پروجیکٹ۔ مفت، MIT۔",
+      "zh": "适用于任何计算机项目。免费，MIT。"
+    },
+    "factsSource": "P:/WEB/universal-agent-kit/index.html: meta description '..for AI agents on any computer project - code, design, architecture, documents, data. Free, MIT.'"
+  },
+  "streams-player": {
+    "image": "previews/streams-player.jpg",
+    "imageSource": "P:/WINDOWS/Streams_Player/docs/assets/screens/grid-en.jpg",
+    "w": 1366,
+    "h": 768,
+    "alt": {
+      "en": "STREAMS Player for Windows: the stream catalog as a grid",
+      "ru": "STREAMS Player для Windows: каталог потоков в виде сетки",
+      "uk": "STREAMS Player для Windows: каталог потоків у вигляді сітки",
+      "de": "STREAMS Player für Windows: der Stream-Katalog als Raster",
+      "it": "STREAMS Player per Windows: il catalogo dei flussi come griglia",
+      "es": "STREAMS Player para Windows: el catálogo de emisiones en forma de cuadrícula",
+      "fr": "STREAMS Player pour Windows : le catalogue de flux sous forme de grille",
+      "pt": "STREAMS Player for Windows: o catálogo de streams em grade",
+      "ar": "STREAMS Player لنظام Windows: فهرس التدفقات على شكل شبكة",
+      "hi": "Windows के लिए STREAMS Player: स्ट्रीम कैटलॉग ग्रिड के रूप में",
+      "bn": "Windows-এর জন্য STREAMS Player: স্ট্রিম ক্যাটালগ গ্রিড আকারে",
+      "ur": "STREAMS Player for Windows: اسٹریم کیٹلاگ گرڈ کی صورت میں",
+      "zh": "STREAMS Player for Windows：以网格显示的流目录"
+    },
+    "scenarios": {
+      "en": [
+        "Play internet radio and live video from a catalog",
+        "Add your own streams, kept safe across updates",
+        "Watch RTSP camera streams on the desktop"
+      ],
+      "ru": [
+        "Слушать интернет-радио и смотреть эфиры из каталога",
+        "Добавить свои потоки - обновления их не затрут",
+        "Смотреть RTSP-потоки камер на компьютере"
+      ],
+      "uk": [
+        "Слухати інтернет-радіо й дивитися ефіри з каталогу",
+        "Додати власні потоки - оновлення їх не затруть",
+        "Дивитися RTSP-потоки камер на комп'ютері"
+      ],
+      "de": [
+        "Internetradio und Live-Video aus einem Katalog abspielen",
+        "Eigene Streams hinzufügen, die Updates überdauern",
+        "RTSP-Kamerastreams auf dem Desktop ansehen"
+      ],
+      "it": [
+        "Riproduci radio via internet e video in diretta da un catalogo",
+        "Aggiungi i tuoi flussi, al sicuro dagli aggiornamenti",
+        "Guarda i flussi RTSP delle telecamere sul desktop"
+      ],
+      "es": [
+        "Reproduce radio por internet y vídeo en directo desde un catálogo",
+        "Añade tus propias emisiones, que se conservan entre actualizaciones",
+        "Mira emisiones de cámaras RTSP en el escritorio"
+      ],
+      "fr": [
+        "Écouter des radios sur Internet et regarder de la vidéo en direct depuis un catalogue",
+        "Ajouter vos propres flux, conservés d'une mise à jour à l'autre",
+        "Regarder des flux de caméras RTSP sur le bureau"
+      ],
+      "pt": [
+        "Reproduza rádio pela internet e vídeo ao vivo a partir de um catálogo",
+        "Adicione seus próprios streams, mantidos a salvo nas atualizações",
+        "Assista a transmissões de câmeras RTSP no computador"
+      ],
+      "ar": [
+        "شغّل الراديو عبر الإنترنت والبث المرئي من فهرس",
+        "أضف تدفقاتك الخاصة، وتبقى محفوظة عبر التحديثات",
+        "شاهد تدفقات كاميرات RTSP على سطح المكتب"
+      ],
+      "hi": [
+        "कैटलॉग से इंटरनेट रेडियो और लाइव वीडियो चलाएँ",
+        "अपनी स्ट्रीम जोड़ें, जो अपडेट के बाद भी सुरक्षित रहती हैं",
+        "डेस्कटॉप पर RTSP कैमरा स्ट्रीम देखें"
+      ],
+      "bn": [
+        "ক্যাটালগ থেকে ইন্টারনেট রেডিও ও লাইভ ভিডিও চালান",
+        "নিজের স্ট্রিম যোগ করুন, আপডেটের পরেও সেগুলো নিরাপদে থাকবে",
+        "ডেস্কটপে RTSP ক্যামেরা স্ট্রিম দেখুন"
+      ],
+      "ur": [
+        "کیٹلاگ سے انٹرنیٹ ریڈیو اور لائیو ویڈیو چلائیں",
+        "اپنی اسٹریمز شامل کریں، جو اپ ڈیٹس کے دوران محفوظ رہتی ہیں",
+        "ڈیسک ٹاپ پر RTSP کیمرا اسٹریمز دیکھیں"
+      ],
+      "zh": [
+        "从目录中播放网络广播和直播视频",
+        "添加你自己的流，更新后依然保留",
+        "在桌面上观看 RTSP 摄像头画面"
+      ]
+    },
+    "facts": {
+      "en": "Windows 10 / 11. Free, MIT. No account, no ads, no telemetry.",
+      "ru": "Windows 10 / 11. Бесплатно, MIT. Без аккаунта, без рекламы, без телеметрии.",
+      "uk": "Windows 10 / 11. Безкоштовно, MIT. Без облікового запису, без реклами, без телеметрії.",
+      "de": "Windows 10 / 11. Kostenlos, MIT. Kein Konto, keine Werbung, keine Telemetrie.",
+      "it": "Windows 10 / 11. Gratuito, MIT. Nessun account, nessuna pubblicità, nessuna telemetria.",
+      "es": "Windows 10 / 11. Gratis, MIT. Sin cuenta, sin anuncios, sin telemetría.",
+      "fr": "Windows 10 / 11. Gratuit, MIT. Sans compte, sans publicité, sans télémétrie.",
+      "pt": "Windows 10 / 11. Gratuito, MIT. Sem conta, sem anúncios, sem telemetria.",
+      "ar": "Windows 10 / 11. مجاني، MIT. بلا حساب ولا إعلانات ولا جمع لبيانات الاستخدام.",
+      "hi": "Windows 10 / 11। मुफ़्त, MIT। कोई अकाउंट नहीं, कोई विज्ञापन नहीं, कोई टेलीमेट्री नहीं।",
+      "bn": "Windows 10 / 11। বিনামূল্যে, MIT। কোনো অ্যাকাউন্ট, বিজ্ঞাপন বা টেলিমেট্রি নেই।",
+      "ur": "Windows 10 / 11۔ مفت، MIT۔ کوئی اکاؤنٹ نہیں، کوئی اشتہار نہیں، کوئی ٹیلی میٹری نہیں۔",
+      "zh": "Windows 10 / 11。免费，MIT。无账户，无广告，无遥测。"
+    },
+    "factsSource": "P:/WINDOWS/Streams_Player/docs/index.html: 'Windows 10 / 11' / 'Free · MIT source' / 'no account required, no ads, no telemetry.'"
+  },
+  "streamsplayer-android": {
+    "image": "previews/streamsplayer-android.jpg",
+    "imageSource": "P:/ANDROID/StreamsPlayer_mob/site/assets/demo-poster.jpg",
+    "w": 360,
+    "h": 808,
+    "alt": {
+      "en": "StreamsPlayer on an Android phone playing a stream",
+      "ru": "StreamsPlayer на телефоне Android воспроизводит поток",
+      "uk": "StreamsPlayer на телефоні Android відтворює потік",
+      "de": "StreamsPlayer auf einem Android-Smartphone bei der Wiedergabe eines Streams",
+      "it": "StreamsPlayer su uno smartphone Android che riproduce un flusso",
+      "es": "StreamsPlayer en un teléfono Android reproduciendo una emisión",
+      "fr": "StreamsPlayer sur un téléphone Android en train de lire un flux",
+      "pt": "StreamsPlayer em um celular Android reproduzindo um stream",
+      "ar": "StreamsPlayer على هاتف Android يشغّل تدفقاً",
+      "hi": "Android फ़ोन पर StreamsPlayer, जिसमें एक स्ट्रीम चल रही है",
+      "bn": "Android ফোনে StreamsPlayer একটি স্ট্রিম চালাচ্ছে",
+      "ur": "StreamsPlayer Android فون پر اسٹریم چلاتے ہوئے",
+      "zh": "Android 手机上的 StreamsPlayer 正在播放一个流"
+    },
+    "scenarios": {
+      "en": [
+        "Play internet radio and live video on phone and watch",
+        "Broadcast your microphone or camera live",
+        "Add a stream or import a playlist by its address"
+      ],
+      "ru": [
+        "Слушать радио и смотреть эфиры на телефоне и часах",
+        "Транслировать микрофон или камеру в прямом эфире",
+        "Добавить поток или плейлист по его адресу"
+      ],
+      "uk": [
+        "Слухати радіо й дивитися ефіри на телефоні та годиннику",
+        "Транслювати мікрофон або камеру наживо",
+        "Додати потік або плейлист за його адресою"
+      ],
+      "de": [
+        "Internetradio und Live-Video auf Smartphone und Uhr abspielen",
+        "Das Mikrofon oder die Kamera live übertragen",
+        "Einen Stream oder eine Playlist über die Adresse hinzufügen"
+      ],
+      "it": [
+        "Riproduci radio via internet e video in diretta su smartphone e smartwatch",
+        "Trasmetti in diretta il tuo microfono o la tua fotocamera",
+        "Aggiungi un flusso o importa una playlist dal suo indirizzo"
+      ],
+      "es": [
+        "Reproduce radio por internet y vídeo en directo en el teléfono y el reloj",
+        "Emite en directo con tu micrófono o tu cámara",
+        "Añade una emisión o importa una lista de reproducción a partir de su dirección"
+      ],
+      "fr": [
+        "Écouter des radios sur Internet et regarder de la vidéo en direct sur le téléphone et la montre",
+        "Diffuser en direct votre micro ou votre caméra",
+        "Ajouter un flux ou importer une playlist à partir de son adresse"
+      ],
+      "pt": [
+        "Reproduza rádio pela internet e vídeo ao vivo no celular e no relógio",
+        "Transmita ao vivo o seu microfone ou a câmera",
+        "Adicione um stream ou importe uma playlist pelo endereço"
+      ],
+      "ar": [
+        "شغّل الراديو عبر الإنترنت والبث المرئي على الهاتف والساعة",
+        "ابثّ ميكروفونك أو كاميرتك مباشرة",
+        "أضف تدفقاً أو استورد قائمة تشغيل عبر عنوانها"
+      ],
+      "hi": [
+        "फ़ोन और घड़ी पर इंटरनेट रेडियो और लाइव वीडियो चलाएँ",
+        "अपना माइक्रोफ़ोन या कैमरा लाइव प्रसारित करें",
+        "पते से कोई स्ट्रीम जोड़ें या प्लेलिस्ट इंपोर्ट करें"
+      ],
+      "bn": [
+        "ফোন ও ঘড়িতে ইন্টারনেট রেডিও ও লাইভ ভিডিও চালান",
+        "আপনার মাইক্রোফোন বা ক্যামেরা সরাসরি সম্প্রচার করুন",
+        "ঠিকানা দিয়ে স্ট্রিম যোগ করুন বা প্লেলিস্ট ইমপোর্ট করুন"
+      ],
+      "ur": [
+        "فون اور گھڑی پر انٹرنیٹ ریڈیو اور لائیو ویڈیو چلائیں",
+        "اپنا مائیکروفون یا کیمرا لائیو نشر کریں",
+        "پتے کے ذریعے اسٹریم شامل کریں یا پلے لسٹ امپورٹ کریں"
+      ],
+      "zh": [
+        "在手机和手表上播放网络广播和直播视频",
+        "用麦克风或摄像头进行现场直播",
+        "通过地址添加流或导入播放列表"
+      ]
+    },
+    "facts": {
+      "en": "Android 8.0+, Wear OS on Android 9+. Free, MIT. No analytics, no advertising, no tracking.",
+      "ru": "Android 8.0+, Wear OS на Android 9+. Бесплатно, MIT. Без аналитики, рекламы и отслеживания.",
+      "uk": "Android 8.0+, Wear OS на Android 9+. Безкоштовно, MIT. Без аналітики, реклами й стеження.",
+      "de": "Android 8.0+, Wear OS ab Android 9. Kostenlos, MIT. Keine Analyse, keine Werbung, kein Tracking.",
+      "it": "Android 8.0+, Wear OS su Android 9+. Gratuito, MIT. Nessuna analisi, nessuna pubblicità, nessun tracciamento.",
+      "es": "Android 8.0+, Wear OS en Android 9+. Gratis, MIT. Sin analíticas, sin publicidad, sin seguimiento.",
+      "fr": "Android 8.0+, Wear OS sur Android 9+. Gratuit, MIT. Sans analyse d'usage, sans publicité, sans suivi.",
+      "pt": "Android 8.0+, Wear OS no Android 9+. Gratuito, MIT. Sem análise de uso, sem publicidade, sem rastreamento.",
+      "ar": "Android 8.0+ وWear OS على Android 9+. مجاني، MIT. بلا تحليلات ولا إعلانات ولا تتبّع.",
+      "hi": "Android 8.0+, Wear OS Android 9+ पर। मुफ़्त, MIT। कोई एनालिटिक्स नहीं, कोई विज्ञापन नहीं, कोई ट्रैकिंग नहीं।",
+      "bn": "Android 8.0+, Android 9+ চালিত Wear OS। বিনামূল্যে, MIT। কোনো অ্যানালিটিক্স, বিজ্ঞাপন বা ট্র্যাকিং নেই।",
+      "ur": "Android 8.0+، Android 9+ پر Wear OS۔ مفت، MIT۔ کوئی اینالیٹکس نہیں، کوئی اشتہار نہیں، کوئی ٹریکنگ نہیں۔",
+      "zh": "Android 8.0+，Wear OS 需 Android 9+。免费，MIT。无分析，无广告，无跟踪。"
+    },
+    "factsSource": "P:/ANDROID/StreamsPlayer_mob/site/index.html: 'The phone app runs on Android 8.0 or newer, the Wear OS app on a watch with Android 9 or newer' / 'Free, MIT licence' / 'no analytics, no advertising, no tracking.'"
+  },
+  "deviceinfo": {
+    "image": "previews/deviceinfo.png",
+    "imageSource": "P:/ANDROID/deviceinfo_mob/site/assets/phone-demo-poster.png",
+    "w": 540,
+    "h": 1212,
+    "alt": {
+      "en": "DeviceInfo on an Android phone showing device specifications",
+      "ru": "DeviceInfo на телефоне Android показывает характеристики устройства",
+      "uk": "DeviceInfo на телефоні Android показує характеристики пристрою",
+      "de": "DeviceInfo auf einem Android-Smartphone mit den Gerätespezifikationen",
+      "it": "DeviceInfo su uno smartphone Android con le specifiche del dispositivo",
+      "es": "DeviceInfo en un teléfono Android mostrando las especificaciones del dispositivo",
+      "fr": "DeviceInfo sur un téléphone Android affichant les caractéristiques de l'appareil",
+      "pt": "DeviceInfo em um celular Android mostrando as especificações do dispositivo",
+      "ar": "DeviceInfo على هاتف Android يعرض مواصفات الجهاز",
+      "hi": "Android फ़ोन पर DeviceInfo, डिवाइस की विशिष्टताएँ दिखाते हुए",
+      "bn": "Android ফোনে DeviceInfo ডিভাইসের স্পেসিফিকেশন দেখাচ্ছে",
+      "ur": "DeviceInfo Android فون پر ڈیوائس کی تفصیلات دکھاتے ہوئے",
+      "zh": "Android 手机上的 DeviceInfo，显示设备规格"
+    },
+    "scenarios": {
+      "en": [
+        "See your phone's full hardware specification",
+        "Measure the battery charge speed",
+        "Check the sensors, cameras and network of phone and watch"
+      ],
+      "ru": [
+        "Увидеть полные характеристики железа телефона",
+        "Измерить скорость зарядки батареи",
+        "Проверить датчики, камеры и сеть телефона и часов"
+      ],
+      "uk": [
+        "Побачити повні характеристики заліза телефона",
+        "Виміряти швидкість заряджання батареї",
+        "Перевірити датчики, камери й мережу телефона та годинника"
+      ],
+      "de": [
+        "Die vollständige Hardwarespezifikation Ihres Smartphones sehen",
+        "Die Ladegeschwindigkeit des Akkus messen",
+        "Sensoren, Kameras und Netzwerk von Smartphone und Uhr prüfen"
+      ],
+      "it": [
+        "Consulta le specifiche hardware complete del tuo smartphone",
+        "Misura la velocità di ricarica della batteria",
+        "Controlla sensori, fotocamere e rete di smartphone e smartwatch"
+      ],
+      "es": [
+        "Consulta la ficha técnica completa del hardware de tu teléfono",
+        "Mide la velocidad de carga de la batería",
+        "Revisa los sensores, las cámaras y la red del teléfono y del reloj"
+      ],
+      "fr": [
+        "Voir la fiche matérielle complète de votre téléphone",
+        "Mesurer la vitesse de charge de la batterie",
+        "Vérifier les capteurs, les appareils photo et le réseau du téléphone et de la montre"
+      ],
+      "pt": [
+        "Veja a especificação completa de hardware do seu celular",
+        "Meça a velocidade de carregamento da bateria",
+        "Confira os sensores, as câmeras e a rede do celular e do relógio"
+      ],
+      "ar": [
+        "اطّلع على المواصفات الكاملة لعتاد هاتفك",
+        "قِس سرعة شحن البطارية",
+        "افحص أجهزة الاستشعار والكاميرات والشبكة في الهاتف والساعة"
+      ],
+      "hi": [
+        "अपने फ़ोन की पूरी हार्डवेयर विशिष्टताएँ देखें",
+        "बैटरी की चार्जिंग गति मापें",
+        "फ़ोन और घड़ी के सेंसर, कैमरे और नेटवर्क जाँचें"
+      ],
+      "bn": [
+        "আপনার ফোনের পূর্ণ হার্ডওয়্যার স্পেসিফিকেশন দেখুন",
+        "ব্যাটারির চার্জের গতি মাপুন",
+        "ফোন ও ঘড়ির সেন্সর, ক্যামেরা ও নেটওয়ার্ক যাচাই করুন"
+      ],
+      "ur": [
+        "اپنے فون کی مکمل ہارڈویئر تفصیلات دیکھیں",
+        "بیٹری کی چارجنگ رفتار ناپیں",
+        "فون اور گھڑی کے سینسرز، کیمرے اور نیٹ ورک جانچیں"
+      ],
+      "zh": [
+        "查看手机的完整硬件规格",
+        "测量电池充电速度",
+        "检查手机和手表的传感器、摄像头和网络"
+      ]
+    },
+    "facts": {
+      "en": "Android 8.0+, Wear OS on Android 9+. No internet permission, no account, no telemetry, no ads.",
+      "ru": "Android 8.0+, Wear OS на Android 9+. Без доступа в интернет, без аккаунта, телеметрии и рекламы.",
+      "uk": "Android 8.0+, Wear OS на Android 9+. Без доступу до інтернету, без облікового запису, телеметрії й реклами.",
+      "de": "Android 8.0+, Wear OS ab Android 9. Keine Internetberechtigung, kein Konto, keine Telemetrie, keine Werbung.",
+      "it": "Android 8.0+, Wear OS su Android 9+. Nessun permesso internet, nessun account, nessuna telemetria, nessuna pubblicità.",
+      "es": "Android 8.0+, Wear OS en Android 9+. Sin permiso de internet, sin cuenta, sin telemetría, sin anuncios.",
+      "fr": "Android 8.0+, Wear OS sur Android 9+. Sans autorisation Internet, sans compte, sans télémétrie, sans publicité.",
+      "pt": "Android 8.0+, Wear OS no Android 9+. Sem permissão de internet, sem conta, sem telemetria, sem anúncios.",
+      "ar": "Android 8.0+ وWear OS على Android 9+. بلا إذن للوصول إلى الإنترنت، وبلا حساب، وبلا جمع لبيانات الاستخدام، وبلا إعلانات.",
+      "hi": "Android 8.0+, Wear OS Android 9+ पर। इंटरनेट अनुमति नहीं, अकाउंट नहीं, टेलीमेट्री नहीं, विज्ञापन नहीं।",
+      "bn": "Android 8.0+, Android 9+ চালিত Wear OS। ইন্টারনেট অনুমতি নেই, অ্যাকাউন্ট নেই, টেলিমেট্রি নেই, বিজ্ঞাপন নেই।",
+      "ur": "Android 8.0+، Android 9+ پر Wear OS۔ انٹرنیٹ کی اجازت نہیں، اکاؤنٹ نہیں، ٹیلی میٹری نہیں، اشتہار نہیں۔",
+      "zh": "Android 8.0+，Wear OS 需 Android 9+。无联网权限，无账户，无遥测，无广告。"
+    },
+    "factsSource": "P:/ANDROID/deviceinfo_mob/site/index.html: 'Phone app: Android 8.0 (API 26) or later. Watch app: Wear OS on Android 9 (API 28) or later.' / 'No account, no server, no telemetry and no ads. Neither app has the internet permission'"
+  },
+  "tourist": {
+    "image": "previews/tourist.png",
+    "imageSource": "P:/ANDROID/Tourist_mob/site/assets/shots/en/dashboard.png",
+    "w": 1080,
+    "h": 1920,
+    "alt": {
+      "en": "Tourist on an Android phone: the compass dashboard",
+      "ru": "Tourist на телефоне Android: панель с компасом",
+      "uk": "Tourist на телефоні Android: панель із компасом",
+      "de": "Tourist auf einem Android-Smartphone: das Kompass-Dashboard",
+      "it": "Tourist su uno smartphone Android: la dashboard con la bussola",
+      "es": "Tourist en un teléfono Android: el panel con brújula",
+      "fr": "Tourist sur un téléphone Android : le tableau de bord boussole",
+      "pt": "Tourist em um celular Android: o painel de bússola",
+      "ar": "Tourist على هاتف Android: لوحة البوصلة",
+      "hi": "Android फ़ोन पर Tourist: कंपास डैशबोर्ड",
+      "bn": "Android ফোনে Tourist: কম্পাস ড্যাশবোর্ড",
+      "ur": "Tourist Android فون پر: کمپاس ڈیش بورڈ",
+      "zh": "Android 手机上的 Tourist：指南针仪表盘"
+    },
+    "scenarios": {
+      "en": [
+        "Follow the compass dashboard on a hike",
+        "Send an SOS signal with light and sound",
+        "Time your group with a shared stopwatch"
+      ],
+      "ru": [
+        "Следить за панелью с компасом в походе",
+        "Подать сигнал SOS светом и звуком",
+        "Засечь время группы общим секундомером"
+      ],
+      "uk": [
+        "Стежити за панеллю з компасом у поході",
+        "Подати сигнал SOS світлом і звуком",
+        "Засікти час групи спільним секундоміром"
+      ],
+      "de": [
+        "Auf einer Wanderung dem Kompass-Dashboard folgen",
+        "Ein SOS-Signal mit Licht und Ton senden",
+        "Die Zeit der Gruppe mit einer gemeinsamen Stoppuhr messen"
+      ],
+      "it": [
+        "Segui la dashboard con la bussola durante un'escursione",
+        "Invia un segnale SOS con luce e suono",
+        "Cronometra il tuo gruppo con un cronometro condiviso"
+      ],
+      "es": [
+        "Sigue el panel con brújula durante una caminata",
+        "Envía una señal SOS con luz y sonido",
+        "Cronometra a tu grupo con un cronómetro compartido"
+      ],
+      "fr": [
+        "Suivre le tableau de bord boussole pendant une randonnée",
+        "Envoyer un signal SOS par la lumière et le son",
+        "Chronométrer votre groupe avec un chronomètre partagé"
+      ],
+      "pt": [
+        "Siga o painel de bússola durante uma trilha",
+        "Envie um sinal de SOS com luz e som",
+        "Cronometre o seu grupo com um cronômetro compartilhado"
+      ],
+      "ar": [
+        "تابع لوحة البوصلة أثناء الرحلة",
+        "أرسل إشارة SOS بالضوء والصوت",
+        "احسب وقت مجموعتك بساعة إيقاف مشتركة"
+      ],
+      "hi": [
+        "यात्रा के दौरान कंपास डैशबोर्ड देखें",
+        "रोशनी और आवाज़ से SOS संकेत भेजें",
+        "साझा स्टॉपवॉच से अपने समूह का समय मापें"
+      ],
+      "bn": [
+        "হাইকিংয়ের সময় কম্পাস ড্যাশবোর্ড অনুসরণ করুন",
+        "আলো ও শব্দে SOS সংকেত পাঠান",
+        "ভাগ করা স্টপওয়াচে দলের সময় মাপুন"
+      ],
+      "ur": [
+        "ہائیک کے دوران کمپاس ڈیش بورڈ دیکھتے رہیں",
+        "روشنی اور آواز کے ساتھ SOS سگنل بھیجیں",
+        "مشترکہ اسٹاپ واچ سے اپنے گروپ کا وقت ناپیں"
+      ],
+      "zh": [
+        "徒步时查看指南针仪表盘",
+        "用灯光和声音发出 SOS 信号",
+        "用共享秒表给团队计时"
+      ]
+    },
+    "facts": {
+      "en": "Android 8.0+, Wear OS on Android 9+. Open source, MIT. Saved hikes hold no coordinates.",
+      "ru": "Android 8.0+, Wear OS на Android 9+. Открытый код, MIT. Сохранённые походы не хранят координат.",
+      "uk": "Android 8.0+, Wear OS на Android 9+. Відкритий код, MIT. Збережені походи не містять координат.",
+      "de": "Android 8.0+, Wear OS ab Android 9. Open Source, MIT. Gespeicherte Wanderungen enthalten keine Koordinaten.",
+      "it": "Android 8.0+, Wear OS su Android 9+. Open source, MIT. Le escursioni salvate non contengono coordinate.",
+      "es": "Android 8.0+, Wear OS en Android 9+. Código abierto, MIT. Las rutas guardadas no contienen coordenadas.",
+      "fr": "Android 8.0+, Wear OS sur Android 9+. Open source, MIT. Les randonnées enregistrées ne contiennent aucune coordonnée.",
+      "pt": "Android 8.0+, Wear OS no Android 9+. Código aberto, MIT. As trilhas salvas não guardam coordenadas.",
+      "ar": "Android 8.0+ وWear OS على Android 9+. مفتوح المصدر، MIT. لا تحتوي الرحلات المحفوظة على إحداثيات.",
+      "hi": "Android 8.0+, Wear OS Android 9+ पर। ओपन सोर्स, MIT। सहेजी गई हाइक में निर्देशांक नहीं होते।",
+      "bn": "Android 8.0+, Android 9+ চালিত Wear OS। ওপেন সোর্স, MIT। সংরক্ষিত হাইকে কোনো স্থানাঙ্ক থাকে না।",
+      "ur": "Android 8.0+، Android 9+ پر Wear OS۔ اوپن سورس، MIT۔ محفوظ کی گئی ہائیکس میں نقاط (کوآرڈینیٹس) شامل نہیں ہوتے۔",
+      "zh": "Android 8.0+，Wear OS 需 Android 9+。开源，MIT。保存的徒步记录不含坐标。"
+    },
+    "factsSource": "P:/ANDROID/Tourist_mob/site/index.html: 'Phone app: Android 8.0 (API level 26) or later.' / 'Wear OS app: a watch with Android 9 (API level 28) or later.' / 'Tourist is open source under the MIT licence.' / 'Saved hikes hold no coordinates'"
+  },
+  "filler": {
+    "image": "previews/filler.png",
+    "imageSource": "P:/ANDROID/filler_mob/docs/play/screenshots/phone/en-US/1-main.png",
+    "w": 1080,
+    "h": 1920,
+    "alt": {
+      "en": "Filler on an Android phone: main screen with free space and reserve",
+      "ru": "Filler на телефоне Android: главный экран со свободным местом и резервом",
+      "uk": "Filler на телефоні Android: головний екран із вільним місцем і резервом",
+      "de": "Filler auf einem Android-Smartphone: Hauptbildschirm mit freiem Speicherplatz und Reserve",
+      "it": "Filler su uno smartphone Android: schermata principale con spazio libero e riserva",
+      "es": "Filler en un teléfono Android: pantalla principal con espacio libre y reserva",
+      "fr": "Filler sur un téléphone Android : écran principal avec l'espace libre et la réserve",
+      "pt": "Filler em um celular Android: tela principal com espaço livre e reserva",
+      "ar": "Filler على هاتف Android: الشاشة الرئيسية مع المساحة الحرة والاحتياطي",
+      "hi": "Android फ़ोन पर Filler: खाली जगह और रिज़र्व के साथ मुख्य स्क्रीन",
+      "bn": "Android ফোনে Filler: ফাঁকা জায়গা ও রিজার্ভসহ মূল স্ক্রিন",
+      "ur": "Filler Android فون پر: مرکزی اسکرین، خالی جگہ اور ریزرو کے ساتھ",
+      "zh": "Android 手机上的 Filler：显示可用空间和保留空间的主界面"
+    },
+    "scenarios": {
+      "en": [
+        "Fill a memory card's free space, then delete the files",
+        "Keep 1 GB free for the system while filling",
+        "Schedule a fill that runs with the app closed"
+      ],
+      "ru": [
+        "Заполнить свободное место карты и затем удалить файлы",
+        "Оставить системе 1 ГБ свободным при заполнении",
+        "Запланировать заполнение при закрытом приложении"
+      ],
+      "uk": [
+        "Заповнити вільне місце картки й потім видалити файли",
+        "Залишити системі 1 ГБ вільним під час заповнення",
+        "Запланувати заповнення при закритому застосунку"
+      ],
+      "de": [
+        "Den freien Speicherplatz einer Speicherkarte füllen und die Dateien danach löschen",
+        "Beim Füllen 1 GB für das System freihalten",
+        "Eine Füllung planen, die bei geschlossener App läuft"
+      ],
+      "it": [
+        "Riempi lo spazio libero di una scheda di memoria, poi elimina i file",
+        "Lascia libero 1 GB per il sistema durante il riempimento",
+        "Pianifica un riempimento che parte anche con l'app chiusa"
+      ],
+      "es": [
+        "Llena el espacio libre de una tarjeta de memoria y después borra los archivos",
+        "Deja 1 GB libre para el sistema mientras se llena",
+        "Programa un llenado que se ejecute con la aplicación cerrada"
+      ],
+      "fr": [
+        "Remplir l'espace libre d'une carte mémoire, puis supprimer les fichiers",
+        "Garder 1 Go libre pour le système pendant le remplissage",
+        "Planifier un remplissage qui s'exécute application fermée"
+      ],
+      "pt": [
+        "Preencha o espaço livre de um cartão de memória e depois apague os arquivos",
+        "Mantenha 1 GB livre para o sistema durante o preenchimento",
+        "Agende um preenchimento que roda com o app fechado"
+      ],
+      "ar": [
+        "املأ المساحة الحرة في بطاقة الذاكرة ثم احذف الملفات",
+        "أبقِ 1 GB حراً للنظام أثناء الملء",
+        "جدول عملية ملء تعمل والتطبيق مغلق"
+      ],
+      "hi": [
+        "मेमोरी कार्ड की खाली जगह भरें, फिर फ़ाइलें हटा दें",
+        "भरते समय सिस्टम के लिए 1 GB खाली रखें",
+        "ऐप बंद होने पर भी चलने वाला फ़िल शेड्यूल करें"
+      ],
+      "bn": [
+        "মেমরি কার্ডের ফাঁকা জায়গা ভরুন, তারপর ফাইলগুলো মুছে দিন",
+        "ভরার সময় সিস্টেমের জন্য 1 GB ফাঁকা রাখুন",
+        "অ্যাপ বন্ধ থাকলেও চলবে এমন ভরার কাজ নির্ধারণ করুন"
+      ],
+      "ur": [
+        "میموری کارڈ کی خالی جگہ بھریں، پھر فائلیں حذف کر دیں",
+        "بھرتے وقت سسٹم کے لیے 1 GB خالی رکھیں",
+        "ایسی بھرائی کا شیڈول بنائیں جو ایپ بند ہونے پر بھی چلے"
+      ],
+      "zh": [
+        "填满存储卡的可用空间，然后删除这些文件",
+        "填充时为系统保留 1 GB 可用空间",
+        "安排一次填充，应用关闭时也会运行"
+      ]
+    },
+    "facts": {
+      "en": "Android and Wear OS. No internet access; deletes only the files it wrote.",
+      "ru": "Android и Wear OS. Без доступа в интернет; удаляет только свои файлы.",
+      "uk": "Android і Wear OS. Без доступу до інтернету; видаляє лише власні файли.",
+      "de": "Android und Wear OS. Kein Internetzugriff; löscht nur die Dateien, die es selbst geschrieben hat.",
+      "it": "Android e Wear OS. Nessun accesso a internet; elimina solo i file che ha scritto.",
+      "es": "Android y Wear OS. Sin acceso a internet; solo borra los archivos que ha escrito.",
+      "fr": "Android et Wear OS. Aucun accès à Internet ; ne supprime que les fichiers qu'il a écrits.",
+      "pt": "Android e Wear OS. Sem acesso à internet; apaga apenas os arquivos que ele mesmo gravou.",
+      "ar": "Android وWear OS. بلا وصول إلى الإنترنت؛ ولا يحذف إلا الملفات التي كتبها.",
+      "hi": "Android और Wear OS। इंटरनेट एक्सेस नहीं; केवल अपनी लिखी फ़ाइलें हटाता है।",
+      "bn": "Android ও Wear OS। ইন্টারনেট অ্যাক্সেস নেই; শুধু নিজের লেখা ফাইলগুলোই মোছে।",
+      "ur": "Android اور Wear OS۔ انٹرنیٹ تک رسائی نہیں؛ صرف وہی فائلیں حذف کرتی ہے جو اس نے خود لکھی ہوں۔",
+      "zh": "Android 和 Wear OS。无网络访问；只删除它自己写入的文件。"
+    },
+    "factsSource": "P:/ANDROID/filler_mob/site/index.html: meta description 'For Android and Wear OS. No internet access.' / 'Filler deletes only the files it wrote'"
+  },
+  "knc": {
+    "image": "previews/knc.png",
+    "imageSource": "P:/MIX/KnC/site/assets/demo-poster.png",
+    "w": 800,
+    "h": 590,
+    "alt": {
+      "en": "KnC: Kryvavitsa and the Monster - a game board in play",
+      "ru": "KnC: Кривавица и Монстр - игровое поле во время партии",
+      "uk": "KnC: Кривавиця і Монстр - ігрове поле під час партії",
+      "de": "KnC: Kryvavitsa and the Monster - ein Spielbrett während einer Partie",
+      "it": "KnC: Kryvavitsa e il Mostro - un campo di gioco durante una partita",
+      "es": "KnC: Kryvavitsa y el Monstruo - un tablero de juego en partida",
+      "fr": "KnC : Kryvavitsa et le Monstre - un plateau de jeu en cours de partie",
+      "pt": "KnC: Kryvavitsa and the Monster - um tabuleiro de jogo em andamento",
+      "ar": "KnC: Kryvavitsa and the Monster - لوحة اللعبة أثناء اللعب",
+      "hi": "KnC: Kryvavitsa and the Monster - खेल में एक गेम बोर्ड",
+      "bn": "KnC: Kryvavitsa and the Monster - খেলা চলছে এমন একটি গেম বোর্ড",
+      "ur": "KnC: Kryvavitsa and the Monster - کھیل جاری ہے، گیم بورڈ نظر آ رہا ہے",
+      "zh": "KnC: Kryvavitsa and the Monster - 进行中的游戏棋盘"
+    },
+    "scenarios": {
+      "en": [
+        "Outmaneuver Kryvavitsa in a turn-based puzzle",
+        "Replay a survival game preserved from 1999 DOS",
+        "Play in a web browser or on Windows"
+      ],
+      "ru": [
+        "Перехитрить Кривавицу в пошаговой головоломке",
+        "Сыграть в игру на выживание с DOS 1999 года",
+        "Играть в браузере или на Windows"
+      ],
+      "uk": [
+        "Перехитрити Кривавицю в покроковій головоломці",
+        "Зіграти в гру на виживання з DOS 1999 року",
+        "Грати в браузері або на Windows"
+      ],
+      "de": [
+        "Kryvavitsa in einem rundenbasierten Puzzle überlisten",
+        "Ein Survival-Spiel von 1999 aus DOS-Zeiten neu spielen",
+        "Im Webbrowser oder unter Windows spielen"
+      ],
+      "it": [
+        "Supera in astuzia Kryvavitsa in un rompicapo a turni",
+        "Rigioca un gioco di sopravvivenza conservato dal DOS del 1999",
+        "Gioca in un browser web o su Windows"
+      ],
+      "es": [
+        "Burla a Kryvavitsa en un puzle por turnos",
+        "Vuelve a jugar un juego de supervivencia conservado del DOS de 1999",
+        "Juega en un navegador web o en Windows"
+      ],
+      "fr": [
+        "Déjouer Kryvavitsa dans un puzzle au tour par tour",
+        "Rejouer un jeu de survie conservé depuis le DOS de 1999",
+        "Jouer dans un navigateur web ou sur Windows"
+      ],
+      "pt": [
+        "Leve a melhor sobre Kryvavitsa em um quebra-cabeça por turnos",
+        "Reviva um jogo de sobrevivência preservado do DOS de 1999",
+        "Jogue em um navegador ou no Windows"
+      ],
+      "ar": [
+        "تفوّق على Kryvavitsa في لغز بنظام الأدوار",
+        "أعد لعب لعبة بقاء محفوظة عن DOS 1999",
+        "العب في متصفح الويب أو على Windows"
+      ],
+      "hi": [
+        "टर्न-आधारित पहेली में Kryvavitsa को मात दें",
+        "1999 के DOS से सहेजा गया सर्वाइवल गेम फिर से खेलें",
+        "वेब ब्राउज़र में या Windows पर खेलें"
+      ],
+      "bn": [
+        "পালাক্রমিক ধাঁধায় Kryvavitsa-কে টেক্কা দিন",
+        "1999 সালের DOS থেকে সংরক্ষিত একটি টিকে থাকার গেম আবার খেলুন",
+        "ওয়েব ব্রাউজারে বা Windows-এ খেলুন"
+      ],
+      "ur": [
+        "باری کی بنیاد پر پہیلی میں Kryvavitsa کو مات دیں",
+        "1999 کے DOS سے محفوظ کیا گیا بقا کا گیم دوبارہ کھیلیں",
+        "ویب براؤزر میں یا Windows پر کھیلیں"
+      ],
+      "zh": [
+        "在回合制谜题中智胜 Kryvavitsa",
+        "重玩一款源自 1999 年 DOS 的生存游戏",
+        "在网页浏览器或 Windows 上游玩"
+      ]
+    },
+    "facts": {
+      "en": "Windows and web browsers. Free, no ads, no account, zero analytics.",
+      "ru": "Windows и браузеры. Бесплатно, без рекламы, без аккаунта, без аналитики.",
+      "uk": "Windows і браузери. Безкоштовно, без реклами, без облікового запису, без аналітики.",
+      "de": "Windows und Webbrowser. Kostenlos, keine Werbung, kein Konto, keine Analyse.",
+      "it": "Windows e browser web. Gratuito, senza pubblicità, senza account, zero analisi.",
+      "es": "Windows y navegadores web. Gratis, sin anuncios, sin cuenta, cero analíticas.",
+      "fr": "Windows et navigateurs web. Gratuit, sans publicité, sans compte, zéro analyse.",
+      "pt": "Windows e navegadores. Gratuito, sem anúncios, sem conta, zero análise de uso.",
+      "ar": "Windows ومتصفحات الويب. مجاني، بلا إعلانات ولا حساب ولا أي تحليلات.",
+      "hi": "Windows और वेब ब्राउज़र। मुफ़्त, कोई विज्ञापन नहीं, कोई अकाउंट नहीं, शून्य एनालिटिक्स।",
+      "bn": "Windows ও ওয়েব ব্রাউজার। বিনামূল্যে, কোনো বিজ্ঞাপন নেই, অ্যাকাউন্ট নেই, শূন্য অ্যানালিটিক্স।",
+      "ur": "Windows اور ویب براؤزرز۔ مفت، کوئی اشتہار نہیں، کوئی اکاؤنٹ نہیں، صفر اینالیٹکس۔",
+      "zh": "Windows 和网页浏览器。免费，无广告，无账户，零分析。"
+    },
+    "factsSource": "P:/MIX/KnC/site/index.html: 'Available on Windows, web browsers.' / 'Free, no ads, no account.' / 'zero analytics, zero ads'"
+  },
+  "sza-windows-suite": {
+    "image": "previews/sza-windows-suite.jpg",
+    "imageSource": "P:/WINDOWS/sza-windows-suite/site/assets/suite-demo-poster.jpg",
+    "w": 1280,
+    "h": 904,
+    "alt": {
+      "en": "SZA Windows Suite hub window listing SZA tools",
+      "ru": "Окно SZA Windows Suite со списком инструментов SZA",
+      "uk": "Вікно SZA Windows Suite зі списком інструментів SZA",
+      "de": "Hub-Fenster der SZA Windows Suite mit einer Liste der SZA-Tools",
+      "it": "Finestra hub di SZA Windows Suite con l'elenco degli strumenti SZA",
+      "es": "Ventana del centro de SZA Windows Suite con la lista de herramientas SZA",
+      "fr": "Fenêtre du hub SZA Windows Suite listant les outils SZA",
+      "pt": "Janela do hub SZA Windows Suite listando as ferramentas SZA",
+      "ar": "نافذة مركز SZA Windows Suite تعرض أدوات SZA",
+      "hi": "SZA Windows Suite हब विंडो, SZA के टूल की सूची के साथ",
+      "bn": "SZA টুলের তালিকাসহ SZA Windows Suite হাব উইন্ডো",
+      "ur": "SZA Windows Suite حب ونڈو، جس میں SZA کے ٹولز کی فہرست ہے",
+      "zh": "SZA Windows Suite 中心窗口，列出各款 SZA 工具"
+    },
+    "scenarios": {
+      "en": [
+        "Pick and install SZA tools from one hub",
+        "Install from a window, by typed commands, or with winget, the Windows installer tool",
+        "Set up PCs without internet from a saved copy, checked for tampering (SHA-256)"
+      ],
+      "ru": [
+        "Выбрать и установить инструменты SZA из одного окна",
+        "Установить через окно, командами или через winget - установщик программ Windows",
+        "Настроить ПК без интернета из сохранённой копии с проверкой на подмену (SHA-256)"
+      ],
+      "uk": [
+        "Вибрати й встановити інструменти SZA з одного вікна",
+        "Встановити через вікно, командами або через winget - інсталятор програм Windows",
+        "Налаштувати ПК без інтернету зі збереженої копії з перевіркою на підміну (SHA-256)"
+      ],
+      "de": [
+        "SZA-Tools aus einem Hub auswählen und installieren",
+        "Per Fenster, mit Textbefehlen oder über winget, das Installationswerkzeug von Windows, installieren",
+        "PCs ohne Internet aus einer gespeicherten Kopie einrichten, auf Manipulation geprüft (SHA-256)"
+      ],
+      "it": [
+        "Scegli e installa gli strumenti SZA da un unico hub",
+        "Installa da una finestra, con comandi digitati o con winget, lo strumento di installazione di Windows",
+        "Configura PC senza internet da una copia salvata, controllata contro le manomissioni (SHA-256)"
+      ],
+      "es": [
+        "Elige e instala herramientas SZA desde un solo centro",
+        "Instala desde una ventana, con órdenes escritas o con winget, el instalador de Windows",
+        "Configura equipos sin internet desde una copia guardada, verificada contra manipulaciones (SHA-256)"
+      ],
+      "fr": [
+        "Choisir et installer les outils SZA depuis un seul hub",
+        "Installer depuis une fenêtre, par commandes saisies ou avec winget, l'outil d'installation de Windows",
+        "Équiper des PC sans internet depuis une copie enregistrée, contrôlée contre l'altération (SHA-256)"
+      ],
+      "pt": [
+        "Escolha e instale as ferramentas SZA a partir de um só hub",
+        "Instale por uma janela, por comandos digitados ou pelo winget, o instalador do Windows",
+        "Configure PCs sem internet a partir de uma cópia salva, verificada contra adulteração (SHA-256)"
+      ],
+      "ar": [
+        "اختر أدوات SZA وثبّتها من مركز واحد",
+        "ثبّت من نافذة أو بأوامر مكتوبة أو عبر winget، أداة التثبيت في Windows",
+        "جهّز حواسيب بلا إنترنت من نسخة محفوظة يجري التحقق من عدم العبث بها (SHA-256)"
+      ],
+      "hi": [
+        "एक हब से SZA के टूल चुनें और इंस्टॉल करें",
+        "विंडो से, लिखे हुए कमांड से या Windows के इंस्टॉलर टूल winget से इंस्टॉल करें",
+        "सहेजी गई कॉपी से बिना इंटरनेट वाले PC तैयार करें, छेड़छाड़ की जाँच के साथ (SHA-256)"
+      ],
+      "bn": [
+        "একটি হাব থেকে SZA টুল বেছে ইনস্টল করুন",
+        "উইন্ডো থেকে, লিখিত কমান্ডে বা Windows-এর ইনস্টলার টুল winget দিয়ে ইনস্টল করুন",
+        "সংরক্ষিত কপি থেকে ইন্টারনেট ছাড়া PC সাজান, কারচুপি যাচাই করে (SHA-256)"
+      ],
+      "ur": [
+        "ایک ہی حب سے SZA کے ٹولز چنیں اور انسٹال کریں",
+        "ونڈو سے، لکھی ہوئی کمانڈز سے یا Windows کے انسٹالر ٹول winget سے انسٹال کریں",
+        "محفوظ کاپی سے بغیر انٹرنیٹ والے PC تیار کریں، چھیڑ چھاڑ کی جانچ کے ساتھ (SHA-256)"
+      ],
+      "zh": [
+        "在一个中心里挑选并安装 SZA 工具",
+        "可通过窗口、输入命令或 Windows 安装工具 winget 来安装",
+        "用保存的副本为无网络的电脑安装，并校验是否被篡改（SHA-256）"
+      ]
+    },
+    "facts": {
+      "en": "Windows 10 / 11 (x64). Free, MIT, zero telemetry, no forced bundles.",
+      "ru": "Windows 10 / 11 (x64). Бесплатно, MIT, без телеметрии и навязанных пакетов.",
+      "uk": "Windows 10 / 11 (x64). Безкоштовно, MIT, без телеметрії та нав'язаних пакетів.",
+      "de": "Windows 10 / 11 (x64). Kostenlos, MIT, keine Telemetrie, keine aufgezwungenen Bundles.",
+      "it": "Windows 10 / 11 (x64). Gratuito, MIT, zero telemetria, nessun bundle forzato.",
+      "es": "Windows 10 / 11 (x64). Gratis, MIT, cero telemetría, sin paquetes impuestos.",
+      "fr": "Windows 10 / 11 (x64). Gratuit, MIT, zéro télémétrie, aucun bundle imposé.",
+      "pt": "Windows 10 / 11 (x64). Gratuito, MIT, zero telemetria, sem pacotes impostos.",
+      "ar": "Windows 10 / 11 (x64). مجاني، MIT، بلا جمع لبيانات الاستخدام، وبلا حزم مفروضة.",
+      "hi": "Windows 10 / 11 (x64)। मुफ़्त, MIT, शून्य टेलीमेट्री, कोई ज़बरदस्ती के बंडल नहीं।",
+      "bn": "Windows 10 / 11 (x64)। বিনামূল্যে, MIT, শূন্য টেলিমেট্রি, জোর করে চাপানো বান্ডল নেই।",
+      "ur": "Windows 10 / 11 (x64)۔ مفت، MIT، صفر ٹیلی میٹری، کوئی زبردستی کے بنڈل نہیں۔",
+      "zh": "Windows 10 / 11（x64）。免费，MIT，零遥测，不强制捆绑。"
+    },
+    "factsSource": "P:/WINDOWS/sza-windows-suite/site/index.html: 'A free, MIT-licensed desktop hub .. with zero telemetry and zero forced bundles.' / 'Get started - Windows 10 / 11 (x64)'"
+  },
+  "ip-manager": {
+    "image": "previews/ip-manager.png",
+    "imageSource": "P:/WINDOWS/internal_IP_manager/src/bin/Release/net8.0-windows/internal_IP_manager.exe, .NET 8 desktop runtime installed on STAGING (window capture on STAGING)",
+    "w": 935,
+    "h": 551,
+    "alt": {
+      "en": "IP Manager: the main window with the device table and its toolbar",
+      "ru": "IP Manager: главное окно с таблицей устройств и панелью инструментов",
+      "uk": "IP Manager: головне вікно з таблицею пристроїв та панеллю інструментів",
+      "de": "IP Manager: das Hauptfenster mit der Gerätetabelle und seiner Symbolleiste",
+      "it": "IP Manager: la finestra principale con la tabella dei dispositivi e la barra degli strumenti",
+      "es": "IP Manager: la ventana principal con la tabla de dispositivos y su barra de herramientas",
+      "fr": "IP Manager : la fenêtre principale avec le tableau des appareils et sa barre d'outils",
+      "pt": "IP Manager: a janela principal com a tabela de dispositivos e sua barra de ferramentas",
+      "ar": "IP Manager: النافذة الرئيسية مع جدول الأجهزة وشريط أدواتها",
+      "hi": "IP Manager: डिवाइस तालिका और उसके टूलबार वाली मुख्य विंडो",
+      "bn": "IP Manager: ডিভাইস টেবিল ও টুলবারসহ প্রধান উইন্ডো",
+      "ur": "IP Manager: آلات کی جدول اور اس کے ٹول بار والی مرکزی ونڈو",
+      "zh": "IP Manager：带设备表格及其工具栏的主窗口"
+    },
+    "scenarios": {
+      "en": [
+        "Keep a list of your network devices in a CSV file that opens as a table",
+        "Check which devices are online and scan IP ranges",
+        "Sync a TP-Link router's fixed device addresses (DHCP reservations)"
+      ],
+      "ru": [
+        "Вести список устройств сети в CSV-файле, который открывается как таблица",
+        "Проверить, какие устройства в сети, и сканировать диапазоны IP",
+        "Синхронизировать постоянные адреса устройств на роутере TP-Link (резервирования DHCP)"
+      ],
+      "uk": [
+        "Вести список пристроїв мережі у CSV-файлі, що відкривається як таблиця",
+        "Перевірити, які пристрої в мережі, і сканувати діапазони IP",
+        "Синхронізувати постійні адреси пристроїв на роутері TP-Link (резервування DHCP)"
+      ],
+      "de": [
+        "Eine Liste Ihrer Netzwerkgeräte als CSV-Datei führen, die sich als Tabelle öffnet",
+        "Prüfen, welche Geräte online sind, und IP-Bereiche scannen",
+        "Feste Geräteadressen eines TP-Link-Routers synchronisieren (DHCP-Reservierungen)"
+      ],
+      "it": [
+        "Tieni l'elenco dei dispositivi di rete in un file CSV che si apre come tabella",
+        "Controlla quali dispositivi sono online e scansiona intervalli IP",
+        "Sincronizza gli indirizzi fissi dei dispositivi su un router TP-Link (prenotazioni DHCP)"
+      ],
+      "es": [
+        "Mantén la lista de dispositivos de tu red en un archivo CSV que se abre como tabla",
+        "Comprueba qué dispositivos están en línea y escanea rangos de IP",
+        "Sincroniza las direcciones fijas de los dispositivos en un router TP-Link (reservas DHCP)"
+      ],
+      "fr": [
+        "Tenir la liste des appareils du réseau dans un fichier CSV qui s'ouvre en tableau",
+        "Vérifier quels appareils sont en ligne et analyser des plages d'adresses IP",
+        "Synchroniser les adresses fixes des appareils sur un routeur TP-Link (réservations DHCP)"
+      ],
+      "pt": [
+        "Mantenha a lista de dispositivos da rede em um arquivo CSV que abre como tabela",
+        "Veja quais dispositivos estão online e varra faixas de IP",
+        "Sincronize os endereços fixos dos dispositivos num roteador TP-Link (reservas DHCP)"
+      ],
+      "ar": [
+        "احتفظ بقائمة أجهزة شبكتك في ملف CSV يُفتح على شكل جدول",
+        "تحقق من الأجهزة المتصلة وافحص نطاقات IP",
+        "زامن العناوين الثابتة للأجهزة في موجّه TP-Link (حجوزات DHCP)"
+      ],
+      "hi": [
+        "नेटवर्क के डिवाइसों की सूची CSV फ़ाइल में रखें, जो तालिका की तरह खुलती है",
+        "जाँचें कि कौन-से डिवाइस ऑनलाइन हैं और IP रेंज स्कैन करें",
+        "TP-Link राउटर पर डिवाइसों के स्थायी पते सिंक करें (DHCP रिज़र्वेशन)"
+      ],
+      "bn": [
+        "নেটওয়ার্কের ডিভাইসের তালিকা একটি CSV ফাইলে রাখুন, যা টেবিলের মতো খোলে",
+        "কোন ডিভাইস অনলাইনে আছে দেখুন এবং IP রেঞ্জ স্ক্যান করুন",
+        "TP-Link রাউটারে ডিভাইসের স্থায়ী ঠিকানা সিঙ্ক করুন (DHCP রিজার্ভেশন)"
+      ],
+      "ur": [
+        "نیٹ ورک کے آلات کی فہرست CSV فائل میں رکھیں جو ٹیبل کی طرح کھلتی ہے",
+        "دیکھیں کون سے آلات آن لائن ہیں اور IP رینجز اسکین کریں",
+        "TP-Link راؤٹر پر آلات کے مستقل پتے ہم آہنگ کریں (DHCP ریزرویشنز)"
+      ],
+      "zh": [
+        "把网络设备列表保存为可当表格打开的 CSV 文件",
+        "检查哪些设备在线并扫描 IP 地址段",
+        "同步 TP-Link 路由器上设备的固定地址（DHCP 保留地址）"
+      ]
+    },
+    "facts": {
+      "en": "Portable Windows x64. MIT, zero telemetry, no administrator rights needed.",
+      "ru": "Портативная версия для Windows x64. MIT, без телеметрии, без прав администратора.",
+      "uk": "Портативна версія для Windows x64. MIT, без телеметрії, без прав адміністратора.",
+      "de": "Portables Windows x64. MIT, keine Telemetrie, keine Administratorrechte nötig.",
+      "it": "Versione portatile per Windows x64. MIT, zero telemetria, nessun privilegio di amministratore richiesto.",
+      "es": "Versión portátil para Windows x64. MIT, cero telemetría, sin necesidad de derechos de administrador.",
+      "fr": "Windows x64 portable. MIT, zéro télémétrie, aucun droit d'administrateur requis.",
+      "pt": "Versão portátil para Windows x64. MIT, zero telemetria, sem necessidade de direitos de administrador.",
+      "ar": "نسخة محمولة لنظام Windows x64. MIT، بلا جمع لبيانات الاستخدام، ولا حاجة إلى صلاحيات المسؤول.",
+      "hi": "पोर्टेबल Windows x64। MIT, शून्य टेलीमेट्री, एडमिनिस्ट्रेटर अधिकारों की ज़रूरत नहीं।",
+      "bn": "পোর্টেবল Windows x64। MIT, শূন্য টেলিমেট্রি, অ্যাডমিনিস্ট্রেটর অধিকার লাগে না।",
+      "ur": "پورٹیبل Windows x64۔ MIT، صفر ٹیلی میٹری، ایڈمنسٹریٹر حقوق کی ضرورت نہیں۔",
+      "zh": "便携版 Windows x64。MIT，零遥测，无需管理员权限。"
+    },
+    "factsSource": "P:/WINDOWS/internal_IP_manager/site/index.html: 'Self-contained Windows x64 portable executable, MIT licensed, zero telemetry and no administrator elevation required.'"
+  },
+  "eltr": {
+    "image": "previews/eltr.png",
+    "imageSource": "P:/1С/ELTR/eltr.od.ua.zip (eltr.od.ua/ff/savepic.ru/4849283.png)",
+    "w": 1024,
+    "h": 597,
+    "alt": {
+      "en": "ELTR item card in the 1C window",
+      "ru": "Карточка номенклатуры ELTR в окне 1С",
+      "uk": "Картка номенклатури ELTR у вікні 1С",
+      "de": "ELTR-Artikelkarte im 1C-Fenster",
+      "it": "Scheda articolo ELTR nella finestra di 1C",
+      "es": "Ficha de artículo de ELTR en la ventana de 1C",
+      "fr": "Fiche article ELTR dans la fenêtre 1C",
+      "pt": "Ficha de item do ELTR na janela do 1C",
+      "ar": "بطاقة صنف ELTR في نافذة 1C",
+      "hi": "1C विंडो में ELTR की वस्तु कार्ड",
+      "bn": "1C উইন্ডোতে ELTR-এর পণ্য কার্ড",
+      "ur": "1C ونڈو میں ELTR کا آئٹم کارڈ",
+      "zh": "1C 窗口中的 ELTR 商品卡片"
+    },
+    "scenarios": {
+      "en": [
+        "Record sales, services and stock in 1C:Enterprise 8",
+        "Start a new base and sell within minutes",
+        "Track assembly and repair work with acts"
+      ],
+      "ru": [
+        "Вести учёт продаж, услуг и склада в 1С:Предприятие 8",
+        "Создать новую базу и начать продажи за минуты",
+        "Учитывать комплектацию и ремонтные работы с актами"
+      ],
+      "uk": [
+        "Вести облік продажів, послуг і складу в 1С:Підприємство 8",
+        "Створити нову базу й почати продажі за хвилини",
+        "Обліковувати комплектацію та ремонтні роботи з актами"
+      ],
+      "de": [
+        "Verkäufe, Leistungen und Lagerbestand in 1C:Enterprise 8 erfassen",
+        "Eine neue Datenbank anlegen und innerhalb von Minuten verkaufen",
+        "Montage- und Reparaturarbeiten mit Leistungsnachweisen verfolgen"
+      ],
+      "it": [
+        "Registra vendite, servizi e magazzino in 1C:Enterprise 8",
+        "Avvia una nuova base e vendi in pochi minuti",
+        "Tieni traccia dei lavori di assemblaggio e riparazione con i verbali"
+      ],
+      "es": [
+        "Registra ventas, servicios y existencias en 1C:Enterprise 8",
+        "Crea una base nueva y vende en unos minutos",
+        "Controla los trabajos de montaje y reparación con actas"
+      ],
+      "fr": [
+        "Enregistrer ventes, services et stocks dans 1C:Enterprise 8",
+        "Créer une nouvelle base et vendre en quelques minutes",
+        "Suivre les travaux d'assemblage et de réparation avec des bons de travaux"
+      ],
+      "pt": [
+        "Registre vendas, serviços e estoque no 1C:Enterprise 8",
+        "Crie uma nova base e comece a vender em poucos minutos",
+        "Acompanhe os trabalhos de montagem e reparo com atestados de serviço"
+      ],
+      "ar": [
+        "سجّل المبيعات والخدمات والمخزون في 1C:Enterprise 8",
+        "ابدأ قاعدة جديدة وبِع خلال دقائق",
+        "تتبّع أعمال التجميع والإصلاح مع شهادات إنجاز العمل"
+      ],
+      "hi": [
+        "1C:Enterprise 8 में बिक्री, सेवाएँ और स्टॉक दर्ज करें",
+        "नया बेस शुरू करें और कुछ ही मिनटों में बिक्री करें",
+        "असेंबली और मरम्मत के काम को एक्ट के साथ ट्रैक करें"
+      ],
+      "bn": [
+        "1C:Enterprise 8-এ বিক্রি, সেবা ও মজুতের হিসাব রাখুন",
+        "নতুন বেস চালু করে কয়েক মিনিটে বিক্রি শুরু করুন",
+        "অ্যাক্ট দিয়ে সংযোজন ও মেরামতের কাজ ট্র্যাক করুন"
+      ],
+      "ur": [
+        "1C:Enterprise 8 میں فروخت، خدمات اور اسٹاک درج کریں",
+        "نیا بیس شروع کریں اور منٹوں میں فروخت شروع کریں",
+        "اسمبلی اور مرمت کے کام کو ورک ایکٹس کے ساتھ ٹریک کریں"
+      ],
+      "zh": [
+        "在 1C:Enterprise 8 中记录销售、服务和库存",
+        "几分钟内建立新库并开始销售",
+        "用单据跟踪装配和维修工作"
+      ]
+    },
+    "facts": {
+      "en": "1C:Enterprise 8.3. Free basic version, open code for modification.",
+      "ru": "1С:Предприятие 8.3. Бесплатная базовая версия, открытый код для модификации.",
+      "uk": "1С:Підприємство 8.3. Безкоштовна базова версія, відкритий код для модифікації.",
+      "de": "1C:Enterprise 8.3. Kostenlose Basisversion, offener Code für Anpassungen.",
+      "it": "1C:Enterprise 8.3. Versione base gratuita, codice aperto per le modifiche.",
+      "es": "1C:Enterprise 8.3. Versión básica gratuita, código abierto para modificarlo.",
+      "fr": "1C:Enterprise 8.3. Version de base gratuite, code ouvert pour modification.",
+      "pt": "1C:Enterprise 8.3. Versão básica gratuita, código aberto para modificação.",
+      "ar": "1C:Enterprise 8.3. إصدار أساسي مجاني، وشيفرة مفتوحة للتعديل.",
+      "hi": "1C:Enterprise 8.3। मुफ़्त बेसिक संस्करण, बदलाव के लिए खुला कोड।",
+      "bn": "1C:Enterprise 8.3। বিনামূল্যের বেসিক সংস্করণ, পরিবর্তনের জন্য খোলা কোড।",
+      "ur": "1C:Enterprise 8.3۔ مفت بنیادی ورژن، ترمیم کے لیے کھلا کوڈ۔",
+      "zh": "1C:Enterprise 8.3。基础版免费，代码开放，可自行修改。"
+    },
+    "factsSource": "P:/1С/ELTR/site-eltr.od.ua/index.html: 'Бесплатная базовая версия' / 'Открытый код для модификации' / 'на любой платформе 1С 8.3'"
+  }
+}

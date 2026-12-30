@@ -1,6 +1,6 @@
 # Publishes sza.od.ua from an allowlist of the site files (S0007, F3 and F35).
 # Everything outside the list below - kit/prompts/, the notes, docs/, PLAN/, google-sites-publish/,
-# github-root-redirect/, tools/, .claude/, .sza-profile.json - stays tracked in git and is not served.
+# github-root-redirect/, scripts/, .claude/, .sza-profile.json - stays tracked in git and is not served.
 # Takes effect once the repository's Pages source is "GitHub Actions" (build_type workflow); while the
 # legacy branch build is still selected, the deploy step of this job fails and the legacy build serves the root.
 name: Publish site
@@ -32,12 +32,15 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p _site/kit
-          cp index.html embed.html robots.txt sitemap.xml llms.txt llms-full.txt site.webmanifest CNAME _site/
+          mkdir -p _site/kit/uikit
+          cp index.html embed.html robots.txt sitemap.xml llms.txt llms-full.txt feed.xml site.webmanifest CNAME _site/
           cp favicon.ico favicon-16x16.png favicon-32x32.png favicon-96x96.png apple-touch-icon.png \
              android-chrome-192x192.png android-chrome-512x512.png _site/
-          cp -r uk ru assets _site/
+          cp -r uk ru de it es fr pt ar hi bn ur zh assets _site/
           cp kit/sza-kit.css _site/kit/
+          cp kit/uikit/tokens.css kit/uikit/glyphs.css kit/uikit/sza-uikit.css \
+             kit/uikit/sza-uikit.js kit/uikit/sza-uikit.mjs kit/uikit/VERSION.json kit/uikit/LICENSE.txt \
+             _site/kit/uikit/
           find _site -type f | sort
 
       - uses: actions/configure-pages@v5

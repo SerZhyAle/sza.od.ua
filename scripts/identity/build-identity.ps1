@@ -3,8 +3,8 @@
   Writes every picture of the hub's own mark from its one master, and the identity manifest (PRODUCT-IDENTITY section 5).
 
 .DESCRIPTION
-  The master is assets/identity/master/mark.png, the 800 px white-on-transparent SZ mark (declared as master.raster,
-  rule 1; the vector redraw is a follow-up). Every rendition below is cut from it and is never edited by hand:
+  The master is assets/identity/master/mark.svg, the 800 x 800 vector SZ mark (declared as master.svg,
+  rule 1). Every rendition below is cut from it and is never edited by hand:
 
     favicon.ico                         web.favicon-ico        16, 32, 48 px frames, rounded plate
     favicon-16x16.png, -32x32.png       web.favicon-png        rounded plate
@@ -28,9 +28,9 @@
   Exit codes: 0 written, or -Check found the tree identical; 1 -Check found a difference, or a missing master.
 
 .EXAMPLE
-  pwsh -NoProfile -File tools/identity/build-identity.ps1
+  pwsh -NoProfile -File scripts/identity/build-identity.ps1
 .EXAMPLE
-  pwsh -NoProfile -File tools/identity/build-identity.ps1 -Check
+  pwsh -NoProfile -File scripts/identity/build-identity.ps1 -Check
 #>
 [CmdletBinding()]
 param([switch]$Check)
@@ -40,10 +40,11 @@ Set-StrictMode -Version Latest
 Add-Type -AssemblyName System.Drawing
 
 $repo = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
-$masterRel = 'assets/identity/master/mark.png'
+. (Join-Path (Split-Path -Parent $PSScriptRoot) 'filedo-cli.ps1')
+$masterRel = 'assets/identity/master/mark.svg'
 $manifestRel = 'assets/identity/identity-manifest.json'
 $masterPath = Join-Path $repo $masterRel
-if (-not (Test-Path -LiteralPath $masterPath)) {
+if (-not (Test-FileDoPath -Path $masterPath -PathType Leaf)) {
     Write-Error "build-identity: master not found: $masterRel" -ErrorAction Continue
     exit 1
 }
@@ -54,23 +55,98 @@ $radiusFrac = 0.22
 $markFrac = 0.80
 $productName = 'Serhii Zhyhunenko (SZA)'
 
-$master = [System.Drawing.Bitmap]::FromFile($masterPath)
-
-# A colour matrix that keeps the alpha channel and sets every pixel's colour: the mark is white on transparent and is
-# drawn in one chosen colour, so no edge pixel carries another colour into the resampling.
-function New-MarkAttributes([System.Drawing.Color]$color) {
-    $cm = New-Object System.Drawing.Imaging.ColorMatrix
-    for ($i = 0; $i -lt 5; $i++) { for ($j = 0; $j -lt 5; $j++) { $cm[$i, $j] = [single]0 } }
-    $cm[3, 3] = [single]1
-    $cm[4, 4] = [single]1
-    $cm[4, 0] = [single]($color.R / 255)
-    $cm[4, 1] = [single]($color.G / 255)
-    $cm[4, 2] = [single]($color.B / 255)
-    $ia = New-Object System.Drawing.Imaging.ImageAttributes
-    $ia.SetColorMatrix($cm)
-    $ia.SetWrapMode([System.Drawing.Drawing2D.WrapMode]::TileFlipXY)
-    return $ia
+function ConvertFrom-SvgMaster([string]$svgPath) {
+    [xml]$doc = Read-FileDoText -Path $svgPath -KeepEol
+    $rootEl = $doc.DocumentElement
+    $vx = [single]0; $vy = [single]0; $vw = [single]800; $vh = [single]800
+    $vb = $rootEl.GetAttribute('viewBox')
+    if ($vb) {
+        $nums = [regex]::Matches($vb, '[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?') |
+            ForEach-Object { [single]::Parse($_.Value, [System.Globalization.CultureInfo]::InvariantCulture) }
+        if ($nums.Count -eq 4) { $vx = $nums[0]; $vy = $nums[1]; $vw = $nums[2]; $vh = $nums[3] }
+    }
+    $gp = New-Object System.Drawing.Drawing2D.GraphicsPath ([System.Drawing.Drawing2D.FillMode]::Winding)
+    $ci = [System.Globalization.CultureInfo]::InvariantCulture
+    foreach ($pNode in $doc.SelectNodes('//*[local-name()="path"]')) {
+        $d = $pNode.GetAttribute('d')
+        if (-not $d) { continue }
+        $ms = [regex]::Matches($d, '[MmLlHhVvCcSsQqZz]|[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?')
+        $state = @{ Idx = 0 }
+        $cx = [single]0; $cy = [single]0; $sx = [single]0; $sy = [single]0
+        $lcx = [single]0; $lcy = [single]0; $lqx = [single]0; $lqy = [single]0
+        $cmd = ''; $prevCmd = ''
+        $nextNum = {
+            $val = [single]::Parse($ms[$state.Idx].Value, $ci)
+            $state.Idx++
+            return $val
+        }
+        while ($state.Idx -lt $ms.Count) {
+            $tok = $ms[$state.Idx].Value
+            if ($tok -match '^[A-Za-z]$') { $cmd = $tok; $state.Idx++ }
+            elseif ($cmd -ceq 'M') { $cmd = 'L' }
+            elseif ($cmd -ceq 'm') { $cmd = 'l' }
+            switch -CaseSensitive ($cmd) {
+                'M' { $gp.StartFigure(); $cx = & $nextNum; $cy = & $nextNum; $sx = $cx; $sy = $cy; $prevCmd = 'M' }
+                'm' { $gp.StartFigure(); $cx += & $nextNum; $cy += & $nextNum; $sx = $cx; $sy = $cy; $prevCmd = 'm' }
+                'L' { $nx = & $nextNum; $ny = & $nextNum; $gp.AddLine($cx, $cy, $nx, $ny); $cx = $nx; $cy = $ny; $prevCmd = 'L' }
+                'l' { $nx = $cx + (& $nextNum); $ny = $cy + (& $nextNum); $gp.AddLine($cx, $cy, $nx, $ny); $cx = $nx; $cy = $ny; $prevCmd = 'l' }
+                'H' { $nx = & $nextNum; $gp.AddLine($cx, $cy, $nx, $cy); $cx = $nx; $prevCmd = 'H' }
+                'h' { $nx = $cx + (& $nextNum); $gp.AddLine($cx, $cy, $nx, $cy); $cx = $nx; $prevCmd = 'h' }
+                'V' { $ny = & $nextNum; $gp.AddLine($cx, $cy, $cx, $ny); $cy = $ny; $prevCmd = 'V' }
+                'v' { $ny = $cy + (& $nextNum); $gp.AddLine($cx, $cy, $cx, $ny); $cy = $ny; $prevCmd = 'v' }
+                'C' {
+                    $x1 = & $nextNum; $y1 = & $nextNum; $x2 = & $nextNum; $y2 = & $nextNum; $x3 = & $nextNum; $y3 = & $nextNum
+                    $gp.AddBezier($cx, $cy, $x1, $y1, $x2, $y2, $x3, $y3)
+                    $lcx = $x2; $lcy = $y2; $cx = $x3; $cy = $y3; $prevCmd = 'C'
+                }
+                'c' {
+                    $x1 = $cx + (& $nextNum); $y1 = $cy + (& $nextNum)
+                    $x2 = $cx + (& $nextNum); $y2 = $cy + (& $nextNum)
+                    $x3 = $cx + (& $nextNum); $y3 = $cy + (& $nextNum)
+                    $gp.AddBezier($cx, $cy, $x1, $y1, $x2, $y2, $x3, $y3)
+                    $lcx = $x2; $lcy = $y2; $cx = $x3; $cy = $y3; $prevCmd = 'c'
+                }
+                'S' {
+                    $x1 = if ($prevCmd -cin 'C','c','S','s') { 2 * $cx - $lcx } else { $cx }
+                    $y1 = if ($prevCmd -cin 'C','c','S','s') { 2 * $cy - $lcy } else { $cy }
+                    $x2 = & $nextNum; $y2 = & $nextNum; $x3 = & $nextNum; $y3 = & $nextNum
+                    $gp.AddBezier($cx, $cy, $x1, $y1, $x2, $y2, $x3, $y3)
+                    $lcx = $x2; $lcy = $y2; $cx = $x3; $cy = $y3; $prevCmd = 'S'
+                }
+                's' {
+                    $x1 = if ($prevCmd -cin 'C','c','S','s') { 2 * $cx - $lcx } else { $cx }
+                    $y1 = if ($prevCmd -cin 'C','c','S','s') { 2 * $cy - $lcy } else { $cy }
+                    $x2 = $cx + (& $nextNum); $y2 = $cy + (& $nextNum)
+                    $x3 = $cx + (& $nextNum); $y3 = $cy + (& $nextNum)
+                    $gp.AddBezier($cx, $cy, $x1, $y1, $x2, $y2, $x3, $y3)
+                    $lcx = $x2; $lcy = $y2; $cx = $x3; $cy = $y3; $prevCmd = 's'
+                }
+                'Q' {
+                    $qx = & $nextNum; $qy = & $nextNum; $x3 = & $nextNum; $y3 = & $nextNum
+                    $x1 = $cx + [single]((2.0 / 3.0) * ($qx - $cx)); $y1 = $cy + [single]((2.0 / 3.0) * ($qy - $cy))
+                    $x2 = $x3 + [single]((2.0 / 3.0) * ($qx - $x3)); $y2 = $y3 + [single]((2.0 / 3.0) * ($qy - $y3))
+                    $gp.AddBezier($cx, $cy, $x1, $y1, $x2, $y2, $x3, $y3)
+                    $lqx = $qx; $lqy = $qy; $cx = $x3; $cy = $y3; $prevCmd = 'Q'
+                }
+                'q' {
+                    $qx = $cx + (& $nextNum); $qy = $cy + (& $nextNum); $x3 = $cx + (& $nextNum); $y3 = $cy + (& $nextNum)
+                    $x1 = $cx + [single]((2.0 / 3.0) * ($qx - $cx)); $y1 = $cy + [single]((2.0 / 3.0) * ($qy - $cy))
+                    $x2 = $x3 + [single]((2.0 / 3.0) * ($qx - $x3)); $y2 = $y3 + [single]((2.0 / 3.0) * ($qy - $y3))
+                    $gp.AddBezier($cx, $cy, $x1, $y1, $x2, $y2, $x3, $y3)
+                    $lqx = $qx; $lqy = $qy; $cx = $x3; $cy = $y3; $prevCmd = 'q'
+                }
+                { $_ -cin 'Z', 'z' } {
+                    $gp.CloseFigure(); $cx = $sx; $cy = $sy; $prevCmd = $_
+                }
+                default { throw "Unsupported SVG path command '$cmd' in $svgPath" }
+            }
+        }
+    }
+    return @{ Path = $gp; VX = $vx; VY = $vy; VW = $vw; VH = $vh }
 }
+
+$masterSvg = ConvertFrom-SvgMaster $masterPath
+$masterPathObj = $masterSvg.Path
 
 function New-Canvas([int]$w, [int]$h) {
     $bmp = New-Object System.Drawing.Bitmap $w, $h, ([System.Drawing.Imaging.PixelFormat]::Format32bppArgb)
@@ -83,13 +159,16 @@ function New-Canvas([int]$w, [int]$h) {
     return @{ Bitmap = $bmp; Graphics = $g }
 }
 
-function Add-Mark($g, [single]$x, [single]$y, [single]$side, $attr) {
-    $pts = [System.Drawing.PointF[]]@(
-        (New-Object System.Drawing.PointF $x, $y),
-        (New-Object System.Drawing.PointF ($x + $side), $y),
-        (New-Object System.Drawing.PointF $x, ($y + $side)))
-    $src = New-Object System.Drawing.RectangleF 0, 0, $master.Width, $master.Height
-    $g.DrawImage($master, $pts, $src, [System.Drawing.GraphicsUnit]::Pixel, $attr)
+function Add-Mark($g, [single]$x, [single]$y, [single]$side, [System.Drawing.Color]$color) {
+    $cloned = $masterPathObj.Clone()
+    $m = New-Object System.Drawing.Drawing2D.Matrix
+    $m.Translate(-$masterSvg.VX, -$masterSvg.VY)
+    $m.Scale($side / $masterSvg.VW, $side / $masterSvg.VH, [System.Drawing.Drawing2D.MatrixOrder]::Append)
+    $m.Translate($x, $y, [System.Drawing.Drawing2D.MatrixOrder]::Append)
+    $cloned.Transform($m)
+    $brush = New-Object System.Drawing.SolidBrush $color
+    $g.FillPath($brush, $cloned)
+    $brush.Dispose(); $m.Dispose(); $cloned.Dispose()
 }
 
 function New-RoundedPath([single]$size, [single]$r) {
@@ -126,17 +205,15 @@ function New-Plated([int]$size, [double]$radius) {
     $brush.Dispose()
     $side = [single]($size * $markFrac)
     $off = [single](($size - $side) / 2)
-    $attr = New-MarkAttributes $white
-    Add-Mark $g $off $off $side $attr
-    $attr.Dispose(); $g.Dispose()
+    Add-Mark $g $off $off $side $white
+    $g.Dispose()
     return $c.Bitmap
 }
 
 function New-BareMark([int]$size, [System.Drawing.Color]$color) {
     $c = New-Canvas $size $size
-    $attr = New-MarkAttributes $color
-    Add-Mark $c.Graphics 0 0 $size $attr
-    $attr.Dispose(); $c.Graphics.Dispose()
+    Add-Mark $c.Graphics 0 0 $size $color
+    $c.Graphics.Dispose()
     return $c.Bitmap
 }
 
@@ -171,9 +248,7 @@ function New-ShareCardBytes {
     $g = $c.Graphics
     $g.Clear($bg)
     $g.TextRenderingHint = [System.Drawing.Text.TextRenderingHint]::AntiAlias
-    $attr = New-MarkAttributes $white
-    Add-Mark $g 150 165 300 $attr
-    $attr.Dispose()
+    Add-Mark $g 150 165 300 $white
     $font = New-Object System.Drawing.Font 'Segoe UI Semibold', 64, ([System.Drawing.FontStyle]::Regular), ([System.Drawing.GraphicsUnit]::Pixel)
     $brush = New-Object System.Drawing.SolidBrush $white
     $fmt = New-Object System.Drawing.StringFormat
@@ -211,7 +286,7 @@ Add-File 'web.favicon-ico' 'favicon.ico' 'ico' 48 48 (New-IcoBytes @(16, 32, 48)
 Add-File 'web.favicon-png' 'favicon-16x16.png' 'png' 16 16 (Get-PlatedPng 16 $radiusFrac)
 Add-File 'web.favicon-png' 'favicon-32x32.png' 'png' 32 32 (Get-PlatedPng 32 $radiusFrac)
 Add-File 'other.favicon-96' 'favicon-96x96.png' 'png' 96 96 (Get-PlatedPng 96 $radiusFrac) ([ordered]@{
-    source  = 'generated from assets/identity/master/mark.png by tools/identity/build-identity.ps1'
+    source  = 'generated from assets/identity/master/mark.svg by scripts/identity/build-identity.ps1'
     licence = "the owner's own mark"
 })
 Add-File 'web.apple-touch' 'apple-touch-icon.png' 'png' 180 180 (Get-PlatedPng 180 0)
@@ -228,7 +303,7 @@ function Get-Sha256Hex([byte[]]$bytes) {
     return $hex
 }
 
-$masterSha = (Get-FileHash -LiteralPath $masterPath -Algorithm SHA256).Hash.ToLowerInvariant()
+$masterSha = Get-FileDoSha256 -Path $masterPath
 $renditions = foreach ($f in $files) {
     $row = [ordered]@{ surface = $f.Surface; path = $f.Path; format = $f.Format; width = $f.W; height = $f.H; sha256 = (Get-Sha256Hex $f.Bytes) }
     foreach ($k in $f.Extra.Keys) { $row[$k] = $f.Extra[$k] }
@@ -238,22 +313,20 @@ $manifest = [ordered]@{
     schemaVersion = 1
     product       = $productName
     family        = $null
-    master        = [ordered]@{ raster = $masterRel; background = '#0A0F0A'; sha256 = $masterSha }
-    generator     = 'pwsh -NoProfile -File tools/identity/build-identity.ps1'
+    master        = [ordered]@{ svg = $masterRel; background = '#0A0F0A'; sha256 = $masterSha }
+    generator     = 'pwsh -NoProfile -File scripts/identity/build-identity.ps1'
     renditions    = @($renditions)
 }
-$manifestBytes = [System.Text.UTF8Encoding]::new($false).GetBytes(($manifest | ConvertTo-Json -Depth 6) + "`n")
-$master.Dispose()
+$manifestText = ($manifest | ConvertTo-Json -Depth 6) + "`n"
+$masterPathObj.Dispose()
 
 $outRoot = if ($Check) { Join-Path ([System.IO.Path]::GetTempPath()) ('identity-check-' + [guid]::NewGuid().ToString('N')) } else { $repo }
 foreach ($f in $files) {
     $dest = Join-Path $outRoot $f.Path
-    New-Item -ItemType Directory -Force -Path (Split-Path -Parent $dest) | Out-Null
-    [System.IO.File]::WriteAllBytes($dest, $f.Bytes)
+    Write-FileDoBytes -Path $dest -Bytes $f.Bytes
 }
 $destManifest = Join-Path $outRoot $manifestRel
-New-Item -ItemType Directory -Force -Path (Split-Path -Parent $destManifest) | Out-Null
-[System.IO.File]::WriteAllBytes($destManifest, $manifestBytes)
+Write-FileDoText -Path $destManifest -Content $manifestText
 
 if (-not $Check) {
     Write-Host "build-identity: wrote $($files.Count) renditions and $manifestRel"
@@ -261,13 +334,23 @@ if (-not $Check) {
 }
 
 $differs = [System.Collections.Generic.List[string]]::new()
-foreach ($rel in (@($files | ForEach-Object { $_.Path }) + $manifestRel)) {
-    $have = Join-Path $repo $rel
+$wantHashes = Get-FileDoDirSha256Map -Path $outRoot
+$assetsDir = Join-Path $repo 'assets'
+$allRels = @($files | ForEach-Object { $_.Path }) + $manifestRel
+$checkPaths = @($assetsDir) + @($allRels | ForEach-Object { Join-Path $repo $_ })
+$haveExists = Test-FileDoPathBatch -Paths $checkPaths
+$assetsFull = ConvertTo-FileDoFullPath $assetsDir
+$assetsHashes = if ($haveExists[$assetsFull].Exists -and $haveExists[$assetsFull].Kind -eq 'folder') { Get-FileDoDirSha256Map -Path $assetsDir } else { @{} }
+foreach ($rel in $allRels) {
+    $have = ConvertTo-FileDoFullPath (Join-Path $repo $rel)
     $want = Join-Path $outRoot $rel
-    if (-not (Test-Path -LiteralPath $have)) { $differs.Add("$rel (missing)"); continue }
-    if ((Get-FileHash -LiteralPath $have -Algorithm SHA256).Hash -ne (Get-FileHash -LiteralPath $want -Algorithm SHA256).Hash) { $differs.Add($rel) }
+    if (-not $haveExists[$have].Exists) { $differs.Add("$rel (missing)"); continue }
+    $relKey = $rel -replace '\\', '/'
+    $wantSha = if ($wantHashes.ContainsKey($relKey)) { $wantHashes[$relKey] } else { Get-FileDoSha256 -Path $want }
+    $haveSha = if ($relKey.StartsWith('assets/') -and $assetsHashes.ContainsKey($relKey.Substring(7))) { $assetsHashes[$relKey.Substring(7)] } else { Get-FileDoSha256 -Path $have }
+    if ($haveSha -ne $wantSha) { $differs.Add($rel) }
 }
-Remove-Item -LiteralPath $outRoot -Recurse -Force
+Remove-FileDoItem -Path $outRoot -Permanent
 if ($differs.Count -gt 0) {
     Write-Host "build-identity: -Check FAILED, differs from a fresh run: $($differs -join ', ')"
     exit 1

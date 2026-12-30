@@ -3,11 +3,11 @@
   "product": "Serhii Zhyhunenko (SZA)",
   "family": null,
   "master": {
-    "raster": "assets/identity/master/mark.png",
+    "svg": "assets/identity/master/mark.svg",
     "background": "#0A0F0A",
-    "sha256": "966cb313cd64b8a8b04993bc79aaece2350b3a64df010ac998e7c1cb06db6c2e"
+    "sha256": "893ce50005ee438b2c71e226df82d6d6a39fc4caac52c24e57e7cf550b0f7182"
   },
-  "generator": "pwsh -NoProfile -File tools/identity/build-identity.ps1",
+  "generator": "pwsh -NoProfile -File scripts/identity/build-identity.ps1",
   "renditions": [
     {
       "surface": "web.favicon-ico",
@@ -15,7 +15,7 @@
       "format": "ico",
       "width": 48,
       "height": 48,
-      "sha256": "eab30d3e059ac3e51974d1c5ce7b7deda94ec2659963172c5dbe99fffa38fe3f"
+      "sha256": "ba0eacec5e0e057e1cc338bbe4e55cf639c1944bcd400112a99e314d15a2d11e"
     },
     {
       "surface": "web.favicon-png",
@@ -23,7 +23,7 @@
       "format": "png",
       "width": 16,
       "height": 16,
-      "sha256": "640c9e7f0bf92c850c2e9d3a61197976a5c0af6ae7c06e80020fb3fb7628ca59"
+      "sha256": "8fabc1d15ebe402fe06bf761c40b08deff4cd4f72948cd50ae587338ef395a6c"
     },
     {
       "surface": "web.favicon-png",
@@ -31,7 +31,7 @@
       "format": "png",
       "width": 32,
       "height": 32,
-      "sha256": "2c75239b72ab6c16a5425e4e488b7447256376adeb05fb27495dbed4dad75495"
+      "sha256": "af85b563615d228fd4e1dcd6c7c15dc85c9a1e62de0ffd2f3261195c3e86ce48"
     },
     {
       "surface": "other.favicon-96",
@@ -39,8 +39,8 @@
       "format": "png",
       "width": 96,
       "height": 96,
-      "sha256": "00119cc5980abd98b8ca9fde30762276ddc685c87b1408d7b029bd58f6f6d67f",
-      "source": "generated from assets/identity/master/mark.png by tools/identity/build-identity.ps1",
+      "sha256": "9d6b6b7cd5d1299e9942a1fe5e1cac7d308db5d385cba5d581d78917cc763334",
+      "source": "generated from assets/identity/master/mark.svg by scripts/identity/build-identity.ps1",
       "licence": "the owner's own mark"
     },
     {
@@ -49,7 +49,7 @@
       "format": "png",
       "width": 180,
       "height": 180,
-      "sha256": "3e1682a127b45b5d1a076a5cff84073a63a3920bf27b3af64866443ddfb8de30"
+      "sha256": "024fe89ac7b6611188ebc6b5d0af1fdb8951398f24e659fc8add24779a5db902"
     },
     {
       "surface": "web.manifest-192",
@@ -57,7 +57,7 @@
       "format": "png",
       "width": 192,
       "height": 192,
-      "sha256": "a7b592816a0d5119ecb1d93e37c8d7c24527f91531149e4700c1881185ac28e8"
+      "sha256": "43526cb9fa9fca7a2c940606ea697ae5f84bd84c2927d608dfa965782df21606"
     },
     {
       "surface": "web.manifest-512",
@@ -65,7 +65,7 @@
       "format": "png",
       "width": 512,
       "height": 512,
-      "sha256": "2bc6745d819a80e4c50caac63ca8a1ac4648854caad1bffdafd4b7106acda372"
+      "sha256": "6e770d60ae00ae8fa0690fd41d14ba4cdc01ae3e29f920ac0a35e62f322b5dcf"
     },
     {
       "surface": "web.og-image",
@@ -73,7 +73,7 @@
       "format": "png",
       "width": 1200,
       "height": 630,
-      "sha256": "9626ca10eb93143d98e5dec847c781b299dd9363cce76893b316948215e3b81d"
+      "sha256": "fa88c9588e5b1163f55071d3dbc35c4dec1b8a0c53e8b915ef066b58212b283b"
     },
     {
       "surface": "site.identity",
@@ -81,7 +81,7 @@
       "format": "png",
       "width": 120,
       "height": 120,
-      "sha256": "3f60ae875c8c280af12d77176c2072409243596b03b2c586b02b58c2e3f30368"
+      "sha256": "2eacd2c8f5fe5aa2bf2d0f8040ae510792fb5ba18b7ac4d65e6d428f2dba2dae"
     },
     {
       "surface": "site.identity",
@@ -89,7 +89,7 @@
       "format": "png",
       "width": 120,
       "height": 120,
-      "sha256": "6e8d4cd609a23d49c3d9d7c81ffd61aee03449655ad06b3e7c6a17cac567b38e"
+      "sha256": "a308d55713ccca507d67119b9816713a6212e5793be442b2da93905f41944882"
     }
   ]
 }

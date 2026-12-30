@@ -2,16 +2,16 @@
 
 > Serhii Zhyhunenko (SZA): practical tools for files, data, and everyday automation. Explore current Windows, Android, 1C, and AI-assisted development projects.
 
-A practical collection of independent projects for media, documents, storage, recurring actions, business accounting, and AI-assisted development. Each project page starts with what it does and how to begin using it. The hub at https://sza.od.ua/ is a static page in English, with Ukrainian at https://sza.od.ua/uk/ and Russian at https://sza.od.ua/ru/. Each product page is the authority for what it does and how to install it.
+A practical collection of independent projects for media, documents, storage, recurring actions, business accounting, and AI-assisted development. Each project page starts with what it does and how to begin using it. The hub at https://sza.od.ua/ is a static page in English, with 12 more languages each at https://sza.od.ua/<code>/ (ru, uk, de, it, es, fr, pt, ar, hi, bn, ur, zh). Each product page is the authority for what it does and how to install it.
 
 ## Products
 
-- [Fast Media Sorter & Organizer](https://serzhyale.github.io/FastMediaSorter_mob_v2/): Browse, play, and organise media or documents from a phone, NAS, cloud, TV box, car head unit, or VR headset - without copying the whole library first.
+- [Fast Media Sorter & Organizer](https://fastmediasorter.sza.od.ua/): Browse, play, and organise media or documents from a phone, NAS, cloud, TV box, car head unit, or VR headset - without copying the whole library first.
 - [Fast Media Sorter & Sharing for Windows](https://serzhyale.github.io/FastMediaSorter_Lite/): Sort a large photo or video folder with one key per file: view, then move, copy, rename, or delete. Optional SFTP folder sharing opens chosen folders on an Android phone and stays off until you switch it on. The separate Folder Share Server edition runs sharing as a Windows service, with the viewer optional.
 - [FastMediaSorter for Web](https://serzhyale.github.io/FastMediaSorter_WEB/): Browse and play your media, sort files into folders and connect your devices through an exchange account in your browser.
 - [CyrFlip](https://serzhyale.github.io/CyrFlip/): See the active keyboard layout while typing and fix already mistyped QWERTY/Cyrillic text with one global shortcut.
 - [doc-html-translate](https://serzhyale.github.io/doc-html-translate/): Open books and documents in clean local HTML, then read or translate them in the browser; choose GUI, command line, or the browser extension.
-- [FileDO](https://serzhyale.github.io/FileDO/): Check a drive before trusting it, measure storage performance, find duplicates, or carry out deliberate cleanup from the Windows terminal.
+- [FileDO](https://serzhyale.github.io/FileDO/): Check a drive before trusting it, measure storage performance, find duplicates, or carry out deliberate cleanup from the Windows terminal. Its two-panel [FileDO Commander](https://serzhyale.github.io/FileDO/commander/) works alongside Fast Media Sorter as the Windows file manager for every device connected through the exchange server or Google Drive.
 - [OneClickRunner](https://serzhyale.github.io/OneClickRunner/): Put your repeatable programs and scripts in the taskbar Jump List or tray, then run the right scenario in one click. The same launcher is also built into CyrFlip.
 - [Universal Agent Kit](https://serzhyale.github.io/universal-agent-kit/): Give an AI-assisted project a repeatable working method: research first, clear specifications, verification, and reusable project memory.
 - [STREAMS Player](https://serzhyale.github.io/StreamsPlayer/): Watch and listen to internet radio, live video, and RTSP streams from one place: search a curated catalog, filter by category, language, country, or media type, then play in the main or a focused window.
@@ -19,7 +19,9 @@ A practical collection of independent projects for media, documents, storage, re
 - [DeviceInfo](https://serzhyale.github.io/DeviceInfo_Android/): See the full specification of your Android phone and Wear OS watch: system, hardware and SoC, display, memory and storage, battery with charge speed and estimated runtime, sensors, cameras, network, and diagnostics. A phone app and a watch app, with no server, no account, no telemetry, and no internet permission.
 - [Tourist](https://serzhyale.github.io/Tourist_Android/): A hiking kit for your phone and Wear OS watch: compass dashboard, SOS, a flashlight that stays on in the rain, and a stopwatch for the group.
 - [Filler](https://serzhyale.github.io/Filler_Android/): Fills the free space of a storage device with temporary files, then deletes them again - your own files stay as they are.
-- [KnC: Kryvavitsa and the Monster](https://knc.sza.od.ua/): Turn-based survival puzzle game preserved from the 1999 DOS original across Android, Wear OS, Windows desktop, and web browsers (/play/): offline-first, zero telemetry, zero ads, 13 UI languages.
+- [KnC: Kryvavitsa and the Monster](https://knc.sza.od.ua/): Turn-based survival puzzle game preserved from the 1999 DOS original across Android, Wear OS, Windows desktop, and web browsers: offline-first, zero telemetry, zero ads, 13 UI languages.
+- [SZA Windows Suite](https://serzhyale.github.io/sza-windows-suite/): Explore the SZA tools for Windows, see how they work together, and install only the ones you choose - interactively, from the command line, or from a verified offline bundle.
+- [IP Manager](https://serzhyale.github.io/internal_IP_manager/): Keep a local CSV inventory of LAN devices, check online status with async ping, scan IPv4 ranges, resolve hostnames and MAC addresses, and sync TP-Link DHCP reservations.
 - [ELTR / ЭЛЕМЕНТАРНАЯ торговля](https://eltr.od.ua/): A solution for trade and inventory management: small stores, retail chains, service centers, workshops, work crews, and warehouses. Designed to simplify daily operations without unnecessary complexity.
 
 ## Contact
@@ -31,5 +33,15 @@ A practical collection of independent projects for media, documents, storage, re
 ## Optional
 
 - [Full product list with install channels](https://sza.od.ua/llms-full.txt)
-- [Українська версія](https://sza.od.ua/uk/)
-- [Русская версия](https://sza.od.ua/ru/)
+- [Русский](https://sza.od.ua/ru/)
+- [Українська](https://sza.od.ua/uk/)
+- [Deutsch](https://sza.od.ua/de/)
+- [Italiano](https://sza.od.ua/it/)
+- [Español](https://sza.od.ua/es/)
+- [Français](https://sza.od.ua/fr/)
+- [Português](https://sza.od.ua/pt/)
+- [العربية](https://sza.od.ua/ar/)
+- [हिन्दी](https://sza.od.ua/hi/)
+- [বাংলা](https://sza.od.ua/bn/)
+- [اردو](https://sza.od.ua/ur/)
+- [简体中文](https://sza.od.ua/zh/)

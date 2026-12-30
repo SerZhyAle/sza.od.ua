@@ -1,5 +1,6 @@
 # https://sza.od.ua/ - Serhii Zhyhunenko (SZA) portfolio hub.
-# Static pages published by the Pages workflow from an allowlist: English at /, Ukrainian at /uk/, Russian at /ru/.
+# Static pages published by the Pages workflow from an allowlist: English at /, and 12 more languages
+# at /<code>/ (uk, ru, de, it, es, fr, pt, ar, hi, bn, ur, zh); sitemap.xml lists them all.
 # AI crawlers are welcome; /llms.txt and /llms-full.txt summarise the site for them.
 
 User-agent: *

@@ -1,0 +1,280 @@
+{
+  "$comment": "HUBSIT-0066. One record per published product release, read at build time by scripts/build-locales.ps1 into the hub's 'Latest releases' strip (newest 5) and the feed.xml RSS feed (newest 20). The page makes no request to GitHub: scripts/refresh-releases.ps1 fetches release facts when the owner runs it, and this file is the checked-in result. 'product' is a card id from products.json; 'published' is the release's UTC time; 'url' is the release page; 'summary' is one plain-language line in each of the 13 hub locales (the build refuses a record that lacks one).",
+  "stripCount": 5,
+  "feedCount": 20,
+  "items": [
+    {
+      "product": "filedo",
+      "version": "2612300520",
+      "published": "2026-12-30T05:26:08Z",
+      "url": "https://github.com/SerZhyAle/FileDO/releases/tag/v2612300520",
+      "summary": {
+        "en": "Linked Windows PCs in FileDO Commander, SSH and Android CLI access, native 7z/rar/cbr archive support, new commands and expanded MCP server, plus the optional FileDO Service.",
+        "ru": "Связанные ПК с Windows в FileDO Commander, доступ из CLI по SSH и к Android, встроенная поддержка архивов 7z/rar/cbr, новые команды, расширенный сервер MCP и необязательная служба FileDO.",
+        "uk": "Пов'язані ПК із Windows у FileDO Commander, доступ із CLI через SSH та до Android, вбудована підтримка архівів 7z/rar/cbr, нові команди, розширений сервер MCP і необов'язкова служба FileDO.",
+        "de": "Verknüpfte Windows-PCs in FileDO Commander, SSH- und Android-CLI-Zugriff, native 7z/rar/cbr-Archivunterstützung, neue Befehle, ein erweiterter MCP-Server sowie der optionale FileDO Service.",
+        "it": "PC Windows collegati in FileDO Commander, accesso CLI tramite SSH e Android, supporto nativo per archivi 7z/rar/cbr, nuovi comandi, server MCP ampliato e FileDO Service opzionale.",
+        "es": "PC Windows vinculados en FileDO Commander, acceso CLI por SSH y Android, soporte nativo de archivos 7z/rar/cbr, nuevos comandos, servidor MCP ampliado y FileDO Service opcional.",
+        "fr": "PC Windows associés dans FileDO Commander, accès CLI via SSH et Android, prise en charge native des archives 7z/rar/cbr, nouvelles commandes, serveur MCP étendu et FileDO Service optionnel.",
+        "pt": "PCs Windows vinculados no FileDO Commander, acesso CLI por SSH e Android, suporte nativo a arquivos 7z/rar/cbr, novos comandos, servidor MCP ampliado e FileDO Service opcional.",
+        "ar": "ربط حواسيب Windows في FileDO Commander، والوصول عبر CLI باستخدام SSH وAndroid، ودعم أصلي لأرشيفات 7z/rar/cbr، وأوامر جديدة، وتوسيع خادم MCP، بالإضافة إلى خدمة FileDO الاختيارية.",
+        "hi": "FileDO Commander में जुड़े Windows PC, SSH और Android CLI पहुँच, 7z/rar/cbr आर्काइव के लिए इनबिल्ट समर्थन, नए कमांड, विस्तृत MCP सर्वर और वैकल्पिक FileDO Service।",
+        "bn": "FileDO Commander-এ যুক্ত Windows PC, SSH ও Android CLI অ্যাক্সেস, 7z/rar/cbr আর্কাইভের বিল্ট-ইন সহায়তা, নতুন কমান্ড, সম্প্রসারিত MCP সার্ভার এবং ঐচ্ছিক FileDO Service।",
+        "ur": "FileDO Commander میں منسلک Windows پی سی، SSH اور Android تک CLI رسائی، 7z/rar/cbr آرکائیوز کی بلٹ ان سپورٹ، نئی کمانڈز، توسیع شدہ MCP سرور اور اختیاری FileDO Service۔",
+        "zh": "FileDO Commander 支持关联 Windows 电脑，CLI 支持 SSH 与 Android 访问，原生支持 7z/rar/cbr 压缩包，新增命令并扩展 MCP 服务器，同时提供可选的 FileDO Service。"
+      }
+    },
+    {
+      "product": "doc-html-translate",
+      "version": "26.1229.1507",
+      "published": "2026-12-29T14:40:55Z",
+      "url": "https://github.com/SerZhyAle/doc-html-translate/releases/tag/v26.1229.1507",
+      "summary": {
+        "en": "Faster PDF conversion with lower memory use, optional Microsoft Defender exclusion controls in Settings and CLI, and more reliable redaction in problem reports.",
+        "ru": "Ускоренное преобразование PDF с меньшим расходом памяти, необязательное управление исключениями Microsoft Defender в настройках и CLI и более надёжное скрытие личных данных в отчётах о проблемах.",
+        "uk": "Прискорене перетворення PDF із меншими витратами пам'яті, необов'язкове керування винятками Microsoft Defender у налаштуваннях і CLI та надійніше приховування особистих даних у звітах про проблеми.",
+        "de": "Schnellere PDF-Konvertierung mit geringerem Speicherverbrauch, optionale Steuerung von Microsoft Defender-Ausschlüssen in Einstellungen und CLI sowie zuverlässigere Schwärzung in Problemberichten.",
+        "it": "Conversione PDF più rapida con minor uso di memoria, gestione opzionale delle esclusioni di Microsoft Defender in Impostazioni e CLI e oscuramento più affidabile nei report dei problemi.",
+        "es": "Conversión de PDF más rápida y con menor uso de memoria, control opcional de exclusiones de Microsoft Defender en Ajustes y CLI y ocultación más fiable en los informes de problemas.",
+        "fr": "Conversion PDF plus rapide avec moins de mémoire utilisée, gestion optionnelle des exclusions Microsoft Defender dans Paramètres et CLI et masquage plus fiable dans les rapports de problème.",
+        "pt": "Conversão de PDF mais rápida e com menor uso de memória, controle opcional de exclusões do Microsoft Defender em Configurações e CLI e ocultação mais confiável em relatórios de problema.",
+        "ar": "تحويل أسرع لملفات PDF مع استهلاك أقل للذاكرة، وتحكم اختياري باستثناءات Microsoft Defender في الإعدادات وCLI، وإخفاء أكثر موثوقية للبيانات الحساسة في تقارير المشكلات.",
+        "hi": "कम मेमोरी उपयोग के साथ तेज़ PDF रूपांतरण, सेटिंग्स और CLI में वैकल्पिक Microsoft Defender अपवाद नियंत्रण और समस्या रिपोर्टों में अधिक भरोसेमंद गोपनीय डेटा छिपाव।",
+        "bn": "কম মেমোরি ব্যবহারে দ্রুততর PDF রূপান্তর, সেটিংস ও CLI-তে ঐচ্ছিক Microsoft Defender ব্যতিক্রম নিয়ন্ত্রণ এবং সমস্যা প্রতিবেদনে সংবেদনশীল তথ্য গোপনের আরও নির্ভরযোগ্য ব্যবস্থা।",
+        "ur": "کم میموری استعمال کے ساتھ تیز تر PDF تبدیلی، سیٹنگز اور CLI میں اختیاری Microsoft Defender استثنا کنٹرولز اور مسئلہ رپورٹس میں حساس معلومات کی زیادہ قابل اعتماد اخفا کاری۔",
+        "zh": "PDF 转换更快、内存占用更低，设置和命令行新增可选的 Microsoft Defender 排除项管理，并更可靠地隐藏问题报告中的敏感信息。"
+      }
+    },
+    {
+      "product": "cyrflip",
+      "version": "26.12.28.1549",
+      "published": "2026-12-28T15:24:12Z",
+      "url": "https://github.com/SerZhyAle/CyrFlip/releases/tag/v26.12.28.1549",
+      "summary": {
+        "en": "Scheduled file operations (copy, move, delete, archive, backup) with a carried FileDO helper, line-list conversion, new chord keys, settings headers, and stability fixes.",
+        "ru": "Планировщик операций с файлами (копирование, перенос, удаление, архивирование, резервные копии) со встроенным FileDO, преобразование списков строк, новые клавиши для аккордов, заголовки настроек и исправления стабильности.",
+        "uk": "Планувальник операцій із файлами (копіювання, переміщення, видалення, архівування, резервні копії) із вбудованим FileDO, перетворення списків рядків, нові клавіші для акордів, заголовки налаштувань і виправлення стабільності.",
+        "de": "Geplante Dateioperationen (Kopieren, Verschieben, Löschen, Archivieren, Backup) mit integriertem FileDO-Helfer, Umwandlung ganzer Zeilenlisten, neue Akkordtasten, Einstellungsüberschriften und Stabilitätskorrekturen.",
+        "it": "Operazioni pianificate sui file (copia, spostamento, eliminazione, archivio, backup) con helper FileDO incluso, conversione di elenchi di righe, nuovi tasti per gli accordi, intestazioni delle impostazioni e correzioni di stabilità.",
+        "es": "Operaciones programadas de archivos (copiar, mover, eliminar, archivar, copia de seguridad) con ayudante FileDO incluido, conversión de listas de líneas, nuevas teclas de acorde, encabezados de ajustes y mejoras de estabilidad.",
+        "fr": "Opérations de fichiers planifiées (copier, déplacer, supprimer, archiver, sauvegarder) avec l'assistant FileDO intégré, conversion de listes de lignes, nouvelles touches d'accord, en-têtes de paramètres et correctifs de stabilité.",
+        "pt": "Operações agendadas de arquivos (copiar, mover, excluir, arquivar, backup) com o auxiliar FileDO integrado, conversão de listas de linhas, novas teclas de acorde, cabeçalhos de configurações e correções de estabilidade.",
+        "ar": "عمليات ملفات مجدولة (نسخ ونقل وحذف وأرشفة ونسخ احتياطي) مع أداة FileDO المرفقة، وتحويل قوائم الأسطر، ومفاتيح اختصار جديدة، وعناوين للإعدادات، وإصلاحات للاستقرار.",
+        "hi": "संलग्न FileDO हेल्पर के साथ अनुसूचित फ़ाइल कार्य (कॉपी, मूव, डिलीट, आर्काइव, बैकअप), पंक्ति-सूची रूपांतरण, नए कॉर्ड कुंजी विकल्प, सेटिंग हेडर और स्थिरता सुधार।",
+        "bn": "সংযুক্ত FileDO সহায়কসহ নির্ধারিত ফাইল কাজ (কপি, সরানো, মুছে ফেলা, আর্কাইভ, ব্যাকআপ), লাইন-তালিকা রূপান্তর, নতুন কর্ড কী, সেটিংস শিরোনাম এবং স্থিতিশীলতার সংশোধন।",
+        "ur": "شامل FileDO ہیلپر کے ساتھ شیڈول کردہ فائل کارروائیاں (کاپی، موو، ڈیلیٹ، آرکائیو، بیک اپ)، سطری فہرست کی تبدیلی، نئی کورڈ کلیدیں، سیٹنگز ہیڈر اور استحکام کی درستیاں۔",
+        "zh": "新增计划文件操作（复制、移动、删除、归档、备份）并内置 FileDO 助手，支持按行列表转换、新增组合键、设置分组标题和稳定性修复。"
+      }
+    },
+    {
+      "product": "fms-windows",
+      "version": "26.12.20.1850",
+      "published": "2026-12-21T00:41:44Z",
+      "url": "https://github.com/SerZhyAle/FastMediaSorter_Lite/releases/tag/v26.12.20.1850",
+      "summary": {
+        "en": "Scheduled file operations moved to a shared SZA profile folder (preserving existing schedules) and balanced perspective backgrounds on both sides of a photo.",
+        "ru": "Запланированные операции с файлами перенесены в общую папку профиля SZA (существующие расписания сохраняются), а перспективный фон теперь рисуется одинаково с обеих сторон фото.",
+        "uk": "Заплановані операції з файлами перенесено до спільної теки профілю SZA (наявні розклади зберігаються), а перспективний фон тепер малюється однаково з обох боків фото.",
+        "de": "Geplante Dateioperationen liegen nun in einem gemeinsamen SZA-Profilordner (bestehende Zeitpläne bleiben erhalten), und der perspektivische Hintergrund wird auf beiden Seiten eines Fotos gleichmäßig gezeichnet.",
+        "it": "Le operazioni pianificate sui file si spostano in una cartella profilo SZA condivisa (conservando le pianificazioni esistenti) e lo sfondo prospettico è bilanciato su entrambi i lati della foto.",
+        "es": "Las operaciones programadas de archivos pasan a una carpeta compartida del perfil SZA (conservando las tareas existentes) y el fondo de perspectiva se dibuja de forma equilibrada a ambos lados de la foto.",
+        "fr": "Les opérations de fichiers planifiées passent dans un dossier de profil SZA partagé (en conservant les tâches existantes) et l'arrière-plan en perspective s'affiche de façon équilibrée des deux côtés de la photo.",
+        "pt": "As operações agendadas de arquivos foram movidas para uma pasta de perfil SZA compartilhada (preservando os agendamentos existentes) e o fundo em perspectiva fica equilibrado em ambos os lados da foto.",
+        "ar": "نُقلت عمليات الملفات المجدولة إلى مجلد ملف تعريف SZA مشترك (مع الحفاظ على الجداول الحالية) وأصبحت الخلفية المنظورية متوازنة على جانبي الصورة.",
+        "hi": "अनुसूचित फ़ाइल कार्यों को साझा SZA प्रोफ़ाइल फ़ोल्डर में ले जाया गया (मौजूदा शेड्यूल सुरक्षित रहते हैं) और फ़ोटो के दोनों ओर परिप्रेक्ष्य पृष्ठभूमि संतुलित रूप से बनती है।",
+        "bn": "নির্ধারিত ফাইল কাজগুলো একটি শেয়ার্ড SZA প্রোফাইল ফোল্ডারে সরানো হয়েছে (বিদ্যমান সূচি অক্ষুণ্ণ রেখে) এবং ছবির উভয় পাশে পার্সপেক্টিভ ব্যাকগ্রাউন্ড সমানভাবে আঁকা হয়।",
+        "ur": "شیڈول کردہ فائل کارروائیوں کو مشترکہ SZA پروفائل فولڈر میں منتقل کر دیا گیا (موجودہ شیڈول محفوظ رہتے ہیں) اور تصویر کے دونوں اطراف پرسپیکٹیو پس منظر متوازن طور پر دکھائی دیتا ہے۔",
+        "zh": "计划文件操作迁至共享的 SZA 用户配置文件夹（保留现有计划），并使照片两侧的透视背景绘制保持一致。"
+      }
+    },
+    {
+      "product": "fms-web",
+      "version": "26.1220.0307",
+      "published": "2026-12-20T02:08:48Z",
+      "url": "https://github.com/SerZhyAle/FastMediaSorter_WEB/releases/tag/v26.1220.0307",
+      "summary": {
+        "en": "13 interface languages with full RTL layout, one-click local launchers with an illustrated install guide, external control and QR/.fmsexch exchange intake, and viewer refinements.",
+        "ru": "13 языков интерфейса с полной поддержкой RTL, локальные запускатели в один клик с иллюстрированным руководством по установке, внешнее управление, приём QR и .fmsexch и улучшения просмотрщика.",
+        "uk": "13 мов інтерфейсу з повною підтримкою RTL, локальні запускачі в один клік з ілюстрованим посібником зі встановлення, зовнішнє керування, прийом QR і .fmsexch та покращення переглядача.",
+        "de": "13 Oberflächensprachen mit vollständigem RTL-Layout, lokale Ein-Klick-Starter samt bebilderter Installationsanleitung, externe Steuerung, QR- und .fmsexch-Import sowie Verbesserungen am Viewer.",
+        "it": "13 lingue dell'interfaccia con layout RTL completo, launcher locali con un clic e guida illustrata all'installazione, controllo esterno, acquisizione QR/.fmsexch e rifiniture al visualizzatore.",
+        "es": "13 idiomas de interfaz con diseño RTL completo, lanzadores locales de un clic con guía ilustrada de instalación, control externo, entrada QR/.fmsexch y mejoras en el visor.",
+        "fr": "13 langues d'interface avec mise en page RTL complète, lanceurs locaux en un clic avec guide illustré d'installation, contrôle externe, import QR/.fmsexch et améliorations de la visionneuse.",
+        "pt": "13 idiomas de interface com layout RTL completo, inicializadores locais em um clique com guia ilustrado de instalação, controle externo, entrada QR/.fmsexch e melhorias no visualizador.",
+        "ar": "13 لغة واجهة مع دعم كامل لتخطيط RTL، ومشغلات محلية بنقرة واحدة مع دليل تثبيت مصوّر، وتحكم خارجي واستيراد QR/.fmsexch، وتحسينات في العارض.",
+        "hi": "पूर्ण RTL लेआउट के साथ 13 इंटरफ़ेस भाषाएँ, सचित्र इंस्टॉल गाइड के साथ एक-क्लिक लोकल लॉन्चर, बाहरी नियंत्रण और QR/.fmsexch इनटेक, तथा व्यूअर सुधार।",
+        "bn": "সম্পূর্ণ RTL লেআউটসহ 13টি ইন্টারফেস ভাষা, সচিত্র ইনস্টল গাইডসহ এক-ক্লিক লোকাল লঞ্চার, বাহ্যিক নিয়ন্ত্রণ ও QR/.fmsexch ইনটেক এবং ভিউয়ারের উন্নতি।",
+        "ur": "مکمل RTL لے آؤٹ کے ساتھ 13 انٹرفیس زبانیں، تصویری انسٹال گائیڈ کے ساتھ ایک کلک لوکل لانچرز، بیرونی کنٹرول اور QR/.fmsexch امپورٹ، اور ویوور کی بہتری۔",
+        "zh": "新增 13 种界面语言及完整 RTL 布局，提供带图文安装指南的一键本地启动器，加入外部控制与 QR/.fmsexch 导入，并优化查看器体验。"
+      }
+    },
+    {
+      "product": "deviceinfo",
+      "version": "2.61.2171.858",
+      "published": "2026-12-17T22:50:07Z",
+      "url": "https://github.com/SerZhyAle/DeviceInfo_Android/releases/tag/v2.61.2171.858",
+      "summary": {
+        "en": "Wear OS status tile, saved and comparable device report snapshots, pull-to-refresh and live updates, watch report history, offline display/touch check, and Android TV support.",
+        "ru": "Плитка состояния для Wear OS, сохраняемые и сравнимые снимки отчёта, обновление потягиванием и в реальном времени, история отчётов с часов, офлайн-проверка экрана и касаний и поддержка Android TV.",
+        "uk": "Плитка стану для Wear OS, збережувані й порівнювані знімки звіту, оновлення потягуванням і наживо, історія звітів із годинника, офлайн-перевірка екрана та дотиків і підтримка Android TV.",
+        "de": "Statuskachel für Wear OS, gespeicherte und vergleichbare Gerätebericht-Schnappschüsse, Ziehen zum Aktualisieren und Live-Updates, Berichtsverlauf der Uhr, Offline-Display- und Touch-Test sowie Android TV-Unterstützung.",
+        "it": "Riquadro di stato per Wear OS, istantanee salvate e confrontabili del report, trascina per aggiornare e aggiornamenti in tempo reale, cronologia dei report dell'orologio, controllo offline di schermo e tocco e supporto Android TV.",
+        "es": "Mosaico de estado para Wear OS, instantáneas guardadas y comparables del informe, deslizar para actualizar y actualizaciones en directo, historial de informes del reloj, prueba sin conexión de pantalla y tacto y soporte para Android TV.",
+        "fr": "Tuile d'état pour Wear OS, instantanés de rapport enregistrés et comparables, tirer pour actualiser et mises à jour en direct, historique des rapports de la montre, test hors ligne écran/tactile et prise en charge Android TV.",
+        "pt": "Bloco de status para Wear OS, instantâneos salvos e comparáveis do relatório, puxar para atualizar e atualizações ao vivo, histórico de relatórios do relógio, teste offline de tela e toque e suporte a Android TV.",
+        "ar": "بلاطة حالة لنظام Wear OS، ولقطات محفوظة وقابلة للمقارنة لتقرير الجهاز، وسحب للتحديث وتحديثات حية، وسجل تقارير الساعة، وفحص الشاشة واللمس دون اتصال، ودعم Android TV.",
+        "hi": "Wear OS स्टेटस टाइल, सहेजे और तुलना किए जा सकने वाले रिपोर्ट स्नैपशॉट, पुल-टू-रिफ्रेश और लाइव अपडेट, वॉच रिपोर्ट इतिहास, ऑफ़लाइन डिस्प्ले/टच जांच और Android TV समर्थन।",
+        "bn": "Wear OS স্ট্যাটাস টাইল, সংরক্ষণযোগ্য ও তুলনাযোগ্য রিপোর্ট স্ন্যাপশট, টেনে রিফ্রেশ ও লাইভ আপডেট, ঘড়ির রিপোর্টের ইতিহাস, অফলাইন ডিসপ্লে/টাচ পরীক্ষা এবং Android TV সহায়তা।",
+        "ur": "Wear OS اسٹیٹس ٹائل، محفوظ اور قابل موازنہ رپورٹ اسنیپ شاٹس، کھینچ کر ریفریش اور لائیو اپ ڈیٹس، گھڑی کی رپورٹ ہسٹری، آف لائن ڈسپلے/ٹچ چیک اور Android TV سپورٹ۔",
+        "zh": "新增 Wear OS 状态磁贴、可保存和对比的设备报告快照、下拉刷新与实时更新、手表报告历史、离线屏幕与触控检测以及 Android TV 支持。"
+      }
+    },
+    {
+      "product": "streams-player",
+      "version": "26.1217.1751",
+      "published": "2026-12-17T19:53:28Z",
+      "url": "https://github.com/SerZhyAle/StreamsPlayer/releases/tag/v26.1217.1751",
+      "summary": {
+        "en": "TV guide window, radio controls in the tray menu, video picture controls with stats and sleep timer, library backup and restore, per-channel playlist attributes, and a device command table.",
+        "ru": "Окно телегида, управление радио из меню трея, настройки изображения со статистикой и таймером сна, резервное копирование и восстановление библиотеки, атрибуты каналов в плейлистах и таблица команд по устройствам.",
+        "uk": "Вікно телегіда, керування радіо з меню трею, налаштування зображення зі статистикою й таймером сну, резервне копіювання та відновлення бібліотеки, атрибути каналів у плейлистах і таблиця команд за пристроями.",
+        "de": "TV-Guide-Fenster, Radiosteuerung im Infobereich, Bildsteuerung mit Statistiken und Schlaftimer, Sicherung und Wiederherstellung der Bibliothek, kanalbezogene Playlist-Attribute und eine Gerätebefehlstabelle.",
+        "it": "Finestra della guida TV, controlli radio nel menu dell'area di notifica, controlli video con statistiche e timer di spegnimento, backup e ripristino della libreria, attributi playlist per canale e tabella dei comandi per dispositivo.",
+        "es": "Ventana de guía de TV, controles de radio en el menú de bandeja, controles de imagen con estadísticas y temporizador de apagado, copia y restauración de biblioteca, atributos por canal en listas y tabla de comandos por dispositivo.",
+        "fr": "Fenêtre du guide TV, commandes radio dans le menu de zone de notification, réglages d'image avec statistiques et minuterie de veille, sauvegarde et restauration de la bibliothèque, attributs de playlist par chaîne et tableau des commandes par appareil.",
+        "pt": "Janela do guia de TV, controles de rádio no menu da bandeja, controles de imagem com estatísticas e temporizador, backup e restauração da biblioteca, atributos de lista por canal e tabela de comandos por dispositivo.",
+        "ar": "نافذة دليل التلفزيون، وعناصر تحكم بالراديو في قائمة شريط المهام، وضبط صورة الفيديو مع الإحصاءات ومؤقت النوم، والنسخ الاحتياطي والاستعادة للمكتبة، وسمات القنوات في قوائم التشغيل، وجدول أوامر الأجهزة.",
+        "hi": "TV गाइड विंडो, ट्रे मेन्यू में रेडियो नियंत्रण, आँकड़ों और स्लीप टाइमर के साथ वीडियो चित्र नियंत्रण, लाइब्रेरी बैकअप और पुनर्स्थापना, प्रति-चैनल प्लेलिस्ट विशेषताएँ और डिवाइस कमांड तालिका।",
+        "bn": "TV গাইড উইন্ডো, ট্রে মেনুতে রেডিও নিয়ন্ত্রণ, পরিসংখ্যান ও স্লিপ টাইমারসহ ভিডিও ছবির নিয়ন্ত্রণ, লাইব্রেরি ব্যাকআপ ও পুনরুদ্ধার, চ্যানেলভিত্তিক প্লেলিস্ট বৈশিষ্ট্য এবং ডিভাইস কমান্ড তালিকা।",
+        "ur": "TV گائیڈ ونڈو، ٹرے مینو میں ریڈیو کنٹرولز، اعداد و شمار اور سلیپ ٹائمر کے ساتھ ویڈیو تصویر کے کنٹرولز، لائبریری بیک اپ اور بحالی، فی چینل پلے لسٹ خصوصیات اور ڈیوائس کمانڈ ٹیبل۔",
+        "zh": "新增电视指南窗口、托盘菜单电台控制、视频画面调整与统计及睡眠定时、媒体库备份与恢复、播放列表频道属性以及设备命令权限表。"
+      }
+    },
+    {
+      "product": "cyrflip",
+      "version": "26.12.16.2256",
+      "published": "2026-12-16T22:16:18Z",
+      "url": "https://github.com/SerZhyAle/CyrFlip/releases/tag/v26.12.16.2256",
+      "summary": {
+        "en": "Maintenance release: stability fixes and the Microsoft Store package icons.",
+        "ru": "Сервисный выпуск: исправления стабильности и значки пакета для Microsoft Store.",
+        "uk": "Сервісний випуск: виправлення стабільності та значки пакета для Microsoft Store.",
+        "de": "Wartungsrelease: Stabilitätskorrekturen und die Paketsymbole für den Microsoft Store.",
+        "it": "Versione di manutenzione: correzioni di stabilità e icone del pacchetto per il Microsoft Store.",
+        "es": "Versión de mantenimiento: correcciones de estabilidad y los iconos del paquete de Microsoft Store.",
+        "fr": "Version de maintenance : correctifs de stabilité et icônes du paquet Microsoft Store.",
+        "pt": "Versão de manutenção: correções de estabilidade e os ícones do pacote da Microsoft Store.",
+        "ar": "إصدار صيانة: إصلاحات للاستقرار وأيقونات حزمة Microsoft Store.",
+        "hi": "रखरखाव रिलीज़: स्थिरता सुधार और Microsoft Store पैकेज के आइकन।",
+        "bn": "রক্ষণাবেক্ষণ রিলিজ: স্থিতিশীলতার সংশোধন এবং Microsoft Store প্যাকেজের আইকন।",
+        "ur": "دیکھ بھال کی ریلیز: استحکام کی درستیاں اور Microsoft Store پیکیج کے آئیکنز۔",
+        "zh": "维护版本：稳定性修复和 Microsoft Store 软件包图标。"
+      }
+    },
+    {
+      "product": "fms-android",
+      "version": "2.61.2161.649",
+      "published": "2026-12-16T17:58:42Z",
+      "url": "https://github.com/SerZhyAle/FastMediaSorter_mob_v2/releases/tag/v2.61.2161.649",
+      "summary": {
+        "en": "One search across phone, network and cloud folders, auto-sort rules with Undo, side-by-side photo comparison and clip trimming.",
+        "ru": "Единый поиск по телефону, сети и облаку, правила автосортировки с отменой, сравнение двух фото рядом и обрезка клипов.",
+        "uk": "Єдиний пошук по телефону, мережі та хмарі, правила автосортування зі скасуванням, порівняння двох фото поруч і обрізання кліпів.",
+        "de": "Eine Suche über Ordner auf dem Smartphone, im Netzwerk und in der Cloud, Regeln zum automatischen Sortieren mit Rückgängig-Funktion, Fotovergleich nebeneinander und Zuschneiden von Clips.",
+        "it": "Una sola ricerca tra le cartelle del telefono, della rete e del cloud, regole di ordinamento automatico con Annulla, confronto affiancato delle foto e ritaglio dei clip.",
+        "es": "Una sola búsqueda en las carpetas del teléfono, de la red y de la nube, reglas de ordenación automática con Deshacer, comparación de fotos lado a lado y recorte de clips.",
+        "fr": "Une seule recherche dans les dossiers du téléphone, du réseau et du cloud, règles de tri automatique avec annulation, comparaison de photos côte à côte et découpe de clips.",
+        "pt": "Uma única busca em pastas do celular, da rede e da nuvem, regras de organização automática com Desfazer, comparação de fotos lado a lado e corte de clipes.",
+        "ar": "بحث واحد عبر مجلدات الهاتف والشبكة والسحابة، وقواعد فرز تلقائي مع التراجع، ومقارنة الصور جنباً إلى جنب، وقص المقاطع.",
+        "hi": "फ़ोन, नेटवर्क और क्लाउड फ़ोल्डरों में एक साथ खोज, Undo के साथ ऑटो-सॉर्ट नियम, फ़ोटो की अगल-बगल तुलना और क्लिप ट्रिमिंग।",
+        "bn": "ফোন, নেটওয়ার্ক ও ক্লাউড ফোল্ডার জুড়ে একটিমাত্র সার্চ, পূর্বাবস্থায় ফেরানোর সুবিধাসহ স্বয়ংক্রিয় সর্টিং নিয়ম, পাশাপাশি ছবির তুলনা এবং ক্লিপ ছাঁটাই।",
+        "ur": "فون، نیٹ ورک اور کلاؤڈ فولڈرز میں ایک ہی تلاش، Undo کے ساتھ خودکار ترتیب کے اصول، تصاویر کا پہلو بہ پہلو موازنہ اور کلپ ٹرم کرنا۔",
+        "zh": "一次搜索即可覆盖手机、网络和云端文件夹，另有带撤销功能的自动整理规则、照片并排对比以及视频片段裁剪。"
+      }
+    },
+    {
+      "product": "filedo",
+      "version": "2612161400",
+      "published": "2026-12-16T13:56:12Z",
+      "url": "https://github.com/SerZhyAle/FileDO/releases/tag/v2612161400",
+      "summary": {
+        "en": "New build with the setup program and the MSI for deployment tools, checksums included.",
+        "ru": "Новая сборка с программой установки и MSI для средств развёртывания, контрольные суммы приложены.",
+        "uk": "Нова збірка з програмою встановлення та MSI для засобів розгортання, контрольні суми додано.",
+        "de": "Neuer Build mit dem Setup-Programm und dem MSI für Bereitstellungstools, Prüfsummen inklusive.",
+        "it": "Nuova build con il programma di installazione e l'MSI per gli strumenti di distribuzione, checksum inclusi.",
+        "es": "Nueva compilación con el programa de instalación y el MSI para herramientas de implementación, con sumas de comprobación incluidas.",
+        "fr": "Nouvelle version avec le programme d'installation et le MSI pour les outils de déploiement, sommes de contrôle incluses.",
+        "pt": "Nova versão com o programa de instalação e o MSI para ferramentas de implantação, com somas de verificação incluídas.",
+        "ar": "إصدار جديد مع برنامج الإعداد وحزمة MSI لأدوات النشر، ومعهما المجاميع الاختبارية.",
+        "hi": "सेटअप प्रोग्राम और डिप्लॉयमेंट टूल के लिए MSI के साथ नया बिल्ड, चेकसम शामिल।",
+        "bn": "সেটআপ প্রোগ্রাম এবং ডেপ্লয়মেন্ট টুলের জন্য MSI সহ নতুন বিল্ড, চেকসাম অন্তর্ভুক্ত।",
+        "ur": "نیا بلڈ، جس میں سیٹ اپ پروگرام اور ڈیپلائمنٹ ٹولز کے لیے MSI شامل ہے، ساتھ میں چیک سمز۔",
+        "zh": "新版本，附带安装程序和面向部署工具的 MSI，并包含校验和。"
+      }
+    },
+    {
+      "product": "streams-player",
+      "version": "26.1213.0121",
+      "published": "2026-12-13T01:41:00Z",
+      "url": "https://github.com/SerZhyAle/StreamsPlayer/releases/tag/v26.1213.0121",
+      "summary": {
+        "en": "Rebuilt settings with search, a first-start choice of channel source and topics, and finer control over what other devices may do on this PC.",
+        "ru": "Новые настройки с поиском, выбор источника каналов и тем при первом запуске, более тонкий контроль над тем, что другие устройства могут делать на этом ПК.",
+        "uk": "Нові налаштування з пошуком, вибір джерела каналів і тем під час першого запуску, тонший контроль над тим, що інші пристрої можуть робити на цьому ПК.",
+        "de": "Überarbeitete Einstellungen mit Suche, Auswahl von Kanalquelle und Themen beim ersten Start und feinere Kontrolle darüber, was andere Geräte auf diesem PC tun dürfen.",
+        "it": "Impostazioni rifatte con ricerca, scelta iniziale della fonte dei canali e degli argomenti al primo avvio e controllo più fine su ciò che gli altri dispositivi possono fare su questo PC.",
+        "es": "Ajustes rediseñados con búsqueda, una elección inicial de la fuente de canales y de temas, y un control más fino de lo que otros dispositivos pueden hacer en este PC.",
+        "fr": "Paramètres repensés avec recherche, choix de la source de chaînes et des thèmes au premier lancement, et contrôle plus fin de ce que les autres appareils peuvent faire sur ce PC.",
+        "pt": "Configurações refeitas, com busca, uma escolha inicial da fonte de canais e dos temas, e controle mais fino sobre o que outros dispositivos podem fazer neste PC.",
+        "ar": "إعدادات أُعيد بناؤها مع البحث، واختيار مصدر القنوات والمواضيع عند أول تشغيل، وتحكم أدق فيما يمكن للأجهزة الأخرى فعله على هذا الكمبيوتر.",
+        "hi": "खोज के साथ नई बनी सेटिंग, पहली बार शुरू करने पर चैनल स्रोत और विषय चुनने का विकल्प, और इस PC पर दूसरे डिवाइस क्या कर सकते हैं, इस पर बारीक नियंत्रण।",
+        "bn": "সার্চসহ নতুন করে সাজানো সেটিংস, প্রথমবার চালুর সময় চ্যানেলের উৎস ও বিষয় বেছে নেওয়ার সুযোগ, এবং এই PC-তে অন্য ডিভাইস কী করতে পারবে তার আরও সূক্ষ্ম নিয়ন্ত্রণ।",
+        "ur": "تلاش کے ساتھ نئی ترتیب دی گئی سیٹنگز، پہلی بار شروع کرتے وقت چینل کے ماخذ اور موضوعات کا انتخاب، اور اس پر مزید باریک کنٹرول کہ دوسرے آلات اس PC پر کیا کر سکتے ہیں۔",
+        "zh": "重新设计的设置，带搜索功能，首次启动时可选择频道来源和主题，并能更细致地控制其他设备可对这台电脑执行的操作。"
+      }
+    },
+    {
+      "product": "knc",
+      "version": "26.1213.0104",
+      "published": "2026-12-13T00:26:54Z",
+      "url": "https://github.com/SerZhyAle/KnC/releases/tag/desktop-v26.1213.0104",
+      "summary": {
+        "en": "First public Windows edition of KnC: a puzzle game for one, in its own window, with no installation and no Java needed.",
+        "ru": "Первый публичный выпуск KnC для Windows: головоломка для одного игрока в собственном окне, без установки и без Java.",
+        "uk": "Перший публічний випуск KnC для Windows: головоломка для одного гравця у власному вікні, без встановлення та без Java.",
+        "de": "Erste öffentliche Windows-Edition von KnC: ein Puzzlespiel für eine Person, in einem eigenen Fenster, ohne Installation und ohne Java.",
+        "it": "Prima edizione pubblica di KnC per Windows: un rompicapo per un solo giocatore, in una finestra tutta sua, senza installazione e senza bisogno di Java.",
+        "es": "Primera edición pública de KnC para Windows: un juego de puzle para una persona, en su propia ventana, sin instalación y sin necesidad de Java.",
+        "fr": "Première édition Windows publique de KnC : un jeu de puzzle pour un joueur, dans sa propre fenêtre, sans installation et sans Java.",
+        "pt": "Primeira edição pública do KnC para Windows: um jogo de quebra-cabeça para uma pessoa, em janela própria, sem instalação e sem precisar do Java.",
+        "ar": "أول إصدار عام من KnC لنظام Windows: لعبة ألغاز للاعب واحد في نافذتها الخاصة، دون تثبيت ودون الحاجة إلى Java.",
+        "hi": "KnC का पहला सार्वजनिक Windows संस्करण: अकेले खेलने वाला पहेली गेम, अपनी विंडो में, बिना इंस्टॉलेशन और बिना Java के।",
+        "bn": "KnC-এর প্রথম পাবলিক Windows সংস্করণ: একজনের জন্য ধাঁধার গেম, নিজস্ব উইন্ডোতে, ইনস্টলেশন ছাড়াই এবং Java ছাড়াই।",
+        "ur": "KnC کا پہلا عوامی Windows ایڈیشن: ایک کھلاڑی کے لیے پہیلی کا گیم، اپنی ونڈو میں، بغیر انسٹالیشن اور بغیر Java کی ضرورت کے۔",
+        "zh": "KnC 的首个公开 Windows 版本：单人解谜游戏，在独立窗口中运行，无需安装，也不需要 Java。"
+      }
+    },
+    {
+      "product": "doc-html-translate",
+      "version": "26.1212.0218",
+      "published": "2026-12-12T01:36:53Z",
+      "url": "https://github.com/SerZhyAle/doc-html-translate/releases/tag/v26.1212.0218",
+      "summary": {
+        "en": "Choose each Windows Explorer entry on its own: Convert to HTML for documents, comics and pictures, and Open with.",
+        "ru": "Каждый пункт проводника Windows выбирается отдельно: «Преобразовать в HTML» для документов, комиксов и картинок и «Открыть с помощью».",
+        "uk": "Кожен пункт провідника Windows вибирається окремо: «Перетворити на HTML» для документів, коміксів і зображень та «Відкрити за допомогою».",
+        "de": "Jeden Eintrag im Windows-Explorer einzeln wählen: „In HTML konvertieren“ für Dokumente, Comics und Bilder sowie „Öffnen mit“.",
+        "it": "Scegli ogni voce di Esplora risorse di Windows separatamente: Converti in HTML per documenti, fumetti e immagini, e Apri con.",
+        "es": "Elige cada entrada del Explorador de Windows por separado: Convertir a HTML para documentos, cómics e imágenes, y Abrir con.",
+        "fr": "Chaque entrée de l'Explorateur Windows se choisit séparément : Convertir en HTML pour les documents, les bandes dessinées et les images, et Ouvrir avec.",
+        "pt": "Escolha cada entrada do Windows Explorer separadamente: Converter em HTML para documentos, quadrinhos e imagens, e Abrir com.",
+        "ar": "اختر كل عنصر في قائمة مستكشف Windows على حدة: «التحويل إلى HTML» للمستندات والقصص المصورة والصور، و«فتح باستخدام».",
+        "hi": "हर Windows Explorer प्रविष्टि अलग से चुनें: दस्तावेज़ों, कॉमिक्स और चित्रों के लिए HTML में बदलें, और इसके साथ खोलें।",
+        "bn": "Windows Explorer-এর প্রতিটি এন্ট্রি আলাদাভাবে বেছে নিন: নথি, কমিক ও ছবির জন্য ‘HTML-এ রূপান্তর করুন’ এবং ‘এর মাধ্যমে খুলুন’।",
+        "ur": "Windows Explorer کی ہر انٹری کو الگ سے منتخب کریں: دستاویزات، کامکس اور تصاویر کے لیے HTML میں تبدیل کریں، اور اس کے ساتھ کھولیں۔",
+        "zh": "可单独选择每一个 Windows 资源管理器菜单项：用于文档、漫画和图片的“转换为 HTML”，以及“打开方式”。"
+      }
+    }
+  ]
+}
